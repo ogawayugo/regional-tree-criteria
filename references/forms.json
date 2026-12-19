@@ -148,14 +148,18 @@
         "sheet": "樹木点検表様式"
       },
       {
-        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051877.pdf",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
         "edition": "令和3年度",
         "pdf_pages": [
           30
         ],
         "printed_pages": [
           132
-        ]
+        ],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "東京都",
@@ -178,14 +182,18 @@
         "sheet": "点検表様式カルテ形式"
       },
       {
-        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051877.pdf",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
         "edition": "令和3年度",
         "pdf_pages": [
           32
         ],
         "printed_pages": [
           134
-        ]
+        ],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "東京都",
@@ -208,7 +216,7 @@
         "sheet": "街路樹診断カルテ様式"
       },
       {
-        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051877.pdf",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
         "edition": "令和3年度",
         "pdf_pages": [
           33,
@@ -217,7 +225,11 @@
         "printed_pages": [
           135,
           136
-        ]
+        ],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "東京都",
@@ -240,14 +252,18 @@
         "sheet": "腐朽診断カルテ(レジ)様式"
       },
       {
-        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051877.pdf",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
         "edition": "令和3年度",
         "pdf_pages": [
           47
         ],
         "printed_pages": [
           149
-        ]
+        ],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "東京都",
@@ -270,14 +286,18 @@
         "sheet": "根株診断カルテ(レジ)様式"
       },
       {
-        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051877.pdf",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
         "edition": "令和3年度",
         "pdf_pages": [
           48
         ],
         "printed_pages": [
           150
-        ]
+        ],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "東京都",
@@ -300,7 +320,7 @@
         "sheet": "フォローアップ診断カルテ様式"
       },
       {
-        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051877.pdf",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
         "edition": "令和3年度",
         "pdf_pages": [
           49,
@@ -309,7 +329,11 @@
         "printed_pages": [
           151,
           152
-        ]
+        ],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "東京都",
@@ -362,7 +386,7 @@
   {
     "id": "osaka-city-2",
     "profile_id": "osaka-city",
-    "name": "樹木点検・フォローアップ点検表（個表）【街路樹】",
+    "name": "参考資料4 街路樹点検・フォローアップ個表",
     "stage_label": "巡視・点検",
     "scope": "issuer_manual",
     "status": "pdf_form",
@@ -385,7 +409,7 @@
   {
     "id": "osaka-city-3",
     "profile_id": "osaka-city",
-    "name": "樹木点検・フォローアップ点検表（総括表）",
+    "name": "参考資料6 総括表",
     "stage_label": "巡視・点検",
     "scope": "issuer_manual",
     "status": "pdf_form",
@@ -500,16 +524,22 @@
     "stage_label": "外観・専門診断",
     "scope": "individual_contract",
     "status": "pdf_example",
-    "verified_at": "2026-10-20",
-    "limitations": [],
+    "verified_at": "2026-12-19",
+    "limitations": [
+      "個別発注仕様。Excel成果品の指定と編集用xlsx原本の公開は別。"
+    ],
     "sources": [
       {
-        "url": "https://www.city.sapporo.jp/ryokuka/nyuusatsu/keiyakujouhou/ippan-koubo/2026/2026_1027/documents/03_1027_shiyousyo.pdf",
-        "edition": "令和8年度・街路樹診断業務（その1）個別仕様",
+        "url": "https://www.city.sapporo.jp/documents/213469/03_1027_shiyousyo_1.pdf",
+        "edition": "令和8年度施工 街路樹診断業務（その1）",
         "pdf_pages": [
           11
         ],
-        "sheet": null
+        "sheet": null,
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "札幌市",
@@ -522,16 +552,22 @@
     "stage_label": "外観・専門診断",
     "scope": "individual_contract",
     "status": "pdf_example",
-    "verified_at": "2026-10-20",
-    "limitations": [],
+    "verified_at": "2026-12-19",
+    "limitations": [
+      "個別発注仕様。Excel成果品の指定と編集用xlsx原本の公開は別。"
+    ],
     "sources": [
       {
-        "url": "https://www.city.sapporo.jp/ryokuka/nyuusatsu/keiyakujouhou/ippan-koubo/2026/2026_1027/documents/03_1027_shiyousyo.pdf",
-        "edition": "令和8年度・街路樹診断業務（その1）個別仕様",
+        "url": "https://www.city.sapporo.jp/documents/213469/03_1027_shiyousyo_1.pdf",
+        "edition": "令和8年度施工 街路樹診断業務（その1）",
         "pdf_pages": [
           12
         ],
-        "sheet": null
+        "sheet": null,
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "札幌市",
@@ -544,16 +580,22 @@
     "stage_label": "外観・専門診断",
     "scope": "individual_contract",
     "status": "pdf_example",
-    "verified_at": "2026-10-20",
-    "limitations": [],
+    "verified_at": "2026-12-19",
+    "limitations": [
+      "個別発注仕様。Excel成果品の指定と編集用xlsx原本の公開は別。"
+    ],
     "sources": [
       {
-        "url": "https://www.city.sapporo.jp/ryokuka/nyuusatsu/keiyakujouhou/ippan-koubo/2026/2026_1027/documents/03_1027_shiyousyo.pdf",
-        "edition": "令和8年度・街路樹診断業務（その1）個別仕様",
+        "url": "https://www.city.sapporo.jp/documents/213469/03_1027_shiyousyo_1.pdf",
+        "edition": "令和8年度施工 街路樹診断業務（その1）",
         "pdf_pages": [
           13
         ],
-        "sheet": null
+        "sheet": null,
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "札幌市",
@@ -566,17 +608,23 @@
     "stage_label": "外観・専門診断",
     "scope": "individual_contract",
     "status": "pdf_form",
-    "verified_at": "2026-10-20",
-    "limitations": [],
+    "verified_at": "2026-12-19",
+    "limitations": [
+      "個別発注仕様。Excel成果品の指定と編集用xlsx原本の公開は別。"
+    ],
     "sources": [
       {
-        "url": "https://www.city.sapporo.jp/ryokuka/nyuusatsu/keiyakujouhou/ippan-koubo/2026/2026_1027/documents/03_1027_shiyousyo.pdf",
-        "edition": "令和8年度・街路樹診断業務（その1）個別仕様",
+        "url": "https://www.city.sapporo.jp/documents/213469/03_1027_shiyousyo_1.pdf",
+        "edition": "令和8年度施工 街路樹診断業務（その1）",
         "pdf_pages": [
           14,
           15
         ],
-        "sheet": null
+        "sheet": null,
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "札幌市",
@@ -723,10 +771,12 @@
     "scope": "issuer_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "公開配布Excel4シートには含まれない。PDFから作成した帳票は公式配布Excelと呼ばない。"
+    ],
     "sources": [
       {
-        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051877.pdf",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
         "edition": "令和3年度",
         "pdf_pages": [
           35
@@ -736,7 +786,11 @@
         ],
         "example_pdf_pages": [
           36
-        ]
+        ],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "東京都",
@@ -750,10 +804,12 @@
     "scope": "issuer_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "公開配布Excel4シートには含まれない。PDFから作成した帳票は公式配布Excelと呼ばない。"
+    ],
     "sources": [
       {
-        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051877.pdf",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
         "edition": "令和3年度",
         "pdf_pages": [
           37
@@ -763,7 +819,11 @@
         ],
         "example_pdf_pages": [
           38
-        ]
+        ],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "東京都",
@@ -777,10 +837,12 @@
     "scope": "issuer_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "公開配布Excel4シートには含まれない。PDFから作成した帳票は公式配布Excelと呼ばない。"
+    ],
     "sources": [
       {
-        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051877.pdf",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
         "edition": "令和3年度",
         "pdf_pages": [
           39
@@ -790,7 +852,11 @@
         ],
         "example_pdf_pages": [
           40
-        ]
+        ],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "東京都",
@@ -804,10 +870,12 @@
     "scope": "issuer_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "公開配布Excel4シートには含まれない。PDFから作成した帳票は公式配布Excelと呼ばない。"
+    ],
     "sources": [
       {
-        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051877.pdf",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
         "edition": "令和3年度",
         "pdf_pages": [
           41
@@ -817,7 +885,11 @@
         ],
         "example_pdf_pages": [
           42
-        ]
+        ],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "東京都",
@@ -831,10 +903,12 @@
     "scope": "issuer_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "公開配布Excel4シートには含まれない。PDFから作成した帳票は公式配布Excelと呼ばない。"
+    ],
     "sources": [
       {
-        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051877.pdf",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
         "edition": "令和3年度",
         "pdf_pages": [
           43
@@ -844,7 +918,11 @@
         ],
         "example_pdf_pages": [
           44
-        ]
+        ],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "東京都",
@@ -858,10 +936,12 @@
     "scope": "issuer_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "公開配布Excel4シートには含まれない。PDFから作成した帳票は公式配布Excelと呼ばない。"
+    ],
     "sources": [
       {
-        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051877.pdf",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
         "edition": "令和3年度",
         "pdf_pages": [
           45
@@ -871,7 +951,11 @@
         ],
         "example_pdf_pages": [
           46
-        ]
+        ],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "東京都",
@@ -885,10 +969,12 @@
     "scope": "issuer_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "公開配布Excel4シートには含まれない。PDFから作成した帳票は公式配布Excelと呼ばない。"
+    ],
     "sources": [
       {
-        "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051877.pdf",
+        "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
         "edition": "令和3年度",
         "pdf_pages": [
           51,
@@ -898,7 +984,11 @@
           153,
           154
         ],
-        "example_pdf_pages": []
+        "example_pdf_pages": [],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 200
+        }
       }
     ],
     "issuer": "東京都",
@@ -912,7 +1002,9 @@
     "scope": "issuer_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "公園施設全体を扱う票は樹木専用カルテと区別。"
+    ],
     "sources": [
       {
         "url": "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf",
@@ -939,7 +1031,9 @@
     "scope": "issuer_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "公園施設全体を扱う票は樹木専用カルテと区別。"
+    ],
     "sources": [
       {
         "url": "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf",
@@ -964,7 +1058,9 @@
     "scope": "issuer_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "公園樹用。街路樹用とは別の様式。"
+    ],
     "sources": [
       {
         "url": "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf",
@@ -991,7 +1087,9 @@
     "scope": "issuer_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "公園樹用。街路樹用とは別の様式。"
+    ],
     "sources": [
       {
         "url": "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf",
@@ -1018,7 +1116,9 @@
     "scope": "national_reference",
     "status": "editable_original",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "定期点検用の参考様式。"
+    ],
     "sources": [
       {
         "url": "https://www.mlit.go.jp/toshi/park/content/001414803.pdf",
@@ -1048,7 +1148,9 @@
     "scope": "national_reference",
     "status": "editable_original",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "定期点検用の参考様式。"
+    ],
     "sources": [
       {
         "url": "https://www.mlit.go.jp/toshi/park/content/001414803.pdf",
@@ -1078,7 +1180,9 @@
     "scope": "national_reference",
     "status": "editable_original",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "国の参考様式。外観・機器・総合判定の欄を混同しない。"
+    ],
     "sources": [
       {
         "url": "https://www.mlit.go.jp/toshi/park/content/001414803.pdf",
@@ -1110,7 +1214,10 @@
     "scope": "individual_contract",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "目視によるおおよその危険度。対応要否は監督職員との協議で決定する旨を票に明記。",
+      "収録時点の個別発注添付資料。現在は公式掲載が確認できない。"
+    ],
     "sources": [
       {
         "url": "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/kouji/2026/000623_07_10231139.pdf",
@@ -1120,7 +1227,11 @@
           30
         ],
         "printed_pages": null,
-        "example_pdf_pages": []
+        "example_pdf_pages": [],
+        "link_check": {
+          "date": "2026-12-19",
+          "status": 404
+        }
       }
     ],
     "issuer": "京都市",
@@ -1134,7 +1245,9 @@
     "scope": "regional_national_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "R3.10委員会資料にH27.3の旧案とR3.12表記の改訂案の対照。旧票は幹根1〜3と被害大・中・小。改訂案は根元・根、道路支障、危険度、緊急性を独立。H25の試行票は図-5。"
+    ],
     "sources": [
       {
         "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000851898.pdf",
@@ -1146,6 +1259,52 @@
           15
         ],
         "example_pdf_pages": []
+      },
+      {
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000821489.pdf",
+        "edition": "令和3年10月28日配布／旧案ver.1 平成27年3月・改訂案ver.2 令和3年12月表記",
+        "pdf_pages": [
+          19
+        ],
+        "printed_pages": [
+          19
+        ],
+        "example_pdf_pages": [],
+        "role": "旧版・過去の事例との比較"
+      },
+      {
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000821486.pdf",
+        "edition": "令和3年10月28日",
+        "pdf_pages": [
+          18
+        ],
+        "printed_pages": [
+          18
+        ],
+        "example_pdf_pages": [],
+        "role": "旧版・過去の事例との比較"
+      },
+      {
+        "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
+        "edition": "平成31年2月刊／自治体事例は平成29年2月時点",
+        "pdf_pages": [
+          25
+        ],
+        "printed_pages": [
+          "2-24"
+        ],
+        "example_pdf_pages": [],
+        "role": "旧版・過去の事例との比較"
+      },
+      {
+        "url": "https://www.mlit.go.jp/chosahokoku/h25giken/program/kadai/pdf/ippan/kankyo_05.pdf",
+        "edition": "平成25年度 国土交通省技術研究会",
+        "pdf_pages": [
+          4
+        ],
+        "printed_pages": [],
+        "example_pdf_pages": [],
+        "role": "旧版・過去の事例との比較"
       }
     ],
     "issuer": "国交省 東京国道事務所",
@@ -1159,7 +1318,9 @@
     "scope": "regional_national_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "国総研1059号の事例集には旧版の「点検カルテ 写真帳」と巡回日誌の記入例を掲載。"
+    ],
     "sources": [
       {
         "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000851898.pdf",
@@ -1171,6 +1332,18 @@
           16
         ],
         "example_pdf_pages": []
+      },
+      {
+        "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
+        "edition": "平成31年2月刊／自治体事例は平成29年2月時点",
+        "pdf_pages": [
+          25
+        ],
+        "printed_pages": [
+          "2-24"
+        ],
+        "example_pdf_pages": [],
+        "role": "旧版・過去の事例との比較"
       }
     ],
     "issuer": "国交省 東京国道事務所",
@@ -1184,7 +1357,10 @@
     "scope": "regional_national_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "R4.2版にも対応する票あり。公開はPDF。",
+      "国道20号の公開記入例は令和2年12月調査で、R5.3版の記入例ではない。"
+    ],
     "sources": [
       {
         "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000851898.pdf",
@@ -1196,6 +1372,31 @@
           27
         ],
         "example_pdf_pages": []
+      },
+      {
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000821519.pdf",
+        "edition": "令和4年2月",
+        "pdf_pages": [
+          26
+        ],
+        "printed_pages": [
+          24
+        ],
+        "example_pdf_pages": [],
+        "role": "旧版・過去の事例との比較"
+      },
+      {
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000806040.pdf",
+        "edition": "令和2年12月調査／令和3年公開事例",
+        "pdf_pages": [],
+        "printed_pages": [],
+        "example_pdf_pages": [
+          1,
+          2,
+          6,
+          7
+        ],
+        "role": "旧版・過去の事例との比較"
       }
     ],
     "issuer": "国交省 東京国道事務所",
@@ -1209,7 +1410,9 @@
     "scope": "regional_national_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "R4.2版にも対応する票あり。公開はPDF。"
+    ],
     "sources": [
       {
         "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000851898.pdf",
@@ -1221,6 +1424,18 @@
           28
         ],
         "example_pdf_pages": []
+      },
+      {
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000821519.pdf",
+        "edition": "令和4年2月",
+        "pdf_pages": [
+          27
+        ],
+        "printed_pages": [
+          25
+        ],
+        "example_pdf_pages": [],
+        "role": "旧版・過去の事例との比較"
       }
     ],
     "issuer": "国交省 東京国道事務所",
@@ -1234,7 +1449,10 @@
     "scope": "regional_national_manual",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "R4.2版にも対応する票あり。公開はPDF。",
+      "国道20号の再診断資料にも根系掘削の記録あり。R5.3版とは別資料。"
+    ],
     "sources": [
       {
         "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000851898.pdf",
@@ -1246,6 +1464,41 @@
           29
         ],
         "example_pdf_pages": []
+      },
+      {
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000821519.pdf",
+        "edition": "令和4年2月",
+        "pdf_pages": [
+          28
+        ],
+        "printed_pages": [
+          26
+        ],
+        "example_pdf_pages": [],
+        "role": "旧版・過去の事例との比較"
+      },
+      {
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000806040.pdf",
+        "edition": "令和2年12月調査／令和3年公開事例",
+        "pdf_pages": [],
+        "printed_pages": [],
+        "example_pdf_pages": [
+          3,
+          8
+        ],
+        "role": "旧版・過去の事例との比較"
+      },
+      {
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000806313.pdf",
+        "edition": "令和3年2月",
+        "pdf_pages": [
+          8,
+          9,
+          10
+        ],
+        "printed_pages": [],
+        "example_pdf_pages": [],
+        "role": "旧版・過去の事例との比較"
       }
     ],
     "issuer": "国交省 東京国道事務所",
@@ -1259,7 +1512,9 @@
     "scope": "national_reference",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "用紙本体はPDF内。次ページの記入例とは区別。日本語文字層が崩れる箇所はOCR・画像を参照。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059018.pdf",
@@ -1286,7 +1541,9 @@
     "scope": "national_reference",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "用紙本体はPDF内。次ページの記入例とは区別。日本語文字層が崩れる箇所はOCR・画像を参照。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059018.pdf",
@@ -1313,7 +1570,9 @@
     "scope": "national_reference",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "用紙本体はPDF内。次ページの記入例とは区別。日本語文字層が崩れる箇所はOCR・画像を参照。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059018.pdf",
@@ -1340,7 +1599,9 @@
     "scope": "national_reference",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "用紙本体はPDF内。次ページの記入例とは区別。日本語文字層が崩れる箇所はOCR・画像を参照。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059018.pdf",
@@ -1367,7 +1628,9 @@
     "scope": "national_reference",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "用紙本体はPDF内。次ページの記入例とは区別。日本語文字層が崩れる箇所はOCR・画像を参照。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059018.pdf",
@@ -1394,7 +1657,10 @@
     "scope": "national_reference",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "用紙本体はPDF内。次ページの記入例とは区別。日本語文字層が崩れる箇所はOCR・画像を参照。",
+      "国総研669号（H24.1）の対応票を参照可。旧版の名称は「街路樹カルテ（健全度調査）」。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059018.pdf",
@@ -1408,6 +1674,20 @@
         "example_pdf_pages": [
           91
         ]
+      },
+      {
+        "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066912.pdf",
+        "edition": "平成24年1月",
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [
+          "1-65"
+        ],
+        "example_pdf_pages": [
+          4
+        ],
+        "role": "旧版・過去の事例との比較"
       }
     ],
     "issuer": "国土技術政策総合研究所",
@@ -1421,7 +1701,10 @@
     "scope": "national_reference",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "用紙本体はPDF内。次ページの記入例とは区別。日本語文字層が崩れる箇所はOCR・画像を参照。",
+      "国総研669号（H24.1）の対応票を参照可。旧版の名称は「街路樹カルテ（植栽環境調査）」。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059018.pdf",
@@ -1435,6 +1718,20 @@
         "example_pdf_pages": [
           93
         ]
+      },
+      {
+        "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066912.pdf",
+        "edition": "平成24年1月",
+        "pdf_pages": [
+          5
+        ],
+        "printed_pages": [
+          "1-67"
+        ],
+        "example_pdf_pages": [
+          6
+        ],
+        "role": "旧版・過去の事例との比較"
       }
     ],
     "issuer": "国土技術政策総合研究所",
@@ -1448,7 +1745,10 @@
     "scope": "national_reference",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "用紙本体はPDF内。次ページの記入例とは区別。日本語文字層が崩れる箇所はOCR・画像を参照。",
+      "国総研669号（H24.1）の対応票を参照可。旧版の表題は「樹木腐朽割合調査票」。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059018.pdf",
@@ -1462,6 +1762,20 @@
         "example_pdf_pages": [
           95
         ]
+      },
+      {
+        "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066912.pdf",
+        "edition": "平成24年1月",
+        "pdf_pages": [
+          7
+        ],
+        "printed_pages": [
+          "1-69"
+        ],
+        "example_pdf_pages": [
+          8
+        ],
+        "role": "旧版・過去の事例との比較"
       }
     ],
     "issuer": "国土技術政策総合研究所",
@@ -1475,7 +1789,10 @@
     "scope": "national_reference",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "用紙本体はPDF内。次ページの記入例とは区別。日本語文字層が崩れる箇所はOCR・画像を参照。",
+      "国総研669号（H24.1）の対応票を参照可。旧版の表題は「貫入抵抗値調査票」。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059018.pdf",
@@ -1489,6 +1806,20 @@
         "example_pdf_pages": [
           97
         ]
+      },
+      {
+        "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066912.pdf",
+        "edition": "平成24年1月",
+        "pdf_pages": [
+          9
+        ],
+        "printed_pages": [
+          "1-71"
+        ],
+        "example_pdf_pages": [
+          10
+        ],
+        "role": "旧版・過去の事例との比較"
       }
     ],
     "issuer": "国土技術政策総合研究所",
@@ -1502,7 +1833,10 @@
     "scope": "national_reference",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "用紙本体はPDF内。次ページの記入例とは区別。日本語文字層が崩れる箇所はOCR・画像を参照。",
+      "国総研669号（H24.1）の対応票を参照可。旧版の表題は「根系腐朽調査票」。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059018.pdf",
@@ -1516,6 +1850,20 @@
         "example_pdf_pages": [
           99
         ]
+      },
+      {
+        "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066912.pdf",
+        "edition": "平成24年1月",
+        "pdf_pages": [
+          11
+        ],
+        "printed_pages": [
+          "1-73"
+        ],
+        "example_pdf_pages": [
+          12
+        ],
+        "role": "旧版・過去の事例との比較"
       }
     ],
     "issuer": "国土技術政策総合研究所",
@@ -1529,7 +1877,10 @@
     "scope": "national_reference",
     "status": "pdf_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "用紙本体はPDF内。次ページの記入例とは区別。日本語文字層が崩れる箇所はOCR・画像を参照。",
+      "国総研669号（H24.1）の対応票を参照可。旧版にも「街路樹カルテ総括表」あり。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059018.pdf",
@@ -1541,6 +1892,18 @@
           "1-99"
         ],
         "example_pdf_pages": []
+      },
+      {
+        "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066912.pdf",
+        "edition": "平成24年1月",
+        "pdf_pages": [
+          15
+        ],
+        "printed_pages": [
+          "1-77"
+        ],
+        "example_pdf_pages": [],
+        "role": "旧版・過去の事例との比較"
       }
     ],
     "issuer": "国土技術政策総合研究所",
@@ -1554,7 +1917,9 @@
     "scope": "historical_case",
     "status": "historical_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "平成29年2月時点の自治体事例。現行指定の証拠にはしない。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
@@ -1579,7 +1944,9 @@
     "scope": "historical_case",
     "status": "historical_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "平成29年2月時点の自治体事例。現行指定の証拠にはしない。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
@@ -1604,7 +1971,9 @@
     "scope": "historical_case",
     "status": "historical_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "平成29年2月時点の自治体事例。現行指定の証拠にはしない。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
@@ -1629,7 +1998,9 @@
     "scope": "historical_case",
     "status": "historical_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "平成29年2月時点の自治体事例。現行指定の証拠にはしない。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
@@ -1654,7 +2025,9 @@
     "scope": "historical_case",
     "status": "historical_form",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "平成29年2月時点の自治体事例。現行指定の証拠にはしない。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
@@ -1679,7 +2052,10 @@
     "scope": "historical_case",
     "status": "historical_example",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "平成29年2月時点の自治体事例。現行指定の証拠にはしない。",
+      "台帳の検索名と原票の表記が異なる。PDF58頁の簡易診断（ケヤキ樹勢診断）の票内表題は「外観診断調査票（表）」。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
@@ -1704,7 +2080,9 @@
     "scope": "historical_case",
     "status": "historical_example",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "平成29年2月時点の自治体事例。現行指定の証拠にはしない。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
@@ -1729,7 +2107,9 @@
     "scope": "historical_case",
     "status": "historical_example",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "平成29年2月時点の自治体事例。現行指定の証拠にはしない。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
@@ -1754,7 +2134,10 @@
     "scope": "historical_case",
     "status": "historical_example",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "平成29年2月時点の自治体事例。現行指定の証拠にはしない。",
+      "台帳の検索名と原票の表記が異なる。PDF67頁の②樹木健全度調査の左票は「外観診断カルテ」。植栽環境調査の票と区別する。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
@@ -1779,7 +2162,9 @@
     "scope": "historical_case",
     "status": "historical_example",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "平成29年2月時点の自治体事例。現行指定の証拠にはしない。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
@@ -1804,7 +2189,9 @@
     "scope": "historical_case",
     "status": "historical_example",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "平成29年2月時点の自治体事例。現行指定の証拠にはしない。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
@@ -1829,7 +2216,10 @@
     "scope": "historical_case",
     "status": "historical_example",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "平成29年2月時点の自治体事例。現行指定の証拠にはしない。",
+      "台帳の検索名と原票の表記が異なる。PDF84頁の③簡易診断の票内表題は「街路樹診断カルテ」、番号は様式3-1。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
@@ -1854,7 +2244,11 @@
     "scope": "historical_case",
     "status": "historical_example",
     "verified_at": "2026-11-13",
-    "limitations": [],
+    "limitations": [
+      "平成29年2月時点の自治体事例。現行指定の証拠にはしない。",
+      "使用機器欄にピカスの選択肢。掲載された記入例はレジストグラフ測定で、PiCUS専用帳票・Excel配布の証拠ではない。",
+      "台帳の検索名と原票の表記が異なる。PDF84頁の④樹木健全度調査の票内表題は「機器調査Ⅰカルテ」、番号は様式3-2。"
+    ],
     "sources": [
       {
         "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn1059pdf/Ks1059013.pdf",
@@ -1870,5 +2264,307 @@
     ],
     "issuer": "福岡市",
     "prefecture": "福岡県"
+  },
+  {
+    "id": "ktr-h25-diagnosis",
+    "profile_id": "tokyo-kokudo",
+    "name": "従来の街路樹診断カルテ（図-4）",
+    "stage_label": "外観・専門診断",
+    "scope": "historical_case",
+    "status": "historical_form",
+    "verified_at": "2026-12-01",
+    "limitations": [
+      "外観診断のチェックリストと健全度A〜E。図-5の点検カルテやR5.3の詳細診断票とは版・用途が異なる。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/chosahokoku/h25giken/program/kadai/pdf/ippan/kankyo_05.pdf",
+        "edition": "平成25年度 国土交通省技術研究会",
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [],
+        "example_pdf_pages": []
+      }
+    ],
+    "issuer": "国交省 東京国道事務所",
+    "prefecture": "東京都"
+  },
+  {
+    "id": "ktr-h25-damage-list",
+    "profile_id": "tokyo-kokudo",
+    "name": "幹の異常・被害箇所一覧表（表-3・抜粋）",
+    "stage_label": "集計・履歴",
+    "scope": "historical_case",
+    "status": "historical_example",
+    "verified_at": "2026-12-01",
+    "limitations": [
+      "幹の異常・被害の位置と内容を一覧化し、経過観察に使った例。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.mlit.go.jp/chosahokoku/h25giken/program/kadai/pdf/ippan/kankyo_05.pdf",
+        "edition": "平成25年度 国土交通省技術研究会",
+        "pdf_pages": [
+          5
+        ],
+        "printed_pages": [],
+        "example_pdf_pages": []
+      }
+    ],
+    "issuer": "国交省 東京国道事務所",
+    "prefecture": "東京都"
+  },
+  {
+    "id": "ktr-r3-database",
+    "profile_id": "tokyo-kokudo",
+    "name": "点検結果のデータベース入力例（旧案・改訂案）",
+    "stage_label": "集計・履歴",
+    "scope": "historical_case",
+    "status": "historical_example",
+    "verified_at": "2026-12-01",
+    "limitations": [
+      "改訂案では判定会議、有識者意見、対応実施を一覧に記録。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000821489.pdf",
+        "edition": "令和3年10月28日配布／旧案ver.1 平成27年3月・改訂案ver.2 令和3年12月表記",
+        "pdf_pages": [
+          21,
+          22
+        ],
+        "printed_pages": [
+          21,
+          22
+        ],
+        "example_pdf_pages": []
+      }
+    ],
+    "issuer": "国交省 東京国道事務所",
+    "prefecture": "東京都"
+  },
+  {
+    "id": "ktr-route20-example",
+    "profile_id": "tokyo-kokudo",
+    "name": "国道20号ユリノキの健全度調査カルテ・写真・根系調査（記入例）",
+    "stage_label": "外観・専門診断",
+    "scope": "historical_case",
+    "status": "historical_example",
+    "verified_at": "2026-12-01",
+    "limitations": [
+      "東京国道事務所の配布リンク名は「点検カルテ」。中身は健全度調査等で、R5.3の一次点検カルテとは用途が異なる。報告書は国総研1059号等を参照。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000806040.pdf",
+        "edition": "令和2年12月調査／令和3年公開事例",
+        "pdf_pages": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "printed_pages": [],
+        "example_pdf_pages": []
+      },
+      {
+        "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000806313.pdf",
+        "edition": "令和3年2月",
+        "pdf_pages": [
+          3,
+          8,
+          9,
+          10
+        ],
+        "printed_pages": [],
+        "example_pdf_pages": [],
+        "role": "旧版・過去の事例との比較"
+      }
+    ],
+    "issuer": "国交省 東京国道事務所",
+    "prefecture": "東京都"
+  },
+  {
+    "id": "nilim-669-preliminary",
+    "profile_id": "nilim-669",
+    "name": "予備診断カルテ",
+    "stage_label": "外観・専門診断",
+    "scope": "national_reference",
+    "status": "pdf_form",
+    "verified_at": "2026-12-01",
+    "limitations": [
+      "樹勢A〜E、欠陥の有無・部位・大小、健全度調査・緊急的改善措置の要否。1059号の簡易診断カルテは後版。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066912.pdf",
+        "edition": "平成24年1月",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          "1-63"
+        ],
+        "example_pdf_pages": [
+          2
+        ]
+      },
+      {
+        "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066907.pdf",
+        "edition": "平成24年1月",
+        "pdf_pages": [
+          4
+        ],
+        "printed_pages": [
+          "1-16"
+        ],
+        "example_pdf_pages": [],
+        "role": "旧版・過去の事例との比較"
+      }
+    ],
+    "issuer": "国土技術政策総合研究所",
+    "prefecture": "全国"
+  },
+  {
+    "id": "nilim-669-fall-cause",
+    "profile_id": "nilim-669",
+    "name": "倒伏等発生原因調査票",
+    "stage_label": "倒伏等の原因調査",
+    "scope": "national_reference",
+    "status": "pdf_form",
+    "verified_at": "2026-12-01",
+    "limitations": [
+      "倒伏等の発生状況、気象、根返り・幹折れ・根折れ、植栽基盤、生育経過を調べる票。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.nilim.go.jp/lab/bcg/siryou/tnn/tnn0669pdf/ks066912.pdf",
+        "edition": "平成24年1月",
+        "pdf_pages": [
+          13
+        ],
+        "printed_pages": [
+          "1-75"
+        ],
+        "example_pdf_pages": [
+          14
+        ]
+      }
+    ],
+    "issuer": "国土技術政策総合研究所",
+    "prefecture": "全国"
+  },
+  {
+    "id": "nagoya-kokudo-primary",
+    "profile_id": "nagoya-kokudo-case",
+    "name": "街路樹簡易診断シート（一次・表-1）",
+    "stage_label": "外観・専門診断",
+    "scope": "historical_case",
+    "status": "historical_form",
+    "verified_at": "2026-12-01",
+    "limitations": [
+      "項目ごとに①・②・③。倒木に直結する重要4項目の③を二次診断の要否に用いる。国道19号の適用例。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cbr.mlit.go.jp/kikaku/2022kannai/pdf/te10.pdf",
+        "edition": "令和4年度の技術報告／転載された様式の出典は名古屋市緑政土木局 平成17年10月",
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [],
+        "example_pdf_pages": []
+      }
+    ],
+    "issuer": "名古屋市緑政土木局（様式の出典）／名古屋国道事務所（適用例）",
+    "prefecture": "愛知県"
+  },
+  {
+    "id": "nagoya-kokudo-secondary",
+    "profile_id": "nagoya-kokudo-case",
+    "name": "街路樹倒木危険度簡易診断シート（二次・表-2）",
+    "stage_label": "外観・専門診断",
+    "scope": "historical_case",
+    "status": "historical_form",
+    "verified_at": "2026-12-01",
+    "limitations": [
+      "1〜3の所見を記録し、A（ほぼ健全）・B（専門家による樹木診断）・C（伐採）を判定。詳細診断の区分は別。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cbr.mlit.go.jp/kikaku/2022kannai/pdf/te10.pdf",
+        "edition": "令和4年度の技術報告／転載された様式の出典は名古屋市緑政土木局 平成17年10月",
+        "pdf_pages": [
+          3
+        ],
+        "printed_pages": [],
+        "example_pdf_pages": []
+      }
+    ],
+    "issuer": "名古屋市緑政土木局（様式の出典）／名古屋国道事務所（適用例）",
+    "prefecture": "愛知県"
+  },
+  {
+    "id": "asahikawa-kokudo-care",
+    "profile_id": "asahikawa-kokudo",
+    "name": "参考－保育管理カルテ（案）",
+    "stage_label": "集計・履歴",
+    "scope": "historical_case",
+    "status": "historical_example",
+    "verified_at": "2026-12-01",
+    "limitations": [
+      "位置KP、植栽基盤、樹形・樹勢、野鼠・除雪等の被害、月別作業と総合評価を記録する例。"
+    ],
+    "sources": [
+      {
+        "url": "https://www.hkd.mlit.go.jp/as/douro_keikaku/vkvvn800000013xn-att/ryokuka4-5.pdf",
+        "edition": "平成15年度版（平成16年1月）",
+        "pdf_pages": [
+          1
+        ],
+        "printed_pages": [
+          35
+        ],
+        "example_pdf_pages": []
+      }
+    ],
+    "issuer": "北海道開発局 旭川開発建設部",
+    "prefecture": "北海道"
+  },
+  {
+    "id": "pml-kokudo-example",
+    "profile_id": "pml-gairojyu-note",
+    "name": "「国道版の様式」の見本（街路樹Note）",
+    "stage_label": "巡視・点検",
+    "scope": "product_example",
+    "status": "image_example",
+    "verified_at": "2026-12-01",
+    "limitations": [
+      "樹勢・樹形1〜5、枝1〜6、幹1・2、根株・根系、部位別の処置、管理者記入欄。元の行政票・編集用原本は未特定。"
+    ],
+    "sources": [
+      {
+        "url": "https://go-park.net/wp-content/uploads/2017/10/kokudo1-418x550.png",
+        "edition": "2019年2月対応の掲載見本。行政原票の版は不明",
+        "section": "国道版の様式の見本画像（全体）",
+        "role": "製品見本。行政の原票ではない。"
+      },
+      {
+        "url": "https://go-park.net/gairojyu/",
+        "edition": "国道版への対応は2019年2月と記載",
+        "section": "国道版の様式に対応(2019年2月)",
+        "role": "製品見本。行政の原票ではない。"
+      }
+    ],
+    "issuer": "株式会社公園マネジメント研究所",
+    "prefecture": "全国"
   }
 ]

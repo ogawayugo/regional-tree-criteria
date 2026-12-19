@@ -1,12 +1,14 @@
 # 浜松市（静岡県）
 
-**対象**　街路樹定期巡回
+**対象**　街路樹の定期巡回と、別文書にある通常巡回・簡易診断の様式
 
 ## 収録資料
 
-- [街路樹定期巡回要領](https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf)（定期巡回要領（制定年月は本カードでは記載しない））　PDF頁＝紙面頁+4（収録箇所）　リンク確認記録なし
+- [街路樹定期巡回要領](https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf)（定期巡回要領（制定年月は本カードでは記載しない））　PDF頁＝紙面頁+4（収録箇所）　リンク確認 200（2026-12-19）
 
-過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。
+- [浜松市街路樹点検・診断ガイドライン](https://www.city.hamamatsu.shizuoka.jp/documents/172743/gairojyutennkennshinndanngaidorain.pdf)（令和8年1月）　リンク確認 200（2026-12-19）
+
+定期巡回要領は過去調査を継承（2026-11-13/15）。2026-12-19にガイドラインの表紙と様式を照合。
 
 ## 段階別の記載
 
@@ -16,9 +18,21 @@
 
 出典　[街路樹定期巡回要領（定期巡回要領（制定年月は本カードでは記載しない）） PDF10～13頁／紙面6～9頁／本文](https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf)
 
+### 2. 通常巡回・簡易診断／様式　原典照合記録あり
+
+ガイドラインの様式1は通常巡回票、様式2は簡易診断カルテ。定期巡回要領の1～5の評価とは別の文書・工程として扱う。
+
+出典　[浜松市街路樹点検・診断ガイドライン（令和8年1月） PDF21頁／様式-1](https://www.city.hamamatsu.shizuoka.jp/documents/172743/gairojyutennkennshinndanngaidorain.pdf#page=21)（2026-12-19 照合）
+
+出典　[浜松市街路樹点検・診断ガイドライン（令和8年1月） PDF22頁／様式-2](https://www.city.hamamatsu.shizuoka.jp/documents/172743/gairojyutennkennshinndanngaidorain.pdf#page=22)（2026-12-19 照合）
+
+## 原典照合の範囲
+
+該当箇所を原典と照合。個別契約への適用は未確認。
+
 ## 未収録・未確認の範囲
 
-点検診断ガイドラインの判定条件は未収録。
+点検・診断ガイドラインの判定条件は未収録。
 
 対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。
 
