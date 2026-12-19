@@ -1,4 +1,4 @@
-"""基準台帳からカードと索引を生成し、出典と配布物を検査する。"""
+"""台帳からカード、索引、帳票一覧を生成し、出典と配布物を検査する。"""
 import argparse
 import hashlib
 import json
@@ -18,6 +18,11 @@ PREFS = """北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県
 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県""".split()
 STATUS = {"checked": "原典照合済み", "conflict": "⚠️ 資料内不一致", "boundary": "収録範囲の限界"}
+SCOPES = {"issuer_manual": "自治体の手引・指針", "regional_national_manual": "直轄国道の事務所別様式",
+          "national_reference": "国の参考様式", "individual_contract": "個別発注",
+          "historical_case": "過去の事例", "product_example": "民間製品の見本"}
+FORM_STATUS = {"editable_original": "編集用原本", "pdf_form": "PDF様式", "pdf_example": "PDF記入例",
+               "historical_example": "過去の記入例", "historical_form": "過去の様式", "image_example": "見本画像"}
 FORBIDDEN = ("AI" + "診断", "診断" + "保証", "樹木医が" + "作った", "ゼロ知識" + "暗号化", "運営も" + "読めない")
 
 def require(ok, where):
@@ -80,18 +85,18 @@ def validate(data, forms):
                         require((page if k.endswith("page") else string)(s[k]), fid + " / " + k)
                 require(location(s), fid + " 出典位置")
                 fields(s, "checked_at verification")
-                date.fromisoformat(s["checked_at"])
+                require(date.fromisoformat(s["checked_at"]).isoformat() == s["checked_at"], fid + " checked_at")
+    titles = {d["url"]: d["title"] for d in sources}
     for fid, f in rows(forms).items():
         fields(f, "profile_id issuer prefecture name stage_label scope status verified_at")
         date.fromisoformat(f["verified_at"])
-        require(f["scope"] in ("issuer_manual", "national_reference", "historical_case", "product_example",
-                               "individual_contract", "regional_national_manual"), fid)
-        require(f["status"] in ("editable_original", "pdf_form", "pdf_example", "historical_example", "historical_form", "image_example"), fid)
+        require(f["scope"] in SCOPES and f["status"] in FORM_STATUS, fid)
         require(f["prefecture"] in PREFS + ["全国"] and strings(f["limitations"]), fid)
         require(isinstance(f["sources"], list) and f["sources"], fid)
         sources.extend(f["sources"])
         for s in f["sources"]:
-            fields(s, "url edition")
+            fields(s, "url title edition")
+            require(titles.setdefault(s["url"], s["title"]) == s["title"], fid + " 同一URLの資料名が不一致")
             positions = ("pdf_pages", "printed_pages", "example_pdf_pages")
             for k in positions:
                 values = s.get(k)
@@ -166,7 +171,7 @@ def render_card(c, limits):
             lines.append(f["scope"] + "（" + "・".join(f["facility"]) + "）")
         lines.append(f["text"])
         for s in f["sources"]:
-            when = "（" + s["checked_at"] + " 照合）" if "checked_at" in s else ""
+            when = "（" + s["checked_at"] + " 照合）"
             lines.append("出典　" + citation(s, docs[s["doc_id"]]) + when)
         if f.get("must_show_with"):
             lines.append("**必ず併記**　" + "、".join(f"項目{numbers[i]}" for i in f["must_show_with"]))
@@ -182,7 +187,7 @@ def render_card(c, limits):
     if notes:
         lines.extend(["## 原典照合の範囲", *notes])
     lines.extend(["## 未収録・未確認の範囲", *c["boundaries"], limits,
-                  "最新版・個別契約への適用は要確認。[帳票台帳](../forms.json)でも発行主体・版・位置を照合する。",
+                  "最新版・個別契約への適用は要確認。[帳票一覧](../forms.md)でも発行主体・版・位置を照合する。",
                   "[地域と管理者の索引へ](../index.md)"])
     return "\n\n".join(lines) + "\n"
 
@@ -215,10 +220,40 @@ def render_index(cards, forms):
     extra = [f for f in forms if f["profile_id"] not in cards]
     names = {"nilim-1059": "国総研1059号", "nilim-669": "国総研669号", "pml-gairojyu-note": "民間製品の見本"}
     issuers = "、".join(dict.fromkeys(names.get(f["profile_id"], f["issuer"]) for f in extra))
-    lines.extend(["", "## 帳票・カルテの所在", "", f"[帳票台帳](forms.json)の全{len(forms)}件から発行主体・版・段階・様式名を照合する。",
+    lines.extend(["", "## 帳票・カルテの所在", "", f"[帳票一覧](forms.md)の全{len(forms)}件から発行主体・版・段階・様式名を照合する。",
                   f"カード外の{len(extra)}件（{issuers}）も含む。帳票だけから判定基準を推定しない。",
-                  "", "[基準台帳](criteria.json)からカードと索引を生成。帳票の所在は帳票台帳に収録。"])
+                  "", "[基準台帳](criteria.json)からカードと索引を、[帳票台帳](forms.json)から帳票一覧を生成。"])
     return "\n".join(lines) + "\n"
+
+def form_source(s):
+    parts = []
+    for key, label in (("pdf_pages", "PDF"), ("printed_pages", "紙面"), ("example_pdf_pages", "記入例PDF")):
+        if s.get(key):
+            parts.append(label + "・".join(map(str, s[key])) + "頁")
+    if s.get("sheet"):
+        parts.append("シート「" + s["sheet"] + "」")
+    if s.get("section"):
+        parts.append(s["section"])
+    pages = s.get("pdf_pages") or s.get("example_pdf_pages")
+    url = s["url"] + (f"#page={pages[0]}" if pages else "")
+    role = s["role"] + "　" if s.get("role") else ""
+    return f"{role}[{s['title']}（{s['edition']}） {'／'.join(parts)}]({url})"
+
+def render_forms(forms):
+    lines = [f"# 点検票・診断カルテの一覧（全{len(forms)}件）", "",
+             "発行主体や帳票名でページ内を検索し、資料名のリンクから原典を開く。PDF頁はファイルの先頭から数え、紙面頁は印刷された番号を示す。", "",
+             "## 凡例", "", "自治体の手引・指針と直轄国道の事務所別様式は、管理者と版を確認する。国の参考様式は、契約での指定を意味しない。",
+             "個別発注はその契約に限る。過去の事例や民間製品の見本は現行の指定様式として扱わない。記入例と編集用原本を区別する。", "",
+             "## 位置づけ別の帳票一覧", "",
+             "|位置づけ・形式|発行主体|帳票名|段階|資料名・版・出典位置|注意事項|", "|---|---|---|---|---|---|"]
+    order = {key: n for n, key in enumerate(SCOPES)}
+    for f in sorted(forms, key=lambda f: (order[f["scope"]], f["issuer"])):
+        kind = SCOPES[f["scope"]] + "<br>" + FORM_STATUS[f["status"]]
+        sources = "<br>".join(map(form_source, f["sources"]))
+        notes = "<br>".join(f["limitations"]) or "—"
+        cells = (kind, f["issuer"], f["name"], f["stage_label"], sources, notes)
+        lines.append("|" + "|".join(x.replace("|", r"\|") for x in cells) + "|")
+    return "\n".join(lines + ["", "[地域と管理者の索引](index.md)　[帳票台帳（JSON）](forms.json)", ""])
 
 # 単に再生成しても見逃す、旧根拠台帳の重要な記載と併記条件。
 def regression(cards, pages):
@@ -230,7 +265,7 @@ def regression(cards, pages):
             "osaka.target": "点検・フォローアップで要診断木となった高木",
             "osaka.overall": "樹木医診断の総合判定はA/B/C/D1/D2の5区分で、表5-12の注記ではB～D2が基本、Aの基準は参考。",
             "osaka.followup": "フォローアップ点検の区分はB/要診断木/D2。",
-            "osaka.conflict": "D2の名称は表6-1では危険木、同頁6.5の本文では枯死。名称を独断で統一しない。"},
+            "osaka.conflict": "表6-1の「要診断木」は同頁6.5の本文で「要注意木」、D2は表で「危険木」、本文で「枯死」"},
         "hokkaido": {
             "hokkaido.main-first": "一次はA～D", "hokkaido.main-second": "二次はA/B1/B2/C",
             "hokkaido.second": "様式2の二次診断欄はA/B1/B2/C。",
@@ -258,7 +293,7 @@ def regression(cards, pages):
             for s in f["sources"]:
                 doc = docs[s["doc_id"]]
                 require(seen.setdefault(s["source_id"], s) == s, fid + " 同一出典の不整合")
-                require(s["checked_at"] == "2026-12-19" and s["section"], fid)
+                require(re.fullmatch(r"\d{4}-\d{2}-\d{2}", s["checked_at"]) and s["section"], fid)
                 require(s["printed_page"] and s["pdf_page"] and citation(s, doc) in body, fid)
         for group in ({"osaka.target", "osaka.overall"}, {"osaka.followup", "osaka.conflict"},
                       {"hitachi.text", "hitachi.table", "hitachi.conflict"}):
@@ -334,6 +369,7 @@ def main():
     cards, urls = validate(data, forms)
     pages = {REF / "cards" / (k + ".md"): render_card(c, data["limitations"]) for k, c in cards.items()}
     pages[REF / "index.md"] = render_index(cards, forms)
+    pages[REF / "forms.md"] = render_forms(forms)
     regression(cards, pages)
     for path, content in pages.items():
         expected = content.encode("utf-8")

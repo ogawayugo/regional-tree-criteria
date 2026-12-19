@@ -176,6 +176,7 @@
         }
       ],
       "boundaries": [
+        "札幌市内の道道や指定区間外の一般国道は、対象区間の道路管理者を確認する。市の管理区間に道の資料を自動適用しない。",
         "段階ごとに意味が異なるため同じ文字をそのまま対応させない。三次診断の具体的な判定条件は未収録。",
         "旭川開発建設部の保育管理カルテ（案）は直轄国道の別資料。帳票台帳では過去の事例として扱う。"
       ]
@@ -300,12 +301,12 @@
         },
         {
           "id": "sapporo.overall",
-          "kind": "総合評価",
+          "kind": "基本条件と例外",
           "stage": "総合評価",
           "facility": [
             "街路樹"
           ],
-          "text": "容姿・健全度から1（健全）／2（要観察）／3（危険）を総合評価する。腐朽位置から倒木・幹折れにつながる、根株腐朽が著しく進んでいる、根元が揺らぎ放置で倒木のおそれがあるといった危険があれば、診断結果にかかわらず3とする。",
+          "text": "総合評価は1（健全）／2（要観察）／3（危険）の3段階。表の1は容姿診断1～2（6項目に3がなく平均2.0未満）と健全度診断1。2は容姿診断2～3（6項目の平均2.0以上）と健全度診断2～3。3は容姿診断4と健全度診断4。2の条件でも腐朽の位置などから倒木の危険があれば3とする。腐朽の位置による倒木・幹折れのおそれ、根株の著しい腐朽、放置すると倒木につながる根元の揺らぎのいずれかで倒木の危険があれば、診断結果にかかわらず3とする。",
           "status": "checked",
           "sources": [
             {
@@ -347,7 +348,8 @@
       ],
       "boundaries": [
         "その6を含む他契約、他年度、北海道管理道路へ自動適用しない。",
-        "容姿診断の「多く」の件数はこの仕様書に定義がない。平均点だけで判定せず、日本緑化センターの基準でも補わない。"
+        "容姿診断の「多く」の件数はこの仕様書に定義がない。平均点だけで判定せず、日本緑化センターの基準でも補わない。",
+        "総合評価で容姿診断と健全度診断が別の行に該当するときの優先順位は、明示された危険時の例外を除き、表に記載がない。"
       ]
     },
     {
@@ -702,6 +704,7 @@
         }
       ],
       "boundaries": [
+        "さいたま市内の県道や指定区間外の一般国道は、対象区間の道路管理者を確認する。市の管理区間に県の資料を自動適用しない。",
         "マニュアル本文と判定基準（B3等の定義を含む）の公開原典は未収録。個別業務の発注仕様書・貸与資料を発注者に確認する。",
         "仙台市や熊谷市など他自治体のA/B1/B2/B3/Cの定義を埼玉県の基準に流用しない。"
       ],
@@ -795,7 +798,7 @@
           "title": "街路樹診断等マニュアル 本文",
           "edition": "令和3年度",
           "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051876",
-          "landing": "https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1",
+          "landing": "https://www.kensetsu.metro.tokyo.lg.jp/park/ryokuka/hyoushi/hyoushi7-1",
           "page_offset": "PDF頁＝紙面頁+5",
           "sha256": "195a70660b66e056c0bdb65340a195dee9ad902826e853835c0d96c318bb8f7e",
           "link_check": {
@@ -809,7 +812,7 @@
           "title": "街路樹診断等マニュアル 参考資料",
           "edition": "令和3年度",
           "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877",
-          "landing": "https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1",
+          "landing": "https://www.kensetsu.metro.tokyo.lg.jp/park/ryokuka/hyoushi/hyoushi7-1",
           "page_offset": "PDF頁＝紙面頁−102",
           "sha256": "ec10df524400df4743287c4f941ec0474e5640afb5bf601e3a0b0bb2b9c2039c",
           "link_check": {
@@ -823,7 +826,7 @@
           "title": "街路樹診断等マニュアル 正誤表",
           "edition": "令和3年6月30日",
           "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000052980",
-          "landing": "https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1",
+          "landing": "https://www.kensetsu.metro.tokyo.lg.jp/park/ryokuka/hyoushi/hyoushi7-1",
           "sha256": "e75d5f5cf0543b1a53748ddeb7a82a513ac245eacf67d57f1d9d1222360dc301",
           "link_check": {
             "date": "2026-12-19",
@@ -836,7 +839,7 @@
           "title": "樹木点検表様式（Excel）",
           "edition": "令和3年度",
           "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000053663",
-          "landing": "https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1",
+          "landing": "https://www.kensetsu.metro.tokyo.lg.jp/park/ryokuka/hyoushi/hyoushi7-1",
           "sha256": "7dd066fb1819e9653b2efdfe4ad7aeaeaf886c1162cfe7a7b513194cd3af3c4b",
           "link_check": {
             "date": "2026-12-19",
@@ -849,7 +852,7 @@
           "title": "診断カルテ様式（Excel）",
           "edition": "令和3年度",
           "url": "https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000053664",
-          "landing": "https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1",
+          "landing": "https://www.kensetsu.metro.tokyo.lg.jp/park/ryokuka/hyoushi/hyoushi7-1",
           "sha256": "8577b1d345b4ef046707b08830bbb273ed3c53a30e0ee6710f6e3fb9d432043a",
           "link_check": {
             "date": "2026-12-19",
@@ -1042,15 +1045,15 @@
           "facility": [
             "街路樹"
           ],
-          "text": "紙面46頁の「根返り」は正誤表で「根上がり」に訂正済み。他の箇所の「根返り」まで一律に読み替えない。",
+          "text": "紙面46頁の「根返り」は正誤表で「根上がり」に訂正済み。他の箇所の「根返り」まで一律に読み替えない。正誤表には紙面46・67頁のほか、53・62・63・87・109・111・117・119頁の訂正もある。",
           "status": "checked",
           "sources": [
             {
               "doc_id": "tokyo-errata",
               "pdf_page": 1,
-              "section": "46頁 処置内容3行目",
+              "section": "紙面46頁の処置内容3行目ほか、訂正対象の全10頁",
               "checked_at": "2026-12-19",
-              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+              "verification": "正誤表で訂正対象の全10頁を確認。訂正内容は紙面46・67頁を抜粋。"
             },
             {
               "doc_id": "tokyo",
@@ -1214,19 +1217,19 @@
         {
           "id": "tokyo.sheets",
           "kind": "様式",
-          "stage": "機器診断",
+          "stage": "共通",
           "facility": [
             "街路樹"
           ],
-          "text": "参考資料の様式5・6（アーボソニック）と9（ピカス）は、配布ページのExcel 2冊のシート一覧に含まれない。",
+          "text": "公開Excelは点検表2シートと診断カルテ4シートの2冊。参考資料の様式1～3・10～12に対応する。様式4～9の腐朽診断カルテ（アーボソニック、ピカスなど）と様式13の断面調査表はPDFに掲載され、公開Excelには含まれない。",
           "status": "checked",
           "index": false,
           "sources": [
             {
               "doc_id": "tokyo-ref",
-              "pdf_page": "37・39・45",
-              "printed_page": "139・141・147",
-              "section": "様式5・6・9",
+              "pdf_page": "30・32～35・37・39・41・43・45・47～52",
+              "printed_page": "132・134～137・139・141・143・145・147・149～154",
+              "section": "第Ⅶ章 8 カルテ様式（様式1～13）",
               "checked_at": "2026-12-19",
               "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             },
@@ -1247,7 +1250,7 @@
       ],
       "boundaries": [
         "区市町村道・都立公園・東京国道事務所の管理木はこのカードの適用対象外。",
-        "公開Excel 2冊にPDFの様式5・6・9に対応するシートはない。別の配布や契約での貸与の有無は未確認。"
+        "公開Excel 2冊（計6シート）に様式4～9・13は含まれない。別の配布や契約での貸与の有無は未確認。"
       ]
     },
     {
@@ -1785,7 +1788,7 @@
         }
       ],
       "boundaries": [
-        "このカードは県管理道路に限定する。横浜市・相模原市等の市道は対象外。",
+        "対象は県管理道路に限る。横浜市・川崎市・相模原市が管理する県道、指定区間外の一般国道、市道などは対象外。路線名だけで決めず、対象区間の道路管理者を確認する。",
         "詳細診断の個別基準は未収録。国総研資料第1059号の該当箇所と発注仕様書を確認する。"
       ]
     },
@@ -2445,7 +2448,7 @@
           ],
           "scope": "大阪市所管（大阪港湾局以外）",
           "topic": "判定区分",
-          "text": "D2の名称は表6-1では危険木、同頁6.5の本文では枯死。名称を独断で統一しない。",
+          "text": "表6-1の「要診断木」は同頁6.5の本文で「要注意木」、D2は表で「危険木」、本文で「枯死」と記載されている。両方の表記を示し、樹木医診断の総合判定C「要注意木」（表5-12）と混同しない。",
           "status": "conflict",
           "must_show_with": [
             "osaka.followup"
@@ -2457,6 +2460,15 @@
               "pdf_page": 16,
               "printed_page": "48",
               "section": "表6-1・6.5",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+            },
+            {
+              "doc_id": "osaka-city-back",
+              "source_id": "osaka-overall",
+              "pdf_page": 14,
+              "printed_page": "46",
+              "section": "表5-12",
               "checked_at": "2026-12-19",
               "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
@@ -2738,6 +2750,7 @@
         }
       ],
       "boundaries": [
+        "熊本市内の県道や指定区間外の一般国道は、対象区間の道路管理者を確認する。市の管理区間に県の資料を自動適用しない。",
         "各評価項目の詳細は参考様式で確認する。Eを数値評価の延長として扱わない。"
       ]
     },

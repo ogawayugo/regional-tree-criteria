@@ -14,15 +14,15 @@
 
 ## 収録資料
 
-- [街路樹診断等マニュアル 本文](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051876)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　PDF頁＝紙面頁+5　リンク確認済み（2026-12-19）
+- [街路樹診断等マニュアル 本文](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051876)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/park/ryokuka/hyoushi/hyoushi7-1)　PDF頁＝紙面頁+5　リンク確認済み（2026-12-19）
 
-- [街路樹診断等マニュアル 参考資料](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　PDF頁＝紙面頁−102　リンク確認済み（2026-12-19）
+- [街路樹診断等マニュアル 参考資料](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/park/ryokuka/hyoushi/hyoushi7-1)　PDF頁＝紙面頁−102　リンク確認済み（2026-12-19）
 
-- [街路樹診断等マニュアル 正誤表](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000052980)（令和3年6月30日） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　リンク確認済み（2026-12-19）
+- [街路樹診断等マニュアル 正誤表](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000052980)（令和3年6月30日） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/park/ryokuka/hyoushi/hyoushi7-1)　リンク確認済み（2026-12-19）
 
-- [樹木点検表様式（Excel）](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000053663)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　リンク確認済み（2026-12-19）
+- [樹木点検表様式（Excel）](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000053663)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/park/ryokuka/hyoushi/hyoushi7-1)　リンク確認済み（2026-12-19）
 
-- [診断カルテ様式（Excel）](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000053664)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　リンク確認済み（2026-12-19）
+- [診断カルテ様式（Excel）](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000053664)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/park/ryokuka/hyoushi/hyoushi7-1)　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 
@@ -74,9 +74,9 @@
 
 ### 7. 外観診断／表記差と訂正　原典照合済み
 
-紙面46頁の「根返り」は正誤表で「根上がり」に訂正済み。他の箇所の「根返り」まで一律に読み替えない。
+紙面46頁の「根返り」は正誤表で「根上がり」に訂正済み。他の箇所の「根返り」まで一律に読み替えない。正誤表には紙面46・67頁のほか、53・62・63・87・109・111・117・119頁の訂正もある。
 
-出典　[街路樹診断等マニュアル 正誤表（令和3年6月30日） PDF1頁／46頁 処置内容3行目](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000052980#page=1)（2026-12-19 照合）
+出典　[街路樹診断等マニュアル 正誤表（令和3年6月30日） PDF1頁／紙面46頁の処置内容3行目ほか、訂正対象の全10頁](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000052980#page=1)（2026-12-19 照合）
 
 出典　[街路樹診断等マニュアル 本文（令和3年度） PDF51頁／紙面46頁／表Ⅲ-2･23](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051876#page=51)（2026-12-19 照合）
 
@@ -128,11 +128,11 @@ A・B1は5～10年後、B2は被害に応じ1～3年後が目安。正誤表で�
 
 出典　[街路樹診断等マニュアル 本文（令和3年度） PDF94頁／紙面89頁／フォローアップ診断](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051876#page=94)（2026-12-19 照合）
 
-### 13. 機器診断／様式　原典照合済み
+### 13. 共通／様式　原典照合済み
 
-参考資料の様式5・6（アーボソニック）と9（ピカス）は、配布ページのExcel 2冊のシート一覧に含まれない。
+公開Excelは点検表2シートと診断カルテ4シートの2冊。参考資料の様式1～3・10～12に対応する。様式4～9の腐朽診断カルテ（アーボソニック、ピカスなど）と様式13の断面調査表はPDFに掲載され、公開Excelには含まれない。
 
-出典　[街路樹診断等マニュアル 参考資料（令和3年度） PDF37・39・45頁／紙面139・141・147頁／様式5・6・9](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877#page=37)（2026-12-19 照合）
+出典　[街路樹診断等マニュアル 参考資料（令和3年度） PDF30・32～35・37・39・41・43・45・47～52頁／紙面132・134～137・139・141・143・145・147・149～154頁／第Ⅶ章 8 カルテ様式（様式1～13）](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877#page=30)（2026-12-19 照合）
 
 出典　[樹木点検表様式（Excel）（令和3年度） 樹木点検表様式・点検表様式カルテ形式](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000053663)（2026-12-19 照合）
 
@@ -140,16 +140,18 @@ A・B1は5～10年後、B2は被害に応じ1～3年後が目安。正誤表で�
 
 ## 原典照合の範囲
 
+正誤表で訂正対象の全10頁を確認。訂正内容は紙面46・67頁を抜粋。
+
 全シート名を照合。
 
 ## 未収録・未確認の範囲
 
 区市町村道・都立公園・東京国道事務所の管理木はこのカードの適用対象外。
 
-公開Excel 2冊にPDFの様式5・6・9に対応するシートはない。別の配布や契約での貸与の有無は未確認。
+公開Excel 2冊（計6シート）に様式4～9・13は含まれない。別の配布や契約での貸与の有無は未確認。
 
 対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。
 
-最新版・個別契約への適用は要確認。[帳票台帳](../forms.json)でも発行主体・版・位置を照合する。
+最新版・個別契約への適用は要確認。[帳票一覧](../forms.md)でも発行主体・版・位置を照合する。
 
 [地域と管理者の索引へ](../index.md)
