@@ -1,539 +1,1296 @@
-[
-  {
-    "id": "sapporo",
-    "issuer": "札幌市",
-    "prefecture": "北海道",
-    "scope": "街路樹・個別委託",
-    "edition": "R8年度その6",
-    "available": "容姿と健全度を合わせて1・2・3の総合評価を行う。重要項目による判定条件があるため平均点だけで判断しない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "PDF4～7頁・11～12頁",
-    "urls": [
-      "https://www.city.sapporo.jp/ryokuka/nyuusatsu/keiyakujouhou/ippan-koubo/2026/2026_1027/documents/03_1032_shiyousyo.pdf"
-    ],
-    "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
-    "file": "references/cards/sapporo.md",
-    "search_text": "札幌市 北海道 街路樹・個別委託 容姿と健全度を合わせて1・2・3の総合評価を行う。重要項目による判定条件があるため平均点だけで判断しない。 PDF4～7頁・11～12頁",
-    "facts": [
-      {
-        "summary": "容姿と健全度を合わせて1・2・3の総合評価を行う。重要項目による判定条件があるため平均点だけで判断しない。",
-        "source": {
+{
+  "schema_version": 2,
+  "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
+  "cards": [
+    {
+      "id": "sapporo",
+      "issuer": "札幌市",
+      "issuer_kind": "市",
+      "prefecture": "北海道",
+      "not_same_as": [
+        "北海道"
+      ],
+      "scope": "街路樹・個別委託",
+      "facilities": [
+        "街路樹"
+      ],
+      "stages": [
+        "総合評価"
+      ],
+      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "documents": [
+        {
+          "doc_id": "sapporo",
           "title": "街路樹診断業務その6 個別仕様書",
-          "url": "https://www.city.sapporo.jp/ryokuka/nyuusatsu/keiyakujouhou/ippan-koubo/2026/2026_1027/documents/03_1032_shiyousyo.pdf",
-          "locator": "PDF4～7頁・11～12頁"
+          "edition": "R8年度その6",
+          "url": "https://www.city.sapporo.jp/ryokuka/nyuusatsu/keiyakujouhou/ippan-koubo/2026/2026_1027/documents/03_1032_shiyousyo.pdf"
         }
-      }
-    ]
-  },
-  {
-    "id": "sendai",
-    "issuer": "仙台市",
-    "prefecture": "宮城県",
-    "scope": "定禅寺通ケヤキの報告",
-    "edition": "2025資料・H29.9準拠",
-    "available": "定禅寺通の報告にはA/B1/B2/B3/Cがある。B3は保存対象等の条件を伴うため、他の樹木に同じ区分を自動適用しない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "資料p5・p7",
-    "urls": [
-      "https://www.city.sendai.jp/hyakunen-chose/documents/morishin98_shiryou2.pdf"
-    ],
-    "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
-    "file": "references/cards/sendai.md",
-    "search_text": "仙台市 宮城県 定禅寺通ケヤキの報告 定禅寺通の報告にはA/B1/B2/B3/Cがある。B3は保存対象等の条件を伴うため、他の樹木に同じ区分を自動適用しない。 資料p5・p7",
-    "facts": [
-      {
-        "summary": "定禅寺通の報告にはA/B1/B2/B3/Cがある。B3は保存対象等の条件を伴うため、他の樹木に同じ区分を自動適用しない。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "sapporo.summary",
+          "kind": "判定区分",
+          "stage": "総合評価",
+          "facility": [
+            "街路樹"
+          ],
+          "text": "容姿と健全度を合わせて1・2・3の総合評価を行う。重要項目による判定条件があるため平均点だけで判断しない。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "sapporo",
+              "pdf_page": "4～7・11～12"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "その6以外の委託への適用は未確認。帳票台帳のその1と区別する。"
+      ]
+    },
+    {
+      "id": "sendai",
+      "issuer": "仙台市",
+      "issuer_kind": "市",
+      "prefecture": "宮城県",
+      "not_same_as": [],
+      "scope": "定禅寺通ケヤキの報告",
+      "facilities": [
+        "街路樹"
+      ],
+      "stages": [
+        "定禅寺通の診断報告"
+      ],
+      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "documents": [
+        {
+          "doc_id": "sendai",
           "title": "第98回審議会 資料2 定禅寺通ケヤキ",
-          "url": "https://www.city.sendai.jp/hyakunen-chose/documents/morishin98_shiryou2.pdf",
-          "locator": "資料p5・p7"
+          "edition": "2025資料・H29.9準拠",
+          "url": "https://www.city.sendai.jp/hyakunen-chose/documents/morishin98_shiryou2.pdf"
         }
-      }
-    ]
-  },
-  {
-    "id": "hitachi",
-    "issuer": "日立市",
-    "prefecture": "茨城県",
-    "scope": "平和通りの桜更新",
-    "edition": "2024.7",
-    "available": "優先撤去条件の本文は腐朽率40%超、表5・図3・表6は40%以上をCとする。40%ちょうどの扱いは両記載を示し、優先撤去への適用を管理者に確認する。機器の区分だけで最終措置を決めない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "本文p2～3・p10～12／PDF4～5・12～14頁",
-    "urls": [
-      "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/013/447/03.pdf"
-    ],
-    "verification": "2026-11-16 原典本文・表5/表6画像照合。個別契約適用は未確認。",
-    "file": "references/cards/hitachi.md",
-    "search_text": "日立市 茨城県 平和通りの桜更新 優先撤去条件の本文は腐朽率40%超、表5・図3・表6は40%以上をCとする。40%ちょうどの扱いは両記載を示し、優先撤去への適用を管理者に確認する。機器の区分だけで最終措置を決めない。 本文p2～3・p10～12／PDF4～5・12～14頁",
-    "facts": [
-      {
-        "summary": "優先撤去条件の本文は腐朽率40%超、表5・図3・表6は40%以上をCとする。40%ちょうどの扱いは両記載を示し、優先撤去への適用を管理者に確認する。機器の区分だけで最終措置を決めない。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "sendai.summary",
+          "kind": "判定区分",
+          "stage": "定禅寺通の診断報告",
+          "facility": [
+            "街路樹"
+          ],
+          "text": "定禅寺通の報告にはA/B1/B2/B3/Cがある。B3は保存対象等の条件を伴うため、他の樹木に同じ区分を自動適用しない。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "sendai",
+              "printed_page": "5・7",
+              "section": "資料"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "定禅寺通のケヤキ以外への適用は未確認。帳票台帳の過去事例と区別する。"
+      ]
+    },
+    {
+      "id": "hitachi",
+      "issuer": "日立市",
+      "issuer_kind": "市",
+      "prefecture": "茨城県",
+      "not_same_as": [],
+      "scope": "平和通りの桜更新",
+      "facilities": [
+        "街路樹"
+      ],
+      "stages": [
+        "機器診断・優先撤去条件"
+      ],
+      "verification": "2026-11-16 原典本文・表5/表6画像照合。個別契約適用は未確認。",
+      "documents": [
+        {
+          "doc_id": "hitachi",
           "title": "平和通り桜更新実施計画 第II期",
+          "edition": "令和6年7月",
           "url": "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/013/447/03.pdf",
-          "locator": "本文p2～3・p10～12／PDF4～5・12～14頁"
+          "edition_note": "2024.7",
+          "page_offset": "PDF頁＝紙面頁+2（収録箇所）",
+          "sha256": "20db3bd770389d7b89f23a57617e0737812b7880f1d26e64e21fd81b4b3b66a0"
         }
-      }
-    ]
-  },
-  {
-    "id": "maebashi",
-    "issuer": "前橋市",
-    "prefecture": "群馬県",
-    "scope": "街路樹点検手順",
-    "edition": "R8.1",
-    "available": "点検から詳細・精密診断へ進む手順を参照できる。内部の判断が難しい場合の機器利用や専門家への依頼を扱う。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "本文4-6～4-11／PDF40～45頁",
-    "urls": [
-      "https://www.city.maebashi.gunma.jp/material/files/group/68/honnbun.pdf"
-    ],
-    "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
-    "file": "references/cards/maebashi.md",
-    "search_text": "前橋市 群馬県 街路樹点検手順 点検から詳細・精密診断へ進む手順を参照できる。内部の判断が難しい場合の機器利用や専門家への依頼を扱う。 本文4-6～4-11／PDF40～45頁",
-    "facts": [
-      {
-        "summary": "点検から詳細・精密診断へ進む手順を参照できる。内部の判断が難しい場合の機器利用や専門家への依頼を扱う。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "hitachi.text",
+          "kind": "数値条件",
+          "stage": "機器診断・優先撤去条件",
+          "facility": [
+            "街路樹"
+          ],
+          "scope": "平和通りのサクラ",
+          "topic": "40%境界",
+          "text": "早期・優先撤去の選定条件の本文は腐朽率40%超。",
+          "status": "checked",
+          "must_show_with": [
+            "hitachi.table",
+            "hitachi.conflict"
+          ],
+          "sources": [
+            {
+              "doc_id": "hitachi",
+              "source_id": "hitachi-text",
+              "pdf_page": 4,
+              "printed_page": "2",
+              "section": "早期・優先的に撤去すべき危険木の選定条件",
+              "checked_at": "2026-11-16",
+              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+            }
+          ]
+        },
+        {
+          "id": "hitachi.table",
+          "kind": "数値条件",
+          "stage": "機器診断・優先撤去条件",
+          "facility": [
+            "街路樹"
+          ],
+          "scope": "平和通りのサクラ",
+          "topic": "40%境界",
+          "text": "表5では腐朽率40%以上を機器診断区分Cとしている。",
+          "status": "checked",
+          "must_show_with": [
+            "hitachi.text",
+            "hitachi.conflict"
+          ],
+          "sources": [
+            {
+              "doc_id": "hitachi",
+              "source_id": "hitachi-table",
+              "pdf_page": 12,
+              "printed_page": "10",
+              "section": "表5 機器診断判定参考基準値",
+              "checked_at": "2026-11-16",
+              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+            }
+          ]
+        },
+        {
+          "id": "hitachi.conflict",
+          "kind": "資料内不一致",
+          "stage": "機器診断・優先撤去条件",
+          "facility": [
+            "街路樹"
+          ],
+          "scope": "平和通りのサクラ",
+          "topic": "40%境界",
+          "text": "40%ちょうどは本文の条件と表5の境界が一致しない。優先撤去への適用は確定せず、管理者への確認が必要。",
+          "status": "conflict",
+          "must_show_with": [
+            "hitachi.text",
+            "hitachi.table"
+          ],
+          "sources": [
+            {
+              "doc_id": "hitachi",
+              "source_id": "hitachi-text",
+              "pdf_page": 4,
+              "printed_page": "2",
+              "section": "早期・優先的に撤去すべき危険木の選定条件",
+              "checked_at": "2026-11-16",
+              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+            },
+            {
+              "doc_id": "hitachi",
+              "source_id": "hitachi-table",
+              "pdf_page": 12,
+              "printed_page": "10",
+              "section": "表5 機器診断判定参考基準値",
+              "checked_at": "2026-11-16",
+              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+            }
+          ]
+        },
+        {
+          "id": "hitachi.figure3-table6",
+          "kind": "数値条件",
+          "stage": "機器診断・優先撤去条件",
+          "facility": [
+            "街路樹"
+          ],
+          "text": "図3・表6でも腐朽率40%以上をCとする。機器の区分だけで最終措置を決めない。",
+          "status": "inherited",
+          "scope": "平和通りのサクラ",
+          "must_show_with": [
+            "hitachi.text",
+            "hitachi.table",
+            "hitachi.conflict"
+          ],
+          "sources": [
+            {
+              "doc_id": "hitachi",
+              "pdf_page": "12～14",
+              "printed_page": "10～12",
+              "section": "図3・表6"
+            },
+            {
+              "doc_id": "hitachi",
+              "pdf_page": "4～5",
+              "printed_page": "2～3",
+              "section": "本文（関連箇所）"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "平和通りのサクラ以外への適用は未確認。機器の区分だけで最終措置を決めない。"
+      ]
+    },
+    {
+      "id": "maebashi",
+      "issuer": "前橋市",
+      "issuer_kind": "市",
+      "prefecture": "群馬県",
+      "not_same_as": [],
+      "scope": "街路樹点検手順",
+      "facilities": [
+        "街路樹"
+      ],
+      "stages": [
+        "点検",
+        "詳細診断",
+        "精密診断"
+      ],
+      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "documents": [
+        {
+          "doc_id": "maebashi",
           "title": "街路樹ガイドライン",
-          "url": "https://www.city.maebashi.gunma.jp/material/files/group/68/honnbun.pdf",
-          "locator": "本文4-6～4-11／PDF40～45頁"
+          "edition": "R8.1",
+          "url": "https://www.city.maebashi.gunma.jp/material/files/group/68/honnbun.pdf"
         }
-      }
-    ]
-  },
-  {
-    "id": "yokohama",
-    "issuer": "横浜市",
-    "prefecture": "神奈川県",
-    "scope": "桜の名所づくり説明資料",
-    "edition": "2024.9.20",
-    "available": "A/B1/B2/Cの判定方法の説明がある。この説明資料を市内全業務に適用するマニュアルとして扱わない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "資料p15「樹木診断による判定方法」",
-    "urls": [
-      "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/jokyo/kukakuseiri/kamiseya/landparcel/totiriyoukenntou.files/0101_20240920.pdf"
-    ],
-    "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
-    "file": "references/cards/yokohama.md",
-    "search_text": "横浜市 神奈川県 桜の名所づくり説明資料 A/B1/B2/Cの判定方法の説明がある。この説明資料を市内全業務に適用するマニュアルとして扱わない。 資料p15「樹木診断による判定方法」",
-    "facts": [
-      {
-        "summary": "A/B1/B2/Cの判定方法の説明がある。この説明資料を市内全業務に適用するマニュアルとして扱わない。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "maebashi.summary",
+          "kind": "手順",
+          "stage": "点検・詳細診断・精密診断",
+          "facility": [
+            "街路樹"
+          ],
+          "text": "点検から詳細・精密診断へ進む手順を参照できる。内部の判断が難しい場合の機器利用や専門家への依頼を扱う。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "maebashi",
+              "pdf_page": "40～45",
+              "printed_page": "4-6～4-11",
+              "section": "本文"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "個々の判定区分や数値条件は未収録。"
+      ]
+    },
+    {
+      "id": "yokohama",
+      "issuer": "横浜市",
+      "issuer_kind": "市",
+      "prefecture": "神奈川県",
+      "not_same_as": [
+        "神奈川県"
+      ],
+      "scope": "桜の名所づくり説明資料",
+      "facilities": [
+        "桜の名所づくり"
+      ],
+      "stages": [
+        "樹木診断"
+      ],
+      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "documents": [
+        {
+          "doc_id": "yokohama",
           "title": "桜の名所づくりに関する委員会資料",
-          "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/jokyo/kukakuseiri/kamiseya/landparcel/totiriyoukenntou.files/0101_20240920.pdf",
-          "locator": "資料p15「樹木診断による判定方法」"
+          "edition": "2024.9.20",
+          "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/jokyo/kukakuseiri/kamiseya/landparcel/totiriyoukenntou.files/0101_20240920.pdf"
         }
-      }
-    ]
-  },
-  {
-    "id": "kanazawa",
-    "issuer": "金沢市",
-    "prefecture": "石川県",
-    "scope": "公園・街路樹・公共施設緑地の市発注仕様",
-    "edition": "R8年度",
-    "available": "市発注の緑地管理業務でA/B/C/Dを用い、Dは報告対象となる。部位別の判定表と総合判定の図を合わせて読む。周囲長比と断面積比を混同しない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "公園編p8・街路樹編p13、PDF18～19頁",
-    "urls": [
-      "https://www4.city.kanazawa.lg.jp/material/files/group/72/R8kyoutuusiyousyo.pdf"
-    ],
-    "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
-    "file": "references/cards/kanazawa.md",
-    "search_text": "金沢市 石川県 公園・街路樹・公共施設緑地の市発注仕様 市発注の緑地管理業務でA/B/C/Dを用い、Dは報告対象となる。部位別の判定表と総合判定の図を合わせて読む。周囲長比と断面積比を混同しない。 公園編p8・街路樹編p13、PDF18～19頁",
-    "facts": [
-      {
-        "summary": "市発注の緑地管理業務でA/B/C/Dを用い、Dは報告対象となる。部位別の判定表と総合判定の図を合わせて読む。周囲長比と断面積比を混同しない。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "yokohama.summary",
+          "kind": "判定区分",
+          "stage": "樹木診断",
+          "facility": [
+            "桜の名所づくり"
+          ],
+          "text": "A/B1/B2/Cの判定方法の説明がある。この説明資料を市内全業務に適用するマニュアルとして扱わない。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "yokohama",
+              "printed_page": "15",
+              "section": "資料「樹木診断による判定方法」"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "市内全業務への適用や対象施設の範囲は未確認。"
+      ]
+    },
+    {
+      "id": "kanazawa",
+      "issuer": "金沢市",
+      "issuer_kind": "市",
+      "prefecture": "石川県",
+      "not_same_as": [],
+      "scope": "公園・街路樹・公共施設緑地の市発注仕様",
+      "facilities": [
+        "公園",
+        "街路樹",
+        "公共施設緑地"
+      ],
+      "stages": [
+        "部位別判定",
+        "総合判定"
+      ],
+      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "documents": [
+        {
+          "doc_id": "kanazawa",
           "title": "令和8年度 共通仕様書",
-          "url": "https://www4.city.kanazawa.lg.jp/material/files/group/72/R8kyoutuusiyousyo.pdf",
-          "locator": "公園編p8・街路樹編p13、PDF18～19頁"
+          "edition": "R8年度",
+          "url": "https://www4.city.kanazawa.lg.jp/material/files/group/72/R8kyoutuusiyousyo.pdf"
         }
-      }
-    ]
-  },
-  {
-    "id": "hamamatsu",
-    "issuer": "浜松市",
-    "prefecture": "静岡県",
-    "scope": "街路樹定期巡回",
-    "edition": "定期巡回要領（制定年月は本カードでは記載しない）",
-    "available": "定期巡回では1～5を用いる。3～5は写真付き詳細資料、5は速やかな委託者報告を伴う。別の点検診断ガイドラインの工程と混ぜない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "本文p6～9／PDF10～13頁",
-    "urls": [
-      "https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf"
-    ],
-    "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
-    "file": "references/cards/hamamatsu.md",
-    "search_text": "浜松市 静岡県 街路樹定期巡回 定期巡回では1～5を用いる。3～5は写真付き詳細資料、5は速やかな委託者報告を伴う。別の点検診断ガイドラインの工程と混ぜない。 本文p6～9／PDF10～13頁",
-    "facts": [
-      {
-        "summary": "定期巡回では1～5を用いる。3～5は写真付き詳細資料、5は速やかな委託者報告を伴う。別の点検診断ガイドラインの工程と混ぜない。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "kanazawa.summary",
+          "kind": "判定区分",
+          "stage": "部位別判定・総合判定",
+          "facility": [
+            "公園",
+            "街路樹",
+            "公共施設緑地"
+          ],
+          "text": "市発注の緑地管理業務でA/B/C/Dを用い、Dは報告対象となる。部位別の判定表と総合判定の図を合わせて読む。周囲長比と断面積比を混同しない。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "kanazawa",
+              "printed_page": "公園編p8・街路樹編p13",
+              "pdf_page": "18～19"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "市発注の緑地管理業務以外への適用は未確認。"
+      ]
+    },
+    {
+      "id": "hamamatsu",
+      "issuer": "浜松市",
+      "issuer_kind": "市",
+      "prefecture": "静岡県",
+      "not_same_as": [],
+      "scope": "街路樹定期巡回",
+      "facilities": [
+        "街路樹"
+      ],
+      "stages": [
+        "定期巡回"
+      ],
+      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "documents": [
+        {
+          "doc_id": "hamamatsu",
           "title": "街路樹定期巡回要領",
+          "edition": "定期巡回要領（制定年月は本カードでは記載しない）",
           "url": "https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf",
-          "locator": "本文p6～9／PDF10～13頁"
+          "page_offset": "PDF頁＝紙面頁+4（収録箇所）"
         }
-      }
-    ]
-  },
-  {
-    "id": "nagoya",
-    "issuer": "名古屋市",
-    "prefecture": "愛知県",
-    "scope": "街路樹巡視・点検",
-    "edition": "R8.1",
-    "available": "巡視・点検の様式を参照できる。様式6は路線の本数等を記録する表であり、個木の詳細診断の数値基準として扱わない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "様式1～6／PDF31～37頁",
-    "urls": [
-      "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/014/886/tenkentebiki.pdf"
-    ],
-    "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
-    "file": "references/cards/nagoya.md",
-    "search_text": "名古屋市 愛知県 街路樹巡視・点検 巡視・点検の様式を参照できる。様式6は路線の本数等を記録する表であり、個木の詳細診断の数値基準として扱わない。 様式1～6／PDF31～37頁",
-    "facts": [
-      {
-        "summary": "巡視・点検の様式を参照できる。様式6は路線の本数等を記録する表であり、個木の詳細診断の数値基準として扱わない。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "hamamatsu.summary",
+          "kind": "判定区分・報告",
+          "stage": "定期巡回",
+          "facility": [
+            "街路樹"
+          ],
+          "text": "定期巡回では1～5を用いる。3～5は写真付き詳細資料、5は速やかな委託者報告を伴う。別の点検診断ガイドラインの工程と混ぜない。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "hamamatsu",
+              "printed_page": "6～9",
+              "pdf_page": "10～13",
+              "section": "本文"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "点検診断ガイドラインの判定条件は未収録。"
+      ]
+    },
+    {
+      "id": "nagoya",
+      "issuer": "名古屋市",
+      "issuer_kind": "市",
+      "prefecture": "愛知県",
+      "not_same_as": [
+        "名古屋国道事務所"
+      ],
+      "scope": "街路樹巡視・点検",
+      "facilities": [
+        "街路樹"
+      ],
+      "stages": [
+        "巡視",
+        "点検"
+      ],
+      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "documents": [
+        {
+          "doc_id": "nagoya",
           "title": "街路樹の巡視・点検に関する手引き",
-          "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/014/886/tenkentebiki.pdf",
-          "locator": "様式1～6／PDF31～37頁"
+          "edition": "R8.1",
+          "url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/014/886/tenkentebiki.pdf"
         }
-      }
-    ]
-  },
-  {
-    "id": "kyoto-city",
-    "issuer": "京都市",
-    "prefecture": "京都府",
-    "scope": "公園・個別発注",
-    "edition": "R8年度",
-    "available": "公園樹木点検票と写真票を参照できる。個別発注の添付資料であり、市全体への一律適用はこのカードから確定しない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "別紙2／PDF29～30頁",
-    "urls": [
-      "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/kouji/2026/000623_07_10231139.pdf"
-    ],
-    "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
-    "file": "references/cards/kyoto-city.md",
-    "search_text": "京都市 京都府 公園・個別発注 公園樹木点検票と写真票を参照できる。個別発注の添付資料であり、市全体への一律適用はこのカードから確定しない。 別紙2／PDF29～30頁",
-    "facts": [
-      {
-        "summary": "公園樹木点検票と写真票を参照できる。個別発注の添付資料であり、市全体への一律適用はこのカードから確定しない。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "nagoya.summary",
+          "kind": "様式",
+          "stage": "巡視・点検",
+          "facility": [
+            "街路樹"
+          ],
+          "text": "巡視・点検の様式を参照できる。様式6は路線の本数等を記録する表であり、個木の詳細診断の数値基準として扱わない。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "nagoya",
+              "section": "様式1～6",
+              "pdf_page": "31～37"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "個木の詳細診断の数値基準は未収録。"
+      ]
+    },
+    {
+      "id": "kyoto-city",
+      "issuer": "京都市",
+      "issuer_kind": "市",
+      "prefecture": "京都府",
+      "not_same_as": [
+        "京都府"
+      ],
+      "scope": "公園・個別発注",
+      "facilities": [
+        "公園樹"
+      ],
+      "stages": [
+        "点検"
+      ],
+      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "documents": [
+        {
+          "doc_id": "kyoto-city",
           "title": "令和8年度 個別発注添付資料",
-          "url": "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/kouji/2026/000623_07_10231139.pdf",
-          "locator": "別紙2／PDF29～30頁"
+          "edition": "R8年度",
+          "url": "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/kouji/2026/000623_07_10231139.pdf"
         }
-      }
-    ]
-  },
-  {
-    "id": "osaka-city",
-    "issuer": "大阪市",
-    "prefecture": "大阪府",
-    "scope": "大阪市樹木管理者の街路樹・公園樹。大阪港湾局所管の街路樹・臨港緑地等を除く",
-    "edition": "R8.3／R8年度適用",
-    "available": "対象は大阪市樹木管理者の街路樹・公園樹。大阪港湾局所管の街路樹・臨港緑地等は除外される。 樹木点検はA/B/要診断木/D2の区分を用いる。 樹木医診断は要診断木となった高木が対象。総合判定はA/B/C/D1/D2で、点検段階とは区分が異なる。 フォローアップはB/要診断木/D2。表6-1のD2の名称は危険木、同頁6.5の本文は枯死となっており、表記を独断で統一しない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "紙面p1／PDF4頁／紙面p32 表4-22／PDF35頁／紙面p33・p46 表5-12／PDF1・14頁／紙面p48 表6-1・6.5／PDF16頁",
-    "urls": [
-      "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/01_tenken1.pdf",
-      "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf"
-    ],
-    "verification": "2026-11-16 原典本文と適用範囲・表4-22/5-12/6-1の画像を照合。個別契約適用と全表は未検証。",
-    "file": "references/cards/osaka-city.md",
-    "search_text": "大阪市 大阪府 大阪市樹木管理者の街路樹・公園樹。大阪港湾局所管の街路樹・臨港緑地等を除く 対象は大阪市樹木管理者の街路樹・公園樹。大阪港湾局所管の街路樹・臨港緑地等は除外される。 樹木点検はA/B/要診断木/D2の区分を用いる。 樹木医診断は要診断木となった高木が対象。総合判定はA/B/C/D1/D2で、点検段階とは区分が異なる。 フォローアップはB/要診断木/D2。表6-1のD2の名称は危険木、同頁6.5の本文は枯死となっており、表記を独断で統一しない。 紙面p1／PDF4頁／紙面p32 表4-22／PDF35頁／紙面p33・p46 表5-12／PDF1・14頁／紙面p48 表6-1・6.5／PDF16頁",
-    "facts": [
-      {
-        "summary": "対象は大阪市樹木管理者の街路樹・公園樹。大阪港湾局所管の街路樹・臨港緑地等は除外される。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "kyoto-city.summary",
+          "kind": "様式",
+          "stage": "点検",
+          "facility": [
+            "公園樹"
+          ],
+          "text": "公園樹木点検票と写真票を参照できる。個別発注の添付資料であり、市全体への一律適用はこのカードから確定しない。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "kyoto-city",
+              "section": "別紙2",
+              "pdf_page": "29～30"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "この個別発注以外での運用は未確認。"
+      ]
+    },
+    {
+      "id": "osaka-city",
+      "issuer": "大阪市",
+      "issuer_kind": "市",
+      "prefecture": "大阪府",
+      "not_same_as": [
+        "大阪府",
+        "大阪港湾局"
+      ],
+      "scope": "大阪市樹木管理者の街路樹・公園樹。大阪港湾局所管の街路樹・臨港緑地等を除く",
+      "facilities": [
+        "街路樹",
+        "公園樹"
+      ],
+      "stages": [
+        "樹木点検",
+        "樹木医診断",
+        "フォローアップ"
+      ],
+      "verification": "2026-11-16 原典本文と適用範囲・表4-22/5-12/6-1の画像を照合。個別契約適用と全表は未検証。",
+      "documents": [
+        {
+          "doc_id": "osaka-city-front",
           "title": "樹木点検マニュアル 前半",
+          "edition": "令和8年3月",
           "url": "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/01_tenken1.pdf",
-          "locator": "紙面p1／PDF4頁"
-        }
-      },
-      {
-        "summary": "樹木点検はA/B/要診断木/D2の区分を用いる。",
-        "source": {
-          "title": "樹木点検マニュアル 前半",
-          "url": "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/01_tenken1.pdf",
-          "locator": "紙面p32 表4-22／PDF35頁"
-        }
-      },
-      {
-        "summary": "樹木医診断は要診断木となった高木が対象。総合判定はA/B/C/D1/D2で、点検段階とは区分が異なる。",
-        "source": {
+          "edition_note": "R8.3／R8年度適用",
+          "page_offset": "PDF頁＝紙面頁+3（収録箇所）",
+          "sha256": "d7e7e27665cc6e46de88d16b23ae6f6b8bc0cd4d424bda200f707e4acf982285"
+        },
+        {
+          "doc_id": "osaka-city-back",
           "title": "樹木点検マニュアル 後半",
+          "edition": "令和8年3月",
           "url": "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf",
-          "locator": "紙面p33・p46 表5-12／PDF1・14頁"
+          "edition_note": "R8.3／R8年度適用",
+          "page_offset": "PDF頁＝紙面頁−32（収録箇所）",
+          "sha256": "846b0bd70b3c2b669adc10554f75e43e6be95d12547be0e193f9f2ffffc3e182"
         }
-      },
-      {
-        "summary": "フォローアップはB/要診断木/D2。表6-1のD2の名称は危険木、同頁6.5の本文は枯死となっており、表記を独断で統一しない。",
-        "source": {
-          "title": "樹木点検マニュアル 後半",
-          "url": "https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf",
-          "locator": "紙面p48 表6-1・6.5／PDF16頁"
+      ],
+      "facts": [
+        {
+          "id": "osaka.scope",
+          "kind": "対象",
+          "stage": "共通",
+          "facility": [
+            "街路樹",
+            "公園樹"
+          ],
+          "scope": "大阪市所管（大阪港湾局以外）",
+          "topic": "判定区分",
+          "text": "大阪市樹木管理者の街路樹・公園樹を対象とする。",
+          "status": "checked",
+          "always_show": true,
+          "sources": [
+            {
+              "doc_id": "osaka-city-front",
+              "source_id": "osaka-scope",
+              "pdf_page": 4,
+              "printed_page": "1",
+              "section": "1.3 適用の範囲",
+              "checked_at": "2026-11-16",
+              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+            }
+          ]
+        },
+        {
+          "id": "osaka.exclusion",
+          "kind": "除外",
+          "stage": "共通",
+          "facility": [
+            "街路樹",
+            "公園樹"
+          ],
+          "scope": "大阪市所管（大阪港湾局以外）",
+          "topic": "判定区分",
+          "text": "大阪港湾局所管の街路樹・臨港緑地等は適用対象から除外される。",
+          "status": "checked",
+          "always_show": true,
+          "sources": [
+            {
+              "doc_id": "osaka-city-front",
+              "source_id": "osaka-scope",
+              "pdf_page": 4,
+              "printed_page": "1",
+              "section": "1.3 適用の範囲",
+              "checked_at": "2026-11-16",
+              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+            }
+          ]
+        },
+        {
+          "id": "osaka.inspection",
+          "kind": "判定区分",
+          "stage": "樹木点検",
+          "facility": [
+            "街路樹",
+            "公園樹"
+          ],
+          "scope": "大阪市所管（大阪港湾局以外）",
+          "topic": "判定区分",
+          "text": "樹木点検の区分はA/B/要診断木/D2。",
+          "status": "checked",
+          "sources": [
+            {
+              "doc_id": "osaka-city-front",
+              "source_id": "osaka-inspection",
+              "pdf_page": 35,
+              "printed_page": "32",
+              "section": "表4-22",
+              "checked_at": "2026-11-16",
+              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+            }
+          ]
+        },
+        {
+          "id": "osaka.target",
+          "kind": "適用条件",
+          "stage": "樹木医診断",
+          "facility": [
+            "街路樹",
+            "公園樹"
+          ],
+          "scope": "大阪市所管（大阪港湾局以外）",
+          "topic": "判定区分",
+          "text": "樹木医診断は、点検・フォローアップで要診断木となった高木が対象。",
+          "status": "checked",
+          "must_show_with": [
+            "osaka.overall"
+          ],
+          "sources": [
+            {
+              "doc_id": "osaka-city-back",
+              "source_id": "osaka-target",
+              "pdf_page": 1,
+              "printed_page": "33",
+              "section": "5 樹木医診断",
+              "checked_at": "2026-11-16",
+              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+            }
+          ]
+        },
+        {
+          "id": "osaka.overall",
+          "kind": "判定区分",
+          "stage": "樹木医診断",
+          "facility": [
+            "街路樹",
+            "公園樹"
+          ],
+          "scope": "大阪市所管（大阪港湾局以外）",
+          "topic": "判定区分",
+          "text": "樹木医診断の総合判定はA/B/C/D1/D2。",
+          "status": "checked",
+          "must_show_with": [
+            "osaka.target"
+          ],
+          "sources": [
+            {
+              "doc_id": "osaka-city-back",
+              "source_id": "osaka-overall",
+              "pdf_page": 14,
+              "printed_page": "46",
+              "section": "表5-12",
+              "checked_at": "2026-11-16",
+              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+            }
+          ]
+        },
+        {
+          "id": "osaka.followup",
+          "kind": "判定区分",
+          "stage": "フォローアップ",
+          "facility": [
+            "街路樹",
+            "公園樹"
+          ],
+          "scope": "大阪市所管（大阪港湾局以外）",
+          "topic": "判定区分",
+          "text": "フォローアップ点検の区分はB/要診断木/D2。",
+          "status": "checked",
+          "must_show_with": [
+            "osaka.conflict"
+          ],
+          "sources": [
+            {
+              "doc_id": "osaka-city-back",
+              "source_id": "osaka-followup",
+              "pdf_page": 16,
+              "printed_page": "48",
+              "section": "表6-1・6.5",
+              "checked_at": "2026-11-16",
+              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+            }
+          ]
+        },
+        {
+          "id": "osaka.conflict",
+          "kind": "資料内不一致",
+          "stage": "フォローアップ",
+          "facility": [
+            "街路樹",
+            "公園樹"
+          ],
+          "scope": "大阪市所管（大阪港湾局以外）",
+          "topic": "判定区分",
+          "text": "D2の名称は表6-1では危険木、同頁6.5の本文では枯死。名称を独断で統一しない。",
+          "status": "conflict",
+          "must_show_with": [
+            "osaka.followup"
+          ],
+          "sources": [
+            {
+              "doc_id": "osaka-city-back",
+              "source_id": "osaka-followup",
+              "pdf_page": 16,
+              "printed_page": "48",
+              "section": "表6-1・6.5",
+              "checked_at": "2026-11-16",
+              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+            }
+          ]
         }
-      }
-    ]
-  },
-  {
-    "id": "kobe",
-    "issuer": "神戸市",
-    "prefecture": "兵庫県",
-    "scope": "街路樹",
-    "edition": "2025年度点検・2026掲載",
-    "available": "街路樹の緊急度Ⅰ～Ⅳと処置を示す。複数項目の総合方法はこのカードでは収録せず、最大値を採る等の規則を補わない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "PDF1頁（全1頁）",
-    "urls": [
-      "https://www.city.kobe.lg.jp/documents/78025/gairozyukikenndo.pdf"
-    ],
-    "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
-    "file": "references/cards/kobe.md",
-    "search_text": "神戸市 兵庫県 街路樹 街路樹の緊急度Ⅰ～Ⅳと処置を示す。複数項目の総合方法はこのカードでは収録せず、最大値を採る等の規則を補わない。 PDF1頁（全1頁）",
-    "facts": [
-      {
-        "summary": "街路樹の緊急度Ⅰ～Ⅳと処置を示す。複数項目の総合方法はこのカードでは収録せず、最大値を採る等の規則を補わない。",
-        "source": {
+      ],
+      "boundaries": [
+        "大阪府や大阪港湾局の管理施設の基準は未収録。点検と樹木医診断の区分を混同しない。"
+      ]
+    },
+    {
+      "id": "kobe",
+      "issuer": "神戸市",
+      "issuer_kind": "市",
+      "prefecture": "兵庫県",
+      "not_same_as": [],
+      "scope": "街路樹",
+      "facilities": [
+        "街路樹"
+      ],
+      "stages": [
+        "点検"
+      ],
+      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "documents": [
+        {
+          "doc_id": "kobe",
           "title": "街路樹の点検項目と判断の指標",
-          "url": "https://www.city.kobe.lg.jp/documents/78025/gairozyukikenndo.pdf",
-          "locator": "PDF1頁（全1頁）"
+          "edition": "2025年度点検・2026掲載",
+          "url": "https://www.city.kobe.lg.jp/documents/78025/gairozyukikenndo.pdf"
         }
-      }
-    ]
-  },
-  {
-    "id": "hiroshima",
-    "issuer": "広島市",
-    "prefecture": "広島県",
-    "scope": "公園樹点検",
-    "edition": "R6.7.12改訂",
-    "available": "公園樹の点検表では部位ごとの有無やA/B/Cを用いる。措置には伐採・せん定等が含まれ、Cを一律に伐採と読み替えない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "公園緑化編p37～38／PDF40～41頁",
-    "urls": [
-      "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/018/362/244145.pdf"
-    ],
-    "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
-    "file": "references/cards/hiroshima.md",
-    "search_text": "広島市 広島県 公園樹点検 公園樹の点検表では部位ごとの有無やA/B/Cを用いる。措置には伐採・せん定等が含まれ、Cを一律に伐採と読み替えない。 公園緑化編p37～38／PDF40～41頁",
-    "facts": [
-      {
-        "summary": "公園樹の点検表では部位ごとの有無やA/B/Cを用いる。措置には伐採・せん定等が含まれ、Cを一律に伐採と読み替えない。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "kobe.summary",
+          "kind": "緊急度・処置",
+          "stage": "点検",
+          "facility": [
+            "街路樹"
+          ],
+          "text": "街路樹の緊急度Ⅰ～Ⅳと処置を示す。複数項目の総合方法はこのカードでは収録せず、最大値を採る等の規則を補わない。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "kobe",
+              "pdf_page": 1,
+              "section": "全1頁"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "複数項目を総合する規則は未収録。"
+      ]
+    },
+    {
+      "id": "hiroshima",
+      "issuer": "広島市",
+      "issuer_kind": "市",
+      "prefecture": "広島県",
+      "not_same_as": [],
+      "scope": "公園樹点検",
+      "facilities": [
+        "公園樹"
+      ],
+      "stages": [
+        "点検"
+      ],
+      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "documents": [
+        {
+          "doc_id": "hiroshima",
           "title": "道路・公園緑化ガイドライン",
+          "edition": "R6.7.12改訂",
           "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/018/362/244145.pdf",
-          "locator": "公園緑化編p37～38／PDF40～41頁"
+          "page_offset": "PDF頁＝紙面頁+3（収録箇所）"
         }
-      }
-    ]
-  },
-  {
-    "id": "kashiwa",
-    "issuer": "柏市",
-    "prefecture": "千葉県",
-    "scope": "公園内高木の管理",
-    "edition": "2016.9.1",
-    "available": "防犯、生活環境、電線、樹木競合に関する管理上の伐採条件を示す。距離条件には他の条件・例外が伴うため、距離だけで決めない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "PDF7～9頁「7 伐採基準」",
-    "urls": [
-      "https://www.city.kashiwa.lg.jp/documents/4587/01.pdf"
-    ],
-    "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
-    "file": "references/cards/kashiwa.md",
-    "search_text": "柏市 千葉県 公園内高木の管理 防犯、生活環境、電線、樹木競合に関する管理上の伐採条件を示す。距離条件には他の条件・例外が伴うため、距離だけで決めない。 PDF7～9頁「7 伐採基準」",
-    "facts": [
-      {
-        "summary": "防犯、生活環境、電線、樹木競合に関する管理上の伐採条件を示す。距離条件には他の条件・例外が伴うため、距離だけで決めない。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "hiroshima.summary",
+          "kind": "判定区分・措置",
+          "stage": "点検",
+          "facility": [
+            "公園樹"
+          ],
+          "text": "公園樹の点検表では部位ごとの有無やA/B/Cを用いる。措置には伐採・せん定等が含まれ、Cを一律に伐採と読み替えない。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "hiroshima",
+              "pdf_page": "40～41",
+              "printed_page": "37～38",
+              "section": "公園緑化編"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "道路の点検基準や個木の伐採の要否はこの記載からは決まらない。"
+      ]
+    },
+    {
+      "id": "kashiwa",
+      "issuer": "柏市",
+      "issuer_kind": "市",
+      "prefecture": "千葉県",
+      "not_same_as": [],
+      "scope": "公園内高木の管理",
+      "facilities": [
+        "公園内高木"
+      ],
+      "stages": [
+        "管理"
+      ],
+      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "documents": [
+        {
+          "doc_id": "kashiwa",
           "title": "公園内高木の管理指針",
-          "url": "https://www.city.kashiwa.lg.jp/documents/4587/01.pdf",
-          "locator": "PDF7～9頁「7 伐採基準」"
+          "edition": "2016.9.1",
+          "url": "https://www.city.kashiwa.lg.jp/documents/4587/01.pdf"
         }
-      }
-    ]
-  },
-  {
-    "id": "takamatsu",
-    "issuer": "高松市",
-    "prefecture": "香川県",
-    "scope": "街路樹管理計画・点検手順",
-    "edition": "R7.12",
-    "available": "通常巡回・定期点検・詳細調査の段階を示す。定期点検は全路線で5年ごと、危険性が高い樹木は1～3年としている。個木の数値閾値はこのカードには収録しない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "紙面p37～38／PDF41～42頁",
-    "urls": [
-      "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/keikaku/sonota/gairozyukanrikeikaku.files/gairozyumanagementplan.pdf"
-    ],
-    "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
-    "file": "references/cards/takamatsu.md",
-    "search_text": "高松市 香川県 街路樹管理計画・点検手順 通常巡回・定期点検・詳細調査の段階を示す。定期点検は全路線で5年ごと、危険性が高い樹木は1～3年としている。個木の数値閾値はこのカードには収録しない。 紙面p37～38／PDF41～42頁",
-    "facts": [
-      {
-        "summary": "通常巡回・定期点検・詳細調査の段階を示す。定期点検は全路線で5年ごと、危険性が高い樹木は1～3年としている。個木の数値閾値はこのカードには収録しない。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "kashiwa.summary",
+          "kind": "伐採条件",
+          "stage": "管理",
+          "facility": [
+            "公園内高木"
+          ],
+          "text": "防犯、生活環境、電線、樹木競合に関する管理上の伐採条件を示す。距離条件には他の条件・例外が伴うため、距離だけで決めない。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "kashiwa",
+              "pdf_page": "7～9",
+              "section": "7 伐採基準"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "距離の数値や例外の詳細は未収録。"
+      ]
+    },
+    {
+      "id": "takamatsu",
+      "issuer": "高松市",
+      "issuer_kind": "市",
+      "prefecture": "香川県",
+      "not_same_as": [],
+      "scope": "街路樹管理計画・点検手順",
+      "facilities": [
+        "街路樹"
+      ],
+      "stages": [
+        "通常巡回",
+        "定期点検",
+        "詳細調査"
+      ],
+      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "documents": [
+        {
+          "doc_id": "takamatsu",
           "title": "高松市街路樹管理計画",
+          "edition": "R7.12",
           "url": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/keikaku/sonota/gairozyukanrikeikaku.files/gairozyumanagementplan.pdf",
-          "locator": "紙面p37～38／PDF41～42頁"
+          "page_offset": "PDF頁＝紙面頁+4（収録箇所）"
         }
-      }
-    ]
-  },
-  {
-    "id": "hokkaido",
-    "issuer": "北海道",
-    "prefecture": "北海道",
-    "scope": "道路上の並木・一次／二次／三次",
-    "edition": "H30.2",
-    "available": "一次はA～D、二次はA/B1/B2/Cを用いる。段階ごとに意味が異なるため同じ文字をそのまま対応させない。 三次診断にはB3があり、A/B1/B2/B3/Cの5区分となる。二次のA/B1/B2/Cとは別欄である。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "本文p8 表3・p40 表29／PDF10・42頁／様式2・印刷p48／PDF4頁",
-    "urls": [
-      "https://www.pref.hokkaido.lg.jp/fs/6/0/8/9/4/9/1/_/02%20gairojutennken201802-1.pdf",
-      "https://www.pref.hokkaido.lg.jp/fs/6/0/8/9/4/9/2/_/03%20gairojutennken201802-2.pdf"
-    ],
-    "verification": "2026-11-15調査の記載を継承。配布時の全原典再検証なし。",
-    "file": "references/cards/hokkaido.md",
-    "search_text": "北海道 北海道 道路上の並木・一次／二次／三次 一次はA～D、二次はA/B1/B2/Cを用いる。段階ごとに意味が異なるため同じ文字をそのまま対応させない。 三次診断にはB3があり、A/B1/B2/B3/Cの5区分となる。二次のA/B1/B2/Cとは別欄である。 本文p8 表3・p40 表29／PDF10・42頁／様式2・印刷p48／PDF4頁",
-    "facts": [
-      {
-        "summary": "一次はA～D、二次はA/B1/B2/Cを用いる。段階ごとに意味が異なるため同じ文字をそのまま対応させない。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "takamatsu.summary",
+          "kind": "手順・頻度",
+          "stage": "通常巡回・定期点検・詳細調査",
+          "facility": [
+            "街路樹"
+          ],
+          "text": "通常巡回・定期点検・詳細調査の段階を示す。定期点検は全路線で5年ごと、危険性が高い樹木は1～3年としている。個木の数値閾値はこのカードには収録しない。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "takamatsu",
+              "printed_page": "37～38",
+              "pdf_page": "41～42"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "個木の数値閾値は未収録。"
+      ]
+    },
+    {
+      "id": "hokkaido",
+      "issuer": "北海道",
+      "issuer_kind": "都道府県",
+      "prefecture": "北海道",
+      "not_same_as": [
+        "札幌市",
+        "北海道開発局"
+      ],
+      "scope": "道路上の並木・一次／二次／三次",
+      "facilities": [
+        "街路樹"
+      ],
+      "stages": [
+        "一次点検",
+        "二次診断",
+        "三次診断"
+      ],
+      "verification": "2026-11-15調査の記載を継承。配布時の全原典再検証なし。",
+      "documents": [
+        {
+          "doc_id": "hokkaido-main",
           "title": "街路樹点検マニュアル 本編",
+          "edition": "平成30年2月",
           "url": "https://www.pref.hokkaido.lg.jp/fs/6/0/8/9/4/9/1/_/02%20gairojutennken201802-1.pdf",
-          "locator": "本文p8 表3・p40 表29／PDF10・42頁"
-        }
-      },
-      {
-        "summary": "三次診断にはB3があり、A/B1/B2/B3/Cの5区分となる。二次のA/B1/B2/Cとは別欄である。",
-        "source": {
+          "edition_note": "H30.2",
+          "page_offset": "PDF頁＝紙面頁+2（収録箇所）"
+        },
+        {
+          "doc_id": "hokkaido-forms",
           "title": "街路樹点検マニュアル 資料編",
+          "edition": "平成30年2月",
           "url": "https://www.pref.hokkaido.lg.jp/fs/6/0/8/9/4/9/2/_/03%20gairojutennken201802-2.pdf",
-          "locator": "様式2・印刷p48／PDF4頁"
+          "edition_note": "H30.2",
+          "page_offset": "PDF頁＝紙面頁−44（収録箇所）",
+          "sha256": "7155342ab34e083d5b777265d72a5b2c59d45a1c97bb85c0d50959b3503fe217"
         }
-      }
-    ]
-  },
-  {
-    "id": "tokyo",
-    "issuer": "東京都建設局",
-    "prefecture": "東京都",
-    "scope": "街路樹・外観／機器／総合",
-    "edition": "R3年度・正誤表R3.6.30",
-    "available": "総合判定はA/B1/B2/C。腐朽空洞率の参考値は10%未満、10%以上30%未満、30%以上50%未満、50%以上に対応する。外観・環境・形状・根系等も考慮するため、50%だけで伐採を確定しない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "本文p65～66・表III-4・1",
-    "urls": [
-      "https://www.kensetsu.metro.tokyo.lg.jp/content/000051876.pdf"
-    ],
-    "verification": "2026-11-15調査の記載を継承。配布時の全原典再検証なし。",
-    "file": "references/cards/tokyo.md",
-    "search_text": "東京都建設局 東京都 街路樹・外観／機器／総合 総合判定はA/B1/B2/C。腐朽空洞率の参考値は10%未満、10%以上30%未満、30%以上50%未満、50%以上に対応する。外観・環境・形状・根系等も考慮するため、50%だけで伐採を確定しない。 本文p65～66・表III-4・1",
-    "facts": [
-      {
-        "summary": "総合判定はA/B1/B2/C。腐朽空洞率の参考値は10%未満、10%以上30%未満、30%以上50%未満、50%以上に対応する。外観・環境・形状・根系等も考慮するため、50%だけで伐採を確定しない。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "hokkaido.main-first",
+          "kind": "判定区分",
+          "stage": "一次点検",
+          "facility": [
+            "街路樹"
+          ],
+          "text": "一次はA～D。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "hokkaido-main",
+              "pdf_page": 10,
+              "printed_page": "8",
+              "section": "本文 表3"
+            }
+          ]
+        },
+        {
+          "id": "hokkaido.main-second",
+          "kind": "判定区分",
+          "stage": "二次診断",
+          "facility": [
+            "街路樹"
+          ],
+          "text": "二次はA/B1/B2/Cを用いる。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "hokkaido-main",
+              "pdf_page": 42,
+              "printed_page": "40",
+              "section": "本文 表29"
+            }
+          ]
+        },
+        {
+          "id": "hokkaido.second",
+          "kind": "判定区分",
+          "stage": "二次診断",
+          "facility": [
+            "街路樹"
+          ],
+          "scope": "様式2の記載照会",
+          "topic": "判定区分",
+          "text": "様式2の二次診断欄はA/B1/B2/C。",
+          "status": "checked",
+          "do_not": [
+            "二次診断に三次診断のB3を加えない。"
+          ],
+          "sources": [
+            {
+              "doc_id": "hokkaido-forms",
+              "source_id": "hokkaido-form",
+              "pdf_page": 4,
+              "printed_page": "48",
+              "section": "様式2",
+              "checked_at": "2026-11-16",
+              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+            }
+          ]
+        },
+        {
+          "id": "hokkaido.third",
+          "kind": "判定区分",
+          "stage": "三次診断",
+          "facility": [
+            "街路樹"
+          ],
+          "scope": "様式2の記載照会",
+          "topic": "判定区分",
+          "text": "様式2の三次診断欄はA/B1/B2/B3/C。B3を含む。",
+          "status": "checked",
+          "do_not": [
+            "三次診断の5区分を二次診断の欄と混同しない。"
+          ],
+          "sources": [
+            {
+              "doc_id": "hokkaido-forms",
+              "source_id": "hokkaido-form",
+              "pdf_page": 4,
+              "printed_page": "48",
+              "section": "様式2",
+              "checked_at": "2026-11-16",
+              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "段階ごとに意味が異なるため同じ文字をそのまま対応させない。三次診断の具体的な判定条件は未収録。"
+      ]
+    },
+    {
+      "id": "tokyo",
+      "issuer": "東京都建設局",
+      "issuer_kind": "都道府県",
+      "prefecture": "東京都",
+      "not_same_as": [
+        "東京国道事務所"
+      ],
+      "scope": "街路樹・外観／機器／総合",
+      "facilities": [
+        "街路樹"
+      ],
+      "stages": [
+        "外観診断",
+        "機器診断",
+        "総合判定"
+      ],
+      "verification": "2026-11-15調査の記載を継承。配布時の全原典再検証なし。",
+      "documents": [
+        {
+          "doc_id": "tokyo",
           "title": "令和3年度 街路樹診断等マニュアル",
-          "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051876.pdf",
-          "locator": "本文p65～66・表III-4・1"
+          "edition": "R3年度・正誤表R3.6.30",
+          "url": "https://www.kensetsu.metro.tokyo.lg.jp/content/000051876.pdf"
         }
-      }
-    ]
-  },
-  {
-    "id": "kanagawa",
-    "issuer": "神奈川県",
-    "prefecture": "神奈川県",
-    "scope": "街路樹定期診断",
-    "edition": "R8.4",
-    "available": "安全度と健全度を別に評価する。健全度IIIは保存上の重要性により対応が分かれるため、区分の数字だけで措置を決めない。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "本文p6～7",
-    "urls": [
-      "https://www.pref.kanagawa.jp/documents/28818/shindan.pdf"
-    ],
-    "verification": "2026-11-15調査の記載を継承。配布時の全原典再検証なし。",
-    "file": "references/cards/kanagawa.md",
-    "search_text": "神奈川県 神奈川県 街路樹定期診断 安全度と健全度を別に評価する。健全度IIIは保存上の重要性により対応が分かれるため、区分の数字だけで措置を決めない。 本文p6～7",
-    "facts": [
-      {
-        "summary": "安全度と健全度を別に評価する。健全度IIIは保存上の重要性により対応が分かれるため、区分の数字だけで措置を決めない。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "tokyo.summary",
+          "kind": "判定区分・参考値",
+          "stage": "総合判定",
+          "facility": [
+            "街路樹"
+          ],
+          "text": "総合判定はA/B1/B2/C。腐朽空洞率の参考値は10%未満、10%以上30%未満、30%以上50%未満、50%以上に対応する。外観・環境・形状・根系等も考慮するため、50%だけで伐採を確定しない。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "tokyo",
+              "printed_page": "65～66",
+              "section": "本文 表III-4・1"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "東京国道事務所の判定基準は未収録。区市町村の管理木への適用は未確認。"
+      ]
+    },
+    {
+      "id": "kanagawa",
+      "issuer": "神奈川県",
+      "issuer_kind": "都道府県",
+      "prefecture": "神奈川県",
+      "not_same_as": [
+        "横浜市",
+        "相模原市"
+      ],
+      "scope": "街路樹定期診断",
+      "facilities": [
+        "街路樹"
+      ],
+      "stages": [
+        "定期診断"
+      ],
+      "verification": "2026-11-15調査の記載を継承。配布時の全原典再検証なし。",
+      "documents": [
+        {
+          "doc_id": "kanagawa",
           "title": "街路樹定期診断マニュアル",
-          "url": "https://www.pref.kanagawa.jp/documents/28818/shindan.pdf",
-          "locator": "本文p6～7"
+          "edition": "R8.4",
+          "url": "https://www.pref.kanagawa.jp/documents/28818/shindan.pdf"
         }
-      }
-    ]
-  },
-  {
-    "id": "kumamoto",
-    "issuer": "熊本県",
-    "prefecture": "熊本県",
-    "scope": "街路樹・簡易診断",
-    "edition": "制定年月は本カードでは記載しない",
-    "available": "簡易診断では各項目の最大評価値を総合評価に使い、0はA、1はB、2はC、3～4はDとなる。Eは危険性が高い場合の緊急処置の経路として分けて読む。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "冊子p70／PDF38頁",
-    "urls": [
-      "https://www.pref.kumamoto.jp/uploaded/attachment/14504.pdf"
-    ],
-    "verification": "2026-11-15調査の記載を継承。配布時の全原典再検証なし。",
-    "file": "references/cards/kumamoto.md",
-    "search_text": "熊本県 熊本県 街路樹・簡易診断 簡易診断では各項目の最大評価値を総合評価に使い、0はA、1はB、2はC、3～4はDとなる。Eは危険性が高い場合の緊急処置の経路として分けて読む。 冊子p70／PDF38頁",
-    "facts": [
-      {
-        "summary": "簡易診断では各項目の最大評価値を総合評価に使い、0はA、1はB、2はC、3～4はDとなる。Eは危険性が高い場合の緊急処置の経路として分けて読む。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "kanagawa.summary",
+          "kind": "判定区分",
+          "stage": "定期診断",
+          "facility": [
+            "街路樹"
+          ],
+          "text": "安全度と健全度を別に評価する。健全度IIIは保存上の重要性により対応が分かれるため、区分の数字だけで措置を決めない。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "kanagawa",
+              "printed_page": "6～7",
+              "section": "本文"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "枝下高の境界や不等号は未収録。"
+      ]
+    },
+    {
+      "id": "kumamoto",
+      "issuer": "熊本県",
+      "issuer_kind": "都道府県",
+      "prefecture": "熊本県",
+      "not_same_as": [],
+      "scope": "街路樹・簡易診断",
+      "facilities": [
+        "街路樹"
+      ],
+      "stages": [
+        "簡易診断"
+      ],
+      "verification": "2026-11-15調査の記載を継承。配布時の全原典再検証なし。",
+      "documents": [
+        {
+          "doc_id": "kumamoto",
           "title": "街路樹維持管理・改善マニュアル 第3章",
+          "edition": "制定年月は本カードでは記載しない",
           "url": "https://www.pref.kumamoto.jp/uploaded/attachment/14504.pdf",
-          "locator": "冊子p70／PDF38頁"
+          "page_offset": "PDF頁＝紙面頁−32（収録箇所）"
         }
-      }
-    ]
-  },
-  {
-    "id": "mlit-park",
-    "issuer": "国土交通省",
-    "prefecture": "全国",
-    "scope": "都市公園・点検診断",
-    "edition": "2026.3.30改訂",
-    "available": "都市公園の点検では管理者が危険度・措置を想定した判定基準を定め、専門技術者の見解を踏まえる。 参考資料の総合判定はA/B/C/D。腐朽率だけでなく外観・活力度等の条件を合わせて読む。",
-    "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
-    "locator": "本文p12／参考資料p24～27",
-    "urls": [
-      "https://www.mlit.go.jp/toshi/park/content/001414802.pdf",
-      "https://www.mlit.go.jp/toshi/park/content/001414803.pdf"
-    ],
-    "verification": "2026-11-15調査の記載を継承。配布時の全原典再検証なし。",
-    "file": "references/cards/mlit-park.md",
-    "search_text": "国土交通省 全国 都市公園・点検診断 都市公園の点検では管理者が危険度・措置を想定した判定基準を定め、専門技術者の見解を踏まえる。 参考資料の総合判定はA/B/C/D。腐朽率だけでなく外観・活力度等の条件を合わせて読む。 本文p12／参考資料p24～27",
-    "facts": [
-      {
-        "summary": "都市公園の点検では管理者が危険度・措置を想定した判定基準を定め、専門技術者の見解を踏まえる。",
-        "source": {
+      ],
+      "facts": [
+        {
+          "id": "kumamoto.summary",
+          "kind": "判定区分・措置",
+          "stage": "簡易診断",
+          "facility": [
+            "街路樹"
+          ],
+          "text": "簡易診断では各項目の最大評価値を総合評価に使い、0はA、1はB、2はC、3～4はDとなる。Eは危険性が高い場合の緊急処置の経路として分けて読む。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "kumamoto",
+              "printed_page": "70",
+              "pdf_page": 38,
+              "section": "冊子"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "各項目の詳細条件と制定年月は未収録。"
+      ]
+    },
+    {
+      "id": "mlit-park",
+      "issuer": "国土交通省",
+      "issuer_kind": "国の本省",
+      "prefecture": "全国",
+      "not_same_as": [
+        "国土交通省道路局",
+        "国土技術政策総合研究所（国総研）"
+      ],
+      "scope": "都市公園・点検診断",
+      "facilities": [
+        "都市公園"
+      ],
+      "stages": [
+        "点検",
+        "総合判定"
+      ],
+      "verification": "2026-11-15調査の記載を継承。配布時の全原典再検証なし。",
+      "documents": [
+        {
+          "doc_id": "mlit-park-main",
           "title": "都市公園の樹木の点検・診断に関する指針（案）",
-          "url": "https://www.mlit.go.jp/toshi/park/content/001414802.pdf",
-          "locator": "本文p12"
-        }
-      },
-      {
-        "summary": "参考資料の総合判定はA/B/C/D。腐朽率だけでなく外観・活力度等の条件を合わせて読む。",
-        "source": {
+          "edition": "2026.3.30改訂",
+          "url": "https://www.mlit.go.jp/toshi/park/content/001414802.pdf"
+        },
+        {
+          "doc_id": "mlit-park-reference",
           "title": "都市公園の樹木の点検・診断に関する指針（案）参考資料",
-          "url": "https://www.mlit.go.jp/toshi/park/content/001414803.pdf",
-          "locator": "参考資料p24～27"
+          "edition": "2026.3.30改訂",
+          "url": "https://www.mlit.go.jp/toshi/park/content/001414803.pdf"
         }
-      }
-    ]
-  }
-]
+      ],
+      "facts": [
+        {
+          "id": "mlit-park.inspection",
+          "kind": "判定基準",
+          "stage": "点検",
+          "facility": [
+            "都市公園"
+          ],
+          "text": "都市公園の点検では管理者が危険度・措置を想定した判定基準を定め、専門技術者の見解を踏まえる。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "mlit-park-main",
+              "printed_page": "12",
+              "section": "本文"
+            }
+          ]
+        },
+        {
+          "id": "mlit-park.overall",
+          "kind": "判定区分",
+          "stage": "総合判定",
+          "facility": [
+            "都市公園"
+          ],
+          "text": "参考資料の総合判定はA/B/C/D。腐朽率だけでなく外観・活力度等の条件を合わせて読む。",
+          "status": "inherited",
+          "sources": [
+            {
+              "doc_id": "mlit-park-reference",
+              "printed_page": "24～27",
+              "section": "参考資料"
+            }
+          ]
+        }
+      ],
+      "boundaries": [
+        "道路の基準や個別の公園管理者が定めた基準は未収録。"
+      ]
+    }
+  ]
+}
