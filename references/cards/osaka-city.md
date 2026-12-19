@@ -6,81 +6,77 @@
 
 ## 適用範囲と除外条件
 
-### 1. 必ず提示／対象　原典照合記録あり
+### 1. 必ず提示／対象　原典照合済み
 
 大阪市樹木管理者の街路樹・公園樹を対象とする。
 
-出典　[樹木点検マニュアル 前半（令和8年3月） PDF4頁／紙面1頁／1.3 適用の範囲](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/01_tenken1.pdf#page=4)（2026-11-16 照合）
+出典　[樹木点検マニュアル 前半（令和8年3月） PDF4頁／紙面1頁／1.3 適用の範囲](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/01_tenken1.pdf#page=4)（2026-12-19 照合）
 
-### 2. 必ず提示／除外　原典照合記録あり
+### 2. 必ず提示／除外　原典照合済み
 
 大阪港湾局所管の街路樹・臨港緑地等は適用対象から除外される。
 
-出典　[樹木点検マニュアル 前半（令和8年3月） PDF4頁／紙面1頁／1.3 適用の範囲](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/01_tenken1.pdf#page=4)（2026-11-16 照合）
+出典　[樹木点検マニュアル 前半（令和8年3月） PDF4頁／紙面1頁／1.3 適用の範囲](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/01_tenken1.pdf#page=4)（2026-12-19 照合）
 
 ## 収録資料
 
-- [樹木点検マニュアル 前半](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/01_tenken1.pdf)（令和8年3月／R8.3／R8年度適用） [配布元](https://www.city.osaka.lg.jp/kensetsu/page/0000673477.html)　PDF頁＝紙面頁+3（収録箇所）　リンク確認 200（2026-12-19）
+- [樹木点検マニュアル 前半](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/01_tenken1.pdf)（令和8年3月／R8.3／R8年度適用） [配布元](https://www.city.osaka.lg.jp/kensetsu/page/0000673477.html)　PDF頁＝紙面頁+3（収録箇所）　リンク確認済み（2026-12-19）
 
-- [樹木点検マニュアル 後半](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf)（令和8年3月／R8.3／R8年度適用） [配布元](https://www.city.osaka.lg.jp/kensetsu/page/0000673477.html)　PDF頁＝紙面頁−32（収録箇所）　リンク確認 200（2026-12-19）
+- [樹木点検マニュアル 後半](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf)（令和8年3月／R8.3／R8年度適用） [配布元](https://www.city.osaka.lg.jp/kensetsu/page/0000673477.html)　PDF頁＝紙面頁−32（収録箇所）　リンク確認済み（2026-12-19）
 
-2026-11-16 原典本文と適用範囲・表4-22/5-12/6-1の画像を照合。個別契約適用と全表は未検証。
+2026-12-19に適用範囲と表4-22・5-12・6-1、本文6.5、収録した様式を照合。
 
 ## 段階別の記載
 
-### 3. 樹木点検／判定区分　原典照合記録あり
+### 3. 樹木点検／判定区分　原典照合済み
 
 樹木点検の区分はA/B/要診断木/D2。
 
-出典　[樹木点検マニュアル 前半（令和8年3月） PDF35頁／紙面32頁／表4-22](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/01_tenken1.pdf#page=35)（2026-11-16 照合）
+出典　[樹木点検マニュアル 前半（令和8年3月） PDF35頁／紙面32頁／表4-22](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/01_tenken1.pdf#page=35)（2026-12-19 照合）
 
-### 4. 樹木医診断／適用条件　原典照合記録あり
+### 4. 樹木医診断／適用条件　原典照合済み
 
 樹木医診断は、点検・フォローアップで要診断木となった高木が対象。
 
-出典　[樹木点検マニュアル 後半（令和8年3月） PDF1頁／紙面33頁／5 樹木医診断](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf#page=1)（2026-11-16 照合）
+出典　[樹木点検マニュアル 後半（令和8年3月） PDF1頁／紙面33頁／5 樹木医診断](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf#page=1)（2026-12-19 照合）
 
 **必ず併記**　項目5
 
-### 5. 樹木医診断／判定区分　原典照合記録あり
+### 5. 樹木医診断／判定区分　原典照合済み
 
-樹木医診断の総合判定はA/B/C/D1/D2。
+樹木医診断の総合判定はA/B/C/D1/D2の5区分で、表5-12の注記ではB～D2が基本、Aの基準は参考。
 
-出典　[樹木点検マニュアル 後半（令和8年3月） PDF14頁／紙面46頁／表5-12](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf#page=14)（2026-11-16 照合）
+出典　[樹木点検マニュアル 後半（令和8年3月） PDF14頁／紙面46頁／表5-12](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf#page=14)（2026-12-19 照合）
 
 **必ず併記**　項目4
 
-### 6. フォローアップ／判定区分　原典照合記録あり
+### 6. フォローアップ／判定区分　原典照合済み
 
 フォローアップ点検の区分はB/要診断木/D2。
 
-出典　[樹木点検マニュアル 後半（令和8年3月） PDF16頁／紙面48頁／表6-1・6.5](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf#page=16)（2026-11-16 照合）
+出典　[樹木点検マニュアル 後半（令和8年3月） PDF16頁／紙面48頁／表6-1・6.5](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf#page=16)（2026-12-19 照合）
 
 **必ず併記**　項目7
 
 ### 7. フォローアップ　⚠️ 資料内不一致
 
-D2の名称は表6-1では危険木、同頁6.5の本文では枯死。名称を独断で統一しない。
+表6-1の「要診断木」は同頁6.5の本文で「要注意木」、D2は表で「危険木」、本文で「枯死」と記載されている。両方の表記を示し、樹木医診断の総合判定C「要注意木」（表5-12）と混同しない。
 
-出典　[樹木点検マニュアル 後半（令和8年3月） PDF16頁／紙面48頁／表6-1・6.5](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf#page=16)（2026-11-16 照合）
+出典　[樹木点検マニュアル 後半（令和8年3月） PDF16頁／紙面48頁／表6-1・6.5](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf#page=16)（2026-12-19 照合）
+
+出典　[樹木点検マニュアル 後半（令和8年3月） PDF14頁／紙面46頁／表5-12](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf#page=14)（2026-12-19 照合）
 
 **必ず併記**　項目6
 
-### 8. 樹木医診断／帳票　原典照合記録あり
+### 8. 樹木医診断／帳票　原典照合済み
 
 参考資料7は街路樹、8は公園樹の樹木医診断カルテ。参考資料9は機器診断カルテで、票内の表題は「精密診断カルテ（貫入抵抗値調査票）」。
 
-出典　[樹木点検マニュアル 後半（令和8年3月） PDF27～28頁／紙面59～60頁／参考資料7](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf)（2026-12-19 照合）
+出典　[樹木点検マニュアル 後半（令和8年3月） PDF27～28頁／紙面59～60頁／参考資料7](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf#page=27)（2026-12-19 照合）
 
-出典　[樹木点検マニュアル 後半（令和8年3月） PDF29～30頁／紙面61～62頁／参考資料8](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf)（2026-12-19 照合）
+出典　[樹木点検マニュアル 後半（令和8年3月） PDF29～30頁／紙面61～62頁／参考資料8](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf#page=29)（2026-12-19 照合）
 
 出典　[樹木点検マニュアル 後半（令和8年3月） PDF31頁／紙面63頁／参考資料9](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf#page=31)（2026-12-19 照合）
-
-## 原典照合の範囲
-
-原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。
-
-該当箇所を原典と照合。個別契約への適用は未確認。
 
 ## 未収録・未確認の範囲
 
@@ -90,6 +86,6 @@ D2の名称は表6-1では危険木、同頁6.5の本文では枯死。名称を
 
 対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。
 
-最新版・個別契約への適用は要確認。[帳票台帳](../forms.json)でも発行主体・版・位置を照合する。
+最新版・個別契約への適用は要確認。[帳票一覧](../forms.md)でも発行主体・版・位置を照合する。
 
 [地域と管理者の索引へ](../index.md)
