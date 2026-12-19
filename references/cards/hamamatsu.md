@@ -4,9 +4,9 @@
 
 ## 収録資料
 
-- [浜松市街路樹定期巡回要領](https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf)（令和8年1月）　PDF頁＝紙面頁+4（収録箇所）　リンク確認 200（2026-12-19）
+- [浜松市街路樹定期巡回要領](https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf)（令和8年1月）　PDF頁＝紙面頁+4（収録箇所）　リンク確認済み（2026-12-19）
 
-- [浜松市街路樹点検・診断ガイドライン](https://www.city.hamamatsu.shizuoka.jp/documents/172743/gairojyutennkennshinndanngaidorain.pdf)（令和8年1月）　リンク確認 200（2026-12-19）
+- [浜松市街路樹点検・診断ガイドライン](https://www.city.hamamatsu.shizuoka.jp/documents/172743/gairojyutennkennshinndanngaidorain.pdf)（令和8年1月）　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

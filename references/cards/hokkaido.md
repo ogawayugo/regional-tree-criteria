@@ -6,9 +6,9 @@
 
 ## 収録資料
 
-- [街路樹点検マニュアル 本編](https://www.pref.hokkaido.lg.jp/fs/6/0/8/9/4/9/1/_/02%20gairojutennken201802-1.pdf)（平成30年2月／H30.2） [配布元](https://www.pref.hokkaido.lg.jp/kn/sbs/di/gairojutennken_manual.html)　PDF頁＝紙面頁+2（収録箇所）　リンク確認 200（2026-12-19）
+- [街路樹点検マニュアル 本編](https://www.pref.hokkaido.lg.jp/fs/6/0/8/9/4/9/1/_/02%20gairojutennken201802-1.pdf)（平成30年2月／H30.2） [配布元](https://www.pref.hokkaido.lg.jp/kn/sbs/di/gairojutennken_manual.html)　PDF頁＝紙面頁+2（収録箇所）　リンク確認済み（2026-12-19）
 
-- [街路樹点検マニュアル 資料編](https://www.pref.hokkaido.lg.jp/fs/6/0/8/9/4/9/2/_/03%20gairojutennken201802-2.pdf)（平成30年2月／H30.2） [配布元](https://www.pref.hokkaido.lg.jp/kn/sbs/di/gairojutennken_manual.html)　PDF頁＝紙面頁−44（収録箇所）　リンク確認 200（2026-12-19）
+- [街路樹点検マニュアル 資料編](https://www.pref.hokkaido.lg.jp/fs/6/0/8/9/4/9/2/_/03%20gairojutennken201802-2.pdf)（平成30年2月／H30.2） [配布元](https://www.pref.hokkaido.lg.jp/kn/sbs/di/gairojutennken_manual.html)　PDF頁＝紙面頁−44（収録箇所）　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

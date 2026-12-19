@@ -4,7 +4,7 @@
 
 ## 収録資料
 
-- [道路・公園緑化ガイドライン](https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/018/362/244145.pdf)（R6.7.12改訂）　PDF頁＝紙面頁+3（収録箇所）　リンク確認 200（2026-12-19）
+- [道路・公園緑化ガイドライン](https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/018/362/244145.pdf)（R6.7.12改訂）　PDF頁＝紙面頁+3（収録箇所）　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

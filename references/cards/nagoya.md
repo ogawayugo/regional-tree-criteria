@@ -6,9 +6,9 @@
 
 ## 収録資料
 
-- [街路樹点検の手引](https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/014/886/tenkentebiki.pdf)（令和8年1月）　PDF頁＝紙面頁+3　リンク確認 200（2026-12-19）
+- [街路樹点検の手引](https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/014/886/tenkentebiki.pdf)（令和8年1月）　PDF頁＝紙面頁+3　リンク確認済み（2026-12-19）
 
-- [中部地方整備局・名古屋国道事務所 国道19号（伏見通り）街路樹の維持管理について](https://www.cbr.mlit.go.jp/kikaku/2022kannai/pdf/te10.pdf)（2022年度技術報告、様式の出典は2005年10月）　リンク確認 200（2026-12-19）
+- [中部地方整備局・名古屋国道事務所 国道19号（伏見通り）街路樹の維持管理について](https://www.cbr.mlit.go.jp/kikaku/2022kannai/pdf/te10.pdf)（2022年度技術報告、様式の出典は2005年10月）　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

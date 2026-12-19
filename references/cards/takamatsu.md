@@ -4,7 +4,7 @@
 
 ## 収録資料
 
-- [高松市街路樹管理計画](https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/keikaku/sonota/gairozyukanrikeikaku.files/gairozyumanagementplan.pdf)（R7.12）　PDF頁＝紙面頁+4（収録箇所）　リンク確認 200（2026-12-19）
+- [高松市街路樹管理計画](https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/keikaku/sonota/gairozyukanrikeikaku.files/gairozyumanagementplan.pdf)（R7.12）　PDF頁＝紙面頁+4（収録箇所）　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

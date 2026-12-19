@@ -6,7 +6,7 @@
 
 ## 収録資料
 
-- [平和通り桜更新実施計画 第II期](https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/013/447/03.pdf)（令和6年7月／2024.7）　PDF頁＝紙面頁+2（収録箇所）　リンク確認 200（2026-12-19）
+- [平和通り桜更新実施計画 第II期](https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/013/447/03.pdf)（令和6年7月／2024.7）　PDF頁＝紙面頁+2（収録箇所）　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

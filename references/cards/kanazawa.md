@@ -4,7 +4,7 @@
 
 ## 収録資料
 
-- [金沢市緑地等維持管理業務委託共通仕様書](https://www4.city.kanazawa.lg.jp/material/files/group/72/R8kyoutuusiyousyo.pdf)（令和8年度）　リンク確認 200（2026-12-19）
+- [金沢市緑地等維持管理業務委託共通仕様書](https://www4.city.kanazawa.lg.jp/material/files/group/72/R8kyoutuusiyousyo.pdf)（令和8年度）　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

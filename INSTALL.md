@@ -43,11 +43,7 @@ Pythonなどのインストールは不要です。配布用の `regional-tree-c
 
 索引を追加しても、リンク先のカードは自動で取り込まれません。例として `tokyo-kokudo.md` を求められたら、展開した `references/cards/` から同名のファイルを追加してください。
 
-### マイGPT（GPTs）で使う場合
-
-GPTを作成・編集できる場合は、ウェブ版のGPT編集画面で「ナレッジ（Knowledge）」に同じファイルを追加し、「指示（Instructions）」に上の文を貼り付けます。プレビューで回答を確かめ、保存してください。公開する必要はありません。
-
-利用できる機能やファイル数はプランや組織の設定により異なります。詳しくは[ChatGPTのプロジェクト](https://help.openai.com/ja-jp/articles/10169521-projects-in-chatgpt)と[GPTの作成と編集](https://help.openai.com/ja-jp/articles/8554397-creating-and-editing-gpts)をご覧ください。
+利用できる機能やファイル数はプランや組織の設定により異なります。詳しくは[ChatGPTのプロジェクト](https://help.openai.com/ja-jp/articles/10169521-projects-in-chatgpt)をご覧ください。
 
 ## Claude Code・Codex・Antigravity
 
@@ -70,7 +66,7 @@ git clone --branch v1.0.0 --depth 1 https://github.com/ogawayugo/regional-tree-c
 
 ## 動作確認の質問例
 
-プロジェクトやマイGPTでは、質問に対応するカードを先に追加してください。
+プロジェクトでは、質問に対応するカードを先に追加してください。
 
 |質問|確認する点|
 |---|---|

@@ -16,9 +16,9 @@
 
 ## 収録資料
 
-- [都市公園の樹木の点検・診断に関する指針（案）](https://www.mlit.go.jp/toshi/park/content/001414802.pdf)（令和8年3月30日改訂） [配布元](https://www.mlit.go.jp/toshi/park/toshi_parkgreen_tk_000109.html)　PDF頁＝紙面頁+3　リンク確認 200（2026-12-19）
+- [都市公園の樹木の点検・診断に関する指針（案）](https://www.mlit.go.jp/toshi/park/content/001414802.pdf)（令和8年3月30日改訂） [配布元](https://www.mlit.go.jp/toshi/park/toshi_parkgreen_tk_000109.html)　PDF頁＝紙面頁+3　リンク確認済み（2026-12-19）
 
-- [都市公園の樹木の点検・診断に関する指針（案）参考資料](https://www.mlit.go.jp/toshi/park/content/001414803.pdf)（令和8年3月30日改訂） [配布元](https://www.mlit.go.jp/toshi/park/toshi_parkgreen_tk_000109.html)　PDF頁＝紙面頁+1　リンク確認 200（2026-12-19）
+- [都市公園の樹木の点検・診断に関する指針（案）参考資料](https://www.mlit.go.jp/toshi/park/content/001414803.pdf)（令和8年3月30日改訂） [配布元](https://www.mlit.go.jp/toshi/park/toshi_parkgreen_tk_000109.html)　PDF頁＝紙面頁+1　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

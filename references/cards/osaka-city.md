@@ -20,9 +20,9 @@
 
 ## 収録資料
 
-- [樹木点検マニュアル 前半](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/01_tenken1.pdf)（令和8年3月／R8.3／R8年度適用） [配布元](https://www.city.osaka.lg.jp/kensetsu/page/0000673477.html)　PDF頁＝紙面頁+3（収録箇所）　リンク確認 200（2026-12-19）
+- [樹木点検マニュアル 前半](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/01_tenken1.pdf)（令和8年3月／R8.3／R8年度適用） [配布元](https://www.city.osaka.lg.jp/kensetsu/page/0000673477.html)　PDF頁＝紙面頁+3（収録箇所）　リンク確認済み（2026-12-19）
 
-- [樹木点検マニュアル 後半](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf)（令和8年3月／R8.3／R8年度適用） [配布元](https://www.city.osaka.lg.jp/kensetsu/page/0000673477.html)　PDF頁＝紙面頁−32（収録箇所）　リンク確認 200（2026-12-19）
+- [樹木点検マニュアル 後半](https://www.city.osaka.lg.jp/kensetsu/cmsfiles/contents/0000673/673477/02_tenken2.pdf)（令和8年3月／R8.3／R8年度適用） [配布元](https://www.city.osaka.lg.jp/kensetsu/page/0000673477.html)　PDF頁＝紙面頁−32（収録箇所）　リンク確認済み（2026-12-19）
 
 2026-12-19に適用範囲と表4-22・5-12・6-1、本文6.5、収録した様式を照合。
 

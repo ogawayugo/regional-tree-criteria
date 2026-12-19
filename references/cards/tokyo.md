@@ -14,15 +14,15 @@
 
 ## 収録資料
 
-- [街路樹診断等マニュアル 本文](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051876)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　PDF頁＝紙面頁+5　リンク確認 200（2026-12-19）
+- [街路樹診断等マニュアル 本文](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051876)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　PDF頁＝紙面頁+5　リンク確認済み（2026-12-19）
 
-- [街路樹診断等マニュアル 参考資料](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　PDF頁＝紙面頁−102　リンク確認 200（2026-12-19）
+- [街路樹診断等マニュアル 参考資料](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000051877)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　PDF頁＝紙面頁−102　リンク確認済み（2026-12-19）
 
-- [街路樹診断等マニュアル 正誤表](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000052980)（令和3年6月30日） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　リンク確認 200（2026-12-19）
+- [街路樹診断等マニュアル 正誤表](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000052980)（令和3年6月30日） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　リンク確認済み（2026-12-19）
 
-- [樹木点検表様式（Excel）](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000053663)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　リンク確認 200（2026-12-19）
+- [樹木点検表様式（Excel）](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000053663)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　リンク確認済み（2026-12-19）
 
-- [診断カルテ様式（Excel）](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000053664)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　リンク確認 200（2026-12-19）
+- [診断カルテ様式（Excel）](https://www.kensetsu.metro.tokyo.lg.jp/documents/d/kensetsu/000053664)（令和3年度） [配布元](https://www.kensetsu.metro.tokyo.lg.jp/jigyo/park/ryokuka/hyoushi/hyoushi7-1)　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

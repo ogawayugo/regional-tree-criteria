@@ -134,10 +134,13 @@ def documents(docs):
         if "page_offset" in d:
             info += "　" + d["page_offset"]
         link = d.get("link_check")
-        state = f"リンク確認 {link['status']}（{link['date']}）" if link else "リンク確認記録なし"
+        if not link:
+            state = "リンク確認記録なし"
+        elif link["status"] == 200:
+            state = f"リンク確認済み（{link['date']}）"
+        else:
+            state = f"⚠️ 公式掲載を確認できず（{link['date']}確認）"
         lines.append(info + "　" + state)
-        if link and link["status"] != 200:
-            lines.append("⚠️ 収録時点の資料です。現在は公式掲載が確認できません。")
     return lines
 
 def render_card(c, limits):

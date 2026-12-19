@@ -6,7 +6,7 @@
 
 ## 収録資料
 
-- [第98回審議会 資料2 定禅寺通のケヤキの取扱いについて](https://www.city.sendai.jp/hyakunen-chose/documents/morishin98_shiryou2.pdf)（令和7年1月17日）　リンク確認 200（2026-12-19）
+- [第98回審議会 資料2 定禅寺通のケヤキの取扱いについて](https://www.city.sendai.jp/hyakunen-chose/documents/morishin98_shiryou2.pdf)（令和7年1月17日）　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

@@ -6,7 +6,7 @@
 
 ## 収録資料
 
-- [委員会資料4 旧上瀬谷通信施設における基盤整備等の状況について](https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/jokyo/kukakuseiri/kamiseya/landparcel/totiriyoukenntou.files/0101_20240920.pdf)（令和6年9月20日）　PDF頁＝紙面頁+1（収録箇所）　リンク確認 200（2026-12-19）
+- [委員会資料4 旧上瀬谷通信施設における基盤整備等の状況について](https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/jokyo/kukakuseiri/kamiseya/landparcel/totiriyoukenntou.files/0101_20240920.pdf)（令和6年9月20日）　PDF頁＝紙面頁+1（収録箇所）　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

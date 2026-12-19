@@ -14,7 +14,7 @@
 
 ## 収録資料
 
-- [街路樹点検マニュアル](https://www.ktr.mlit.go.jp/ktr_content/content/000851898.pdf)（令和5年3月） [配布元](https://www.ktr.mlit.go.jp/toukoku/toukoku00199.html)　PDF頁＝紙面頁+2　リンク確認 200（2026-12-19）
+- [街路樹点検マニュアル](https://www.ktr.mlit.go.jp/ktr_content/content/000851898.pdf)（令和5年3月） [配布元](https://www.ktr.mlit.go.jp/toukoku/toukoku00199.html)　PDF頁＝紙面頁+2　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

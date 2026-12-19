@@ -4,7 +4,7 @@
 
 ## 収録資料
 
-- [街路樹維持管理・改善マニュアル 第3章](https://www.pref.kumamoto.jp/uploaded/attachment/14504.pdf)（平成24年3月／発行年月は配布元の目次PDF表紙による） [配布元](https://www.pref.kumamoto.jp/soshiki/103/1294.html)　PDF頁＝紙面頁−32（収録箇所）　リンク確認 200（2026-12-19）
+- [街路樹維持管理・改善マニュアル 第3章](https://www.pref.kumamoto.jp/uploaded/attachment/14504.pdf)（平成24年3月／発行年月は配布元の目次PDF表紙による） [配布元](https://www.pref.kumamoto.jp/soshiki/103/1294.html)　PDF頁＝紙面頁−32（収録箇所）　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

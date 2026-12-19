@@ -4,7 +4,7 @@
 
 ## 収録資料
 
-- [街路樹の点検項目と判断の指標](https://www.city.kobe.lg.jp/documents/78025/gairozyukikenndo.pdf)（2025年度点検・2026掲載）　リンク確認 200（2026-12-19）
+- [街路樹の点検項目と判断の指標](https://www.city.kobe.lg.jp/documents/78025/gairozyukikenndo.pdf)（2025年度点検・2026掲載）　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 

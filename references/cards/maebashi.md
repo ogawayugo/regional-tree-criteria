@@ -4,7 +4,7 @@
 
 ## 収録資料
 
-- [前橋市街路樹ガイドライン ～未来樹ガイドライン～](https://www.city.maebashi.gunma.jp/material/files/group/68/honnbun.pdf)（令和8年1月）　リンク確認 200（2026-12-19）
+- [前橋市街路樹ガイドライン ～未来樹ガイドライン～](https://www.city.maebashi.gunma.jp/material/files/group/68/honnbun.pdf)（令和8年1月）　リンク確認済み（2026-12-19）
 
 2026-12-19に収録箇所を照合。
 
