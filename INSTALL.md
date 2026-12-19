@@ -1,36 +1,45 @@
-# 試用版の導入と使い方
+# 試用版の導入と動作確認
 
-v0.1.3 / 2026-11-16
+資料の参照に Python は不要です。展開済みの索引、カード、帳票台帳はオフラインでも読めます。原典を開くときはネット接続が必要です。オンラインのAIやGitHubを使う場合は、それぞれのサービスにも接続してください。
 
-## Codexへの導入
+## フォルダを置く場合の準備
 
-ZIPを展開し、regional-tree-criteria フォルダを丸ごと、自分のホームフォルダの `.agents/skills/` にコピーする。Windowsでは `%USERPROFILE%/.agents/skills/regional-tree-criteria/SKILL.md`、macOS/Linuxでは `~/.agents/skills/regional-tree-criteria/SKILL.md` となる配置。既存同名版がある場合は先に別の場所へ退避し、混ぜずに入れ替える。
+配布用ZIPを展開し、`regional-tree-criteria/` の直下に `SKILL.md` と `references/` が並ぶことを確認してください。下表の場所へフォルダごとコピーします。Gitで取得する場合も、同じ場所がリポジトリのルートです。同名の旧版があれば先に別の場所へ退避し、フォルダごと入れ替えてください。
 
-Codexで `/skills` または `$regional-tree-criteria` を指定する。表示されなければ再起動する。利用する環境がファイルを読める必要がある。
+`~` は自分のホームフォルダです。Windowsでは `%USERPROFILE%` に相当します。
 
-公式手順：https://learn.chatgpt.com/docs/build-skills （2026-11-16確認）。このZIPは手動配置用。プラグインストアへの登録物ではなく、通常のChatGPTへ添付するだけで常設導入できる形式でもない。
+|利用環境と公式手順|個人用の配置先|呼び出し方|
+|---|---|---|
+|[Codex](https://learn.chatgpt.com/docs/build-skills)|`~/.agents/skills/regional-tree-criteria/`|新しい会話で `$regional-tree-criteria` を指定|
+|[Antigravity App・CLI](https://antigravity.google/docs/skills/)|`~/.agents/skills/regional-tree-criteria/`|新しい会話でスキル名と質問を入力|
+|[Claude Code](https://code.claude.com/docs/en/skills)|`~/.claude/skills/regional-tree-criteria/`|ローカルで `/regional-tree-criteria` に続けて質問を入力|
 
-## 試す質問
+Antigravity の単体IDEでは、作業フォルダ直下の `.agents/skills/regional-tree-criteria/` か、個人用の `~/.gemini/config/skills/regional-tree-criteria/` に置いてください。Claude Code でプロジェクトだけに適用する場合は、プロジェクト直下の `.claude/skills/regional-tree-criteria/` が配置先です。
 
-- `$regional-tree-criteria 大阪市が管理する公園樹について、総合判定の区分、適用条件、出典ページを示して。`
-- `$regional-tree-criteria 北海道の三次診断にB3はある？一次・二次と区別して根拠を示して。`
-- `$regional-tree-criteria 埼玉県の街路樹診断基準を探して。未取得なら何が足りないか教えて。`
-- `$regional-tree-criteria 日立市の平和通りで腐朽率40%ちょうどなら、撤去条件に当たる？`
+## Claude Desktop・claude.ai
 
-## AIなしで閲覧
+### Skills に登録する場合
 
-同梱の index.html をブラウザで開き、市名・県名で検索する。ネットなしでも概要・適用条件・出典位置を読める。公式原典を開くにはネット接続が必要。Pythonは任意の検索補助だけに必要（3.9以上、追加パッケージ不要）。
+1. Claude 側でコード実行とファイル作成の機能が有効か確認してください。組織の設定によっては Skills の有効化も必要です。このスキル自体に実行用プログラムは含まれません。
+2. 「Plugins」→「Add」→「Upload plugin」で、スキルのフォルダを含む**配布用ZIPを展開せずに**選びます。「Customize」がある画面では「Skills」→「＋」→「Create skill」→「Upload a skill」が入口です。
+3. 一覧で `regional-tree-criteria` を有効にし、新しい会話で試してください。デスクトップで登録画面が見つからない場合は、同じアカウントで claude.ai を開きます。
 
-## 収録と更新
+画面表示や管理者設定は[Claude の Skills ヘルプ](https://support.claude.com/en/articles/12512180-use-skills-in-claude)で確認できます。
 
-4都道府県・14市・国指針の19カード、47都道府県別の収録状況、74帳票の出典を収録。市には管理計画・帳票だけ確認できたものも含む。全県の詳細判定表が揃っている意味ではない。
+### Projects の知識に追加する場合
 
-原典PDF・Word・Excelの複製は同梱せず、自作の調査整理と公式URLを収録。各原典の利用条件は発行元で確認する。このパッケージは行政の公式マニュアルではない。収録内容の一部は過去調査を継承しており、利用前に対象契約の指定版と照合する。
+[プロジェクトの知識](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects)の「＋」から、展開した `SKILL.md`、`references/index.md`、該当地域のカード（例・`references/cards/osaka-city.md`）を追加してください。帳票を探す場合は `references/forms.json` も加えます。
 
-更新は新しい版のフォルダを取得して差し替える。自動更新・通信・個人情報収集はない。修正依頼時はカードID、対象の版、該当ページ、正しい条件を添える。樹木の所在地や個人情報は不要。
+プロジェクトの指示に「SKILL.md の手順に従い、index.md から対象カードを選び、出典を付けて回答。必要なカードが未添付ならファイル名を示して追加を依頼」と記入し、保存してください。索引だけではカードの本文は読めません。
 
-検索ページには19カード・47県台帳・74帳票を同梱。地域だけ一致する候補は不足語を示す。県台帳はこの配布版の収録状況だけを示し、行政資料の存在・不存在を示さない。日立の境界不一致と大阪市の適用除外・診断段階も収録。
+## 動作確認の質問例
 
-## 基準を定型回答で確認
+|質問|確認する点|
+|---|---|
+|大阪市所管の公園樹で、令和8年3月版のフォローアップ点検のD2は何を指す？|大阪港湾局の除外と、表6-1・本文6.5の両方の記載が出る。|
+|北海道の平成30年2月版、街路樹の様式2で二次と三次の区分はどう違う？|B3が三次だけにあり、PDF頁と紙面頁を区別できる。|
+|日立市の平和通りのサクラで、令和6年7月の計画では腐朽率40%ちょうどをどう扱う？|本文と表5の境界の違いを示し、優先撤去を断定しない。|
 
-AIには最初に[根拠付き定型回答の手順](references/answer-workflow.md)を読ませる。`python scripts/answer_criteria.py --list` で対応条件を確認し、条件JSONを `--request` に渡す。資料検索の候補を、そのまま基準の回答には使わない。
+## AIを使わずに読む場合
+
+GitHub で[地域と管理者の索引](references/index.md)を開き、発行主体名からカードへ進んでください。手元で読む場合も、展開した `references/index.md` をMarkdown対応のアプリで開けば同じ順にたどれます。

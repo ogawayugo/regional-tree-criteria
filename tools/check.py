@@ -1,0 +1,350 @@
+"""基準台帳からカードと索引を生成し、出典と配布物を検査する。"""
+import argparse
+import hashlib
+import json
+import re
+import sys
+from datetime import date
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+from urllib.request import urlopen
+from zipfile import ZipFile, ZipInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+REF = ROOT / "references"
+NAME = "regional-tree-criteria"
+PREFS = """北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県
+新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県
+鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県""".split()
+STATUS = {"checked": "原典照合記録あり", "inherited": "過去調査を継承", "conflict": "⚠️ 資料内不一致", "boundary": "収録範囲の限界"}
+
+
+def require(ok, where):
+    if not ok:
+        raise ValueError(where)
+
+
+def string(x):
+    return isinstance(x, str) and x.strip() and "\n" not in x
+
+
+def fields(obj, names):
+    for key in names.split():
+        require(string(obj.get(key)), f"{obj.get('id', obj.get('doc_id', '項目'))} / {key}")
+
+
+def rows(items, key="id"):
+    require(isinstance(items, list) and items, key + " の配列が必要")
+    for item in items:
+        fields(item, key)
+    result = {item[key]: item for item in items}
+    require(len(result) == len(items), key + " が重複")
+    return result
+
+
+def strings(values):
+    return isinstance(values, list) and all(map(string, values)) and len(set(values)) == len(values)
+
+
+def page(x):
+    return (type(x) is int and x > 0) or (string(x) and re.search(r"[1-9]", x))
+
+
+def validate(data, forms):
+    require(data["schema_version"] == 2, "schema_version")
+    fields(data, "limitations")
+    cards = rows(data["cards"])
+    urls = set()
+    for key, c in cards.items():
+        require(re.fullmatch("[a-z0-9-]+", key) and c["prefecture"] in PREFS + ["全国"], key)
+        fields(c, "issuer issuer_kind scope verification")
+        for k in ("facilities", "stages", "not_same_as", "boundaries"):
+            require(strings(c[k]) and (c[k] or k in ("not_same_as", "boundaries")), f"{key} / {k}")
+        docs = rows(c["documents"], "doc_id")
+        for d in docs.values():
+            fields(d, "title edition url")
+            urls.add(d["url"])
+            if "landing" in d:
+                urls.add(d["landing"])
+            if "sha256" in d:
+                require(re.fullmatch("[a-f0-9]{64}", d["sha256"]), key + " SHA-256")
+            if "link_check" in d:
+                date.fromisoformat(d["link_check"]["date"])
+                require(d["link_check"]["status"], key + " link_check")
+        facts = rows(c["facts"])
+        for fid, f in facts.items():
+            fields(f, "kind stage text status")
+            require(f["status"] in STATUS and type(f.get("always_show", False)) is bool, fid)
+            require(strings(f["facility"]) and f["facility"] and set(f["facility"]) <= set(c["facilities"]), fid)
+            require(f["stage"] in ("共通", *c["stages"], "・".join(c["stages"])), fid + " 段階")
+            peers = f.get("must_show_with", [])
+            require(strings(peers) and set(peers) <= facts.keys() - {fid} and strings(f.get("do_not", [])), fid)
+            require(peers or f["status"] != "conflict", fid + " 不一致の併記先")
+            require(isinstance(f["sources"], list) and f["sources"], fid + " 出典")
+            for s in f["sources"]:
+                require(s["doc_id"] in docs, fid + " doc_id")
+                for k in ("pdf_page", "printed_page", "section", "sheet"):
+                    if k in s:
+                        require((page if k.endswith("page") else string)(s[k]), fid + " / " + k)
+                require(location(s), fid + " 出典位置")
+                if f["status"] in ("checked", "conflict"):
+                    fields(s, "checked_at verification")
+                    date.fromisoformat(s["checked_at"])
+    for fid, f in rows(forms).items():
+        fields(f, "profile_id issuer prefecture name stage_label scope status verified_at")
+        date.fromisoformat(f["verified_at"])
+        require(f["scope"] in ("issuer_manual", "national_reference", "historical_case",
+                               "individual_contract", "regional_national_manual"), fid)
+        require(f["status"] in ("editable_original", "pdf_form", "pdf_example", "historical_example", "historical_form"), fid)
+        require(f["prefecture"] in PREFS + ["全国"] and strings(f["limitations"]), fid)
+        require(isinstance(f["sources"], list) and f["sources"], fid)
+        for s in f["sources"]:
+            fields(s, "url edition")
+            urls.add(s["url"])
+            for k in ("pdf_pages", "printed_pages", "example_pdf_pages"):
+                values = s.get(k)
+                require(values is None or isinstance(values, list) and all(map(page, values)), fid + " / " + k)
+            require(s.get("pdf_pages") or s.get("printed_pages") or string(s.get("sheet")) or string(s.get("section")), fid)
+    for url in urls:
+        p = urlsplit(url)
+        require(p.scheme == "https" and p.hostname and p.username is None and p.port != 0
+                and re.fullmatch(r"[\w-]+(?:\.[\w-]+)+", p.hostname) and not re.search(r"[\s\\]", url), "不正な出典URL")
+    return cards, urls
+
+
+def location(s):
+    parts = [f"PDF{s['pdf_page']}頁"] if "pdf_page" in s else []
+    if "printed_page" in s:
+        value = str(s["printed_page"])
+        parts.append(value if "p" in value else f"紙面{value}頁")
+    return "／".join(parts + [s[k] for k in ("section", "sheet") if k in s])
+
+
+def citation(s, doc):
+    page_no = s.get("pdf_page")
+    url = doc["url"] + (f"#page={page_no}" if isinstance(page_no, int) else "")
+    title = f"{doc['title']}（{doc['edition']}）"
+    return f"[{title} {location(s)}]({url})"
+
+
+def documents(docs):
+    lines = ["## 収録資料"]
+    for d in docs.values():
+        note = "／" + d["edition_note"] if "edition_note" in d else ""
+        info = f"- [{d['title']}]({d['url']})（{d['edition']}{note}）"
+        if "landing" in d:
+            info += f" [配布元]({d['landing']})"
+        if "page_offset" in d:
+            info += "　" + d["page_offset"]
+        link = d.get("link_check")
+        state = f"リンク確認 {link['status']}（{link['date']}）" if link else "リンク確認記録なし"
+        lines.append(info + "　" + state)
+    return lines
+
+
+def render_card(c, limits):
+    docs = {d["doc_id"]: d for d in c["documents"]}
+    facts = sorted(c["facts"], key=lambda f: not f.get("always_show"))
+    numbers = {f["id"]: i for i, f in enumerate(facts, 1)}
+    region = f"（{c['prefecture']}）" if c["issuer"] != c["prefecture"] else ""
+    lines = [f"# {c['issuer']}{region}", f"**対象**　{c['scope']}"]
+    shared = facts[0].get("scope")
+    if shared and all(f.get("scope") == shared for f in facts):
+        if not facts[0].get("always_show"):
+            lines.append(shared + "（" + "・".join(c["facilities"]) + "）")
+    else:
+        shared = None
+    if c["not_same_as"]:
+        lines.append("**別の管理者・発行主体**　" + "、".join(c["not_same_as"]))
+    if facts[0].get("always_show"):
+        lines.append("## 適用範囲と除外条件")
+    split = len(lines)
+    for f in facts:
+        label = "必ず提示" if f.get("always_show") else f["stage"]
+        kind = "" if f["status"] == "conflict" else "／" + f["kind"]
+        lines.append(f"### {numbers[f['id']]}. {label}{kind}　{STATUS[f['status']]}")
+        if f.get("scope") and not shared:
+            lines.append(f["scope"] + "（" + "・".join(f["facility"]) + "）")
+        lines.append(f["text"])
+        for s in f["sources"]:
+            when = "（" + s["checked_at"] + " 照合）" if "checked_at" in s else ""
+            lines.append("出典　" + citation(s, docs[s["doc_id"]]) + when)
+        if f.get("must_show_with"):
+            lines.append("**必ず併記**　" + "、".join(f"項目{numbers[i]}" for i in f["must_show_with"]))
+        lines.extend(f.get("do_not", []))
+        if f.get("always_show"):
+            split = len(lines)
+    lines[split:split] = [*documents(docs), c["verification"], "## 段階別の記載"]
+    notes = dict.fromkeys(s["verification"] for f in facts for s in f["sources"] if "verification" in s)
+    if notes:
+        lines.extend(["## 原典照合の範囲", *notes])
+    lines.extend(["## 未収録・未確認の範囲", *c["boundaries"], limits,
+                  "最新版・個別契約への適用は要確認。[帳票台帳](../forms.json)でも発行主体・版・位置を照合する。",
+                  "[地域と管理者の索引へ](../index.md)"])
+    return "\n\n".join(lines) + "\n"
+
+
+def render_index(cards, forms):
+    lines = ["# 地域と管理者の索引", "", f"全{len(cards)}カード。市の資料には手順や帳票だけのものも含む。",
+             "発行主体のリンクから対象・版・例外を確認する。要点だけで適用を決めない。", "",
+             "|所在|発行主体・カード|対象施設／段階|要点|該当箇所|", "|---|---|---|---|---|"]
+    by_pref = {p: [] for p in PREFS}
+    pairs = []
+    for key, c in cards.items():
+        link = f"[{c['issuer']}](cards/{key}.md)"
+        if c["prefecture"] in by_pref:
+            by_pref[c["prefecture"]].append(link)
+        if c["not_same_as"]:
+            pairs.append(f"|{link}|{'、'.join(c['not_same_as'])}|{c['scope']}|")
+        selected = [f for f in c["facts"] if f["status"] == "conflict" or f["kind"] == "除外"] or [c["facts"][-1]]
+        summary = "".join(("⚠️ " if f["status"] == "conflict" else "") + f["text"] for f in selected)
+        where = "、".join(location(s) for f in selected for s in f["sources"])
+        target = "・".join(c["facilities"]) + "／" + "・".join(c["stages"])
+        lines.append(f"|{c['prefecture']}|{link}|{target}|{summary}|{where}|")
+    lines.extend(["", "## 混同しやすい管理者・発行主体", "", "|カード|区別する相手|収録対象|", "|---|---|---|", *pairs,
+                  "", "## 47都道府県の収録状況", "", "市のカードも含む。県内に収録があっても、県発行とは限らない。",
+                  "未収録は、その自治体に基準が存在しないという意味ではない。全国の資料と帳票だけの収録は表の対象外。",
+                  "", "|都道府県|収録した発行主体|", "|---|---|"])
+    lines.extend(f"|{p}|{'、'.join(items) or '未収録'}|" for p, items in by_pref.items())
+    extra = [f for f in forms if f["profile_id"] not in cards]
+    issuers = "、".join(dict.fromkeys("国総研1059号" if f["profile_id"] == "nilim-1059" else f["issuer"] for f in extra))
+    lines.extend(["", "## 帳票・カルテの所在", "", f"[帳票台帳](forms.json)の全{len(forms)}件から発行主体・版・段階・様式名を照合する。",
+                  f"カード外の{len(extra)}件（{issuers}）も含む。帳票だけから判定基準を推定しない。",
+                  "", "[基準台帳](criteria.json)からカードと索引を生成。帳票の所在は帳票台帳に収録。"])
+    return "\n".join(lines) + "\n"
+
+
+# 単に再生成しても見逃す、旧根拠台帳の重要な記載と併記条件。
+def regression(cards, pages):
+    required = {
+        "osaka-city": {
+            "osaka.scope": "大阪市樹木管理者の街路樹・公園樹",
+            "osaka.exclusion": "大阪港湾局所管の街路樹・臨港緑地等は適用対象から除外",
+            "osaka.inspection": "樹木点検の区分はA/B/要診断木/D2。",
+            "osaka.target": "点検・フォローアップで要診断木となった高木",
+            "osaka.overall": "樹木医診断の総合判定はA/B/C/D1/D2。",
+            "osaka.followup": "フォローアップ点検の区分はB/要診断木/D2。",
+            "osaka.conflict": "D2の名称は表6-1では危険木、同頁6.5の本文では枯死。名称を独断で統一しない。"},
+        "hokkaido": {
+            "hokkaido.main-first": "一次はA～D", "hokkaido.main-second": "二次はA/B1/B2/C",
+            "hokkaido.second": "様式2の二次診断欄はA/B1/B2/C。",
+            "hokkaido.third": "様式2の三次診断欄はA/B1/B2/B3/C。B3を含む。"},
+        "hitachi": {
+            "hitachi.text": "早期・優先撤去の選定条件の本文は腐朽率40%超。",
+            "hitachi.table": "表5では腐朽率40%以上を機器診断区分C",
+            "hitachi.conflict": "40%ちょうどは本文の条件と表5の境界が一致しない。優先撤去への適用は確定せず、管理者への確認が必要。",
+            "hitachi.figure3-table6": "図3・表6でも腐朽率40%以上をC"}}
+    seen = {}
+    for key, checks in required.items():
+        facts = rows(cards[key]["facts"])
+        docs = rows(cards[key]["documents"], "doc_id")
+        body = pages[REF / "cards" / (key + ".md")]
+        for fid, fragment in checks.items():
+            f = facts[fid]
+            inherited = fid.startswith("hokkaido.main-") or fid == "hitachi.figure3-table6"
+            status = "inherited" if inherited else "conflict" if fid.endswith(".conflict") else "checked"
+            require(f["status"] == status and fragment in f["text"] and f["text"] in body, fid)
+            if fid in ("osaka.scope", "osaka.exclusion"):
+                require(f.get("always_show"), fid + " 常時表示")
+            if not inherited:
+                fields(f, "scope topic")
+                if status == "conflict":
+                    sides = [s for i in f["must_show_with"] for s in facts[i]["sources"]]
+                    require(all(s in f["sources"] for s in sides), fid + " 不一致の出典")
+                for s in f["sources"]:
+                    doc = docs[s["doc_id"]]
+                    require(seen.setdefault(s["source_id"], s) == s, fid + " 同一出典の不整合")
+                    require(doc["sha256"] and s["checked_at"] == "2026-11-16" and s["section"], fid)
+                    require(s["printed_page"] and s["pdf_page"] and citation(s, doc) in body, fid)
+        for group in ({"osaka.target", "osaka.overall"}, {"osaka.followup", "osaka.conflict"},
+                      {"hitachi.text", "hitachi.table", "hitachi.conflict"}):
+            for fid in group & facts.keys():
+                require(group - {fid} <= set(facts[fid]["must_show_with"]), fid + " 併記")
+    positions = {k: (s["pdf_page"], s["printed_page"]) for k, s in seen.items()}
+    require(positions == {"osaka-scope": (4, "1"), "osaka-inspection": (35, "32"), "osaka-target": (1, "33"),
+                          "osaka-overall": (14, "46"), "osaka-followup": (16, "48"), "hokkaido-form": (4, "48"),
+                          "hitachi-text": (4, "2"), "hitachi-table": (12, "10")}, "照合済み8出典の頁")
+
+
+def inspect_files(package):
+    require(all(p.is_file() for p in package), "配布ファイルの欠落")
+    skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
+    header = re.match(r"---\nname: regional-tree-criteria\ndescription: ([^\n<>]{1,1024})\n---\n", skill)
+    require(header and all(w in header[1] for w in ("街路樹", "公園樹", "出典"))
+            and not re.search(r"^(?!\w)|:\s|\s#", header[1]), "SKILL.md frontmatter")
+    require(len(skill.splitlines()) <= 150, "SKILL.md 行数")
+    for path in ROOT.rglob("*"):
+        if path.suffix not in (".md", ".json", ".py") or ".git" in path.parts:
+            continue
+        text = path.read_text(encoding="utf-8")
+        require(not re.search(r"(?i)(?:\b[a-z]:[\\/]|/(?:users|home)/)", text), f"私的パス {path.name}")
+        if path.suffix == ".md":
+            targets = re.findall(r"\]\(([^)]+)\)", text) + re.findall(r"(?m)^\s*\[[^]]+\]:\s*(\S+)", text)
+            for target in targets:
+                p = urlsplit(target)
+                if p.scheme in ("https", "http", "mailto") or not p.path:
+                    continue
+                dest = (path.parent / unquote(p.path)).resolve()
+                require(dest.is_relative_to(ROOT) and dest.exists(), f"{path.name} リンク切れ {target}")
+                require(path not in package or dest in package, f"{path.name} 配布外 {target}")
+
+
+def pack(output, package):
+    require(output.suffix.lower() == ".zip", "出力先に .zip を指定")
+    with ZipFile(output, "w") as z:
+        for path in sorted(package, key=Path.as_posix):
+            info = ZipInfo(NAME + "/" + path.relative_to(ROOT).as_posix())
+            info.create_system = 3
+            z.writestr(info, path.read_bytes())
+    print("SHA-256", hashlib.sha256(output.read_bytes()).hexdigest())
+
+
+def check_links(urls):
+    failures = 0
+    for url in sorted(urls):
+        try:
+            with urlopen(url, timeout=15) as response:
+                print(response.status, url)
+        except OSError as error:
+            failures += 1
+            print(error, url)
+    require(not failures, f"HTTP確認失敗 {failures}件")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--build", action="store_true")
+    mode.add_argument("--pack", type=Path)
+    mode.add_argument("--links", action="store_true")
+    args = parser.parse_args()
+    data = json.loads((REF / "criteria.json").read_bytes())
+    forms = json.loads((REF / "forms.json").read_bytes())
+    cards, urls = validate(data, forms)
+    pages = {REF / "cards" / (k + ".md"): render_card(c, data["limitations"]) for k, c in cards.items()}
+    pages[REF / "index.md"] = render_index(cards, forms)
+    regression(cards, pages)
+    for path, content in pages.items():
+        expected = content.encode("utf-8")
+        if args.build:
+            path.parent.mkdir(exist_ok=True)
+            path.write_bytes(expected)
+        require(path.read_bytes() == expected, f"{path.name} 再生成が必要")
+    for path in (REF / "cards").rglob("*.md"):
+        require(path in pages, "孤立カード " + path.name)
+    package = {ROOT / n for n in ("SKILL.md", "NOTICE.md", "INSTALL.md", "references/criteria.json", "references/forms.json")}
+    package.update(pages)
+    inspect_files(package)
+    if args.pack:
+        pack(args.pack, package)
+    if args.links:
+        check_links(urls)
+    print(f"OK {len(cards)} cards, {sum(len(c['facts']) for c in cards.values())} facts, {len(forms)} forms, {len(pages)} Markdown files")
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    try:
+        main()
+    except (ValueError, KeyError, TypeError, AttributeError, OSError) as exc:
+        sys.exit(f"ERROR: {exc}")
