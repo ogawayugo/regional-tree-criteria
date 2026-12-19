@@ -4,31 +4,33 @@
 
 ## 収録資料
 
-- [街路樹定期巡回要領](https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf)（定期巡回要領（制定年月は本カードでは記載しない））　PDF頁＝紙面頁+4（収録箇所）　リンク確認 200（2026-12-19）
+- [浜松市街路樹定期巡回要領](https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf)（令和8年1月）　PDF頁＝紙面頁+4（収録箇所）　リンク確認 200（2026-12-19）
 
 - [浜松市街路樹点検・診断ガイドライン](https://www.city.hamamatsu.shizuoka.jp/documents/172743/gairojyutennkennshinndanngaidorain.pdf)（令和8年1月）　リンク確認 200（2026-12-19）
 
-定期巡回要領は過去調査を継承（2026-11-13/15）。2026-12-19にガイドラインの表紙と様式を照合。
+2026-12-19に収録箇所を照合。
 
 ## 段階別の記載
 
-### 1. 定期巡回／判定区分・報告　過去調査を継承
+### 1. 定期巡回／判定区分・報告　原典照合済み
 
-定期巡回では1～5を用いる。3～5は写真付き詳細資料、5は速やかな委託者報告を伴う。別の点検診断ガイドラインの工程と混ぜない。
+市管理の街路樹の定期巡回では、巡回項目①～⑦から倒伏の可能性を1～5で評価する。1は概ね良好・異常なし、2は要経過観察、3は要詳細調査、4は要伐採、5は伐採（倒伏危険度高）。3～5は巡回用番号・全景・主な不具合（最大2枚）の写真付き詳細資料を作成し、5を確認したら速やかに委託者へ報告する。
 
-出典　[街路樹定期巡回要領（定期巡回要領（制定年月は本カードでは記載しない）） PDF10～13頁／紙面6～9頁／本文](https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf)
+出典　[浜松市街路樹定期巡回要領（令和8年1月） PDF5頁／紙面1頁／基本的事項・適用範囲](https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf#page=5)（2026-12-19 照合）
 
-### 2. 通常巡回・簡易診断／様式　原典照合記録あり
+出典　[浜松市街路樹定期巡回要領（令和8年1月） PDF10頁／紙面6頁／巡回記録（3）診断内容](https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf#page=10)（2026-12-19 照合）
+
+出典　[浜松市街路樹定期巡回要領（令和8年1月） PDF11頁／紙面7頁／2-4 詳細資料作成](https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf#page=11)（2026-12-19 照合）
+
+出典　[浜松市街路樹定期巡回要領（令和8年1月） PDF12～13頁／紙面8～9頁／別紙-1・別紙-2 記録用紙記入例](https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf#page=12)（2026-12-19 照合）
+
+### 2. 通常巡回・簡易診断／様式　原典照合済み
 
 ガイドラインの様式1は通常巡回票、様式2は簡易診断カルテ。定期巡回要領の1～5の評価とは別の文書・工程として扱う。
 
 出典　[浜松市街路樹点検・診断ガイドライン（令和8年1月） PDF21頁／様式-1](https://www.city.hamamatsu.shizuoka.jp/documents/172743/gairojyutennkennshinndanngaidorain.pdf#page=21)（2026-12-19 照合）
 
 出典　[浜松市街路樹点検・診断ガイドライン（令和8年1月） PDF22頁／様式-2](https://www.city.hamamatsu.shizuoka.jp/documents/172743/gairojyutennkennshinndanngaidorain.pdf#page=22)（2026-12-19 照合）
-
-## 原典照合の範囲
-
-該当箇所を原典と照合。個別契約への適用は未確認。
 
 ## 未収録・未確認の範囲
 

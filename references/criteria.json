@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "0.2.0",
+  "version": "1.0.0",
   "limitations": "対象施設・管理者・契約の指定版を照合してから適用する。未収録の条件は原典で確認し、推測しない。",
   "cards": [
     {
@@ -21,7 +21,7 @@
         "二次診断",
         "三次診断"
       ],
-      "verification": "2026-11-15調査の記載を継承。配布時の全原典再検証なし。",
+      "verification": "2026-12-19に収録箇所を照合。",
       "documents": [
         {
           "doc_id": "hokkaido-main",
@@ -35,7 +35,8 @@
             "date": "2026-12-19",
             "status": 200
           },
-          "short_title": "本編"
+          "short_title": "本編",
+          "sha256": "47c0102cdff3d66f1c097dc49f11b4d50114c1ea93237eb0a5fa79472485e405"
         },
         {
           "doc_id": "hokkaido-forms",
@@ -61,16 +62,21 @@
           "facility": [
             "街路樹"
           ],
-          "text": "一次はA～D。",
-          "status": "inherited",
+          "text": "一次はA～Dの4区分。表-2の①～④に「あり」が1つ以上、または⑤～⑨に3つ以上ならC（要点検）で二次点検へ進む。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "hokkaido-main",
+              "source_id": "hokkaido-first",
               "pdf_page": 10,
               "printed_page": "8",
-              "section": "本文 表3"
+              "section": "表-2 点検項目・表-3 健全度の評価",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
-          ]
+          ],
+          "scope": "本編の一次点検",
+          "topic": "健全度"
         },
         {
           "id": "hokkaido.main-second",
@@ -79,16 +85,21 @@
           "facility": [
             "街路樹"
           ],
-          "text": "二次はA/B1/B2/Cを用いる。",
-          "status": "inherited",
+          "text": "二次はA/B1/B2/Cの4区分。活力診断と部位診断の結果から外観健全度を判定する。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "hokkaido-main",
+              "source_id": "hokkaido-second",
               "pdf_page": 42,
               "printed_page": "40",
-              "section": "本文 表29"
+              "section": "4-3 外観健全度判定・表-29",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
-          ]
+          ],
+          "scope": "本編の二次点検",
+          "topic": "外観健全度"
         },
         {
           "id": "hokkaido.second",
@@ -111,8 +122,8 @@
               "pdf_page": 4,
               "printed_page": "48",
               "section": "様式2",
-              "checked_at": "2026-11-16",
-              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         },
@@ -137,8 +148,8 @@
               "pdf_page": 4,
               "printed_page": "48",
               "section": "様式2",
-              "checked_at": "2026-11-16",
-              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         },
@@ -251,7 +262,7 @@
           "facility": [
             "街路樹"
           ],
-          "text": "評価2の条件でも「樹形」または「葉の色・形・大きさ」が3なら評価3。倒木や枯死のおそれのある4が一つでもあれば評価4とする。「多く」の件数を独自に決めない。",
+          "text": "評価2の条件でも「樹形」「葉の色・形・大きさ」のいずれかが3なら評価3。倒木や枯死のおそれのある4が一つでもあれば評価4とする。「多く」の件数を独自に決めない。",
           "status": "checked",
           "index": false,
           "sources": [
@@ -413,9 +424,10 @@
         "街路樹"
       ],
       "stages": [
-        "機器診断・優先撤去条件"
+        "機器診断・優先撤去条件",
+        "総合判定"
       ],
-      "verification": "2026-11-16 原典本文・表5/表6画像照合。個別契約適用は未確認。",
+      "verification": "2026-12-19に収録箇所を照合。",
       "documents": [
         {
           "doc_id": "hitachi",
@@ -424,7 +436,11 @@
           "url": "https://www.city.hitachi.lg.jp/_res/projects/default_project/_page_/001/013/447/03.pdf",
           "edition_note": "2024.7",
           "page_offset": "PDF頁＝紙面頁+2（収録箇所）",
-          "sha256": "20db3bd770389d7b89f23a57617e0737812b7880f1d26e64e21fd81b4b3b66a0"
+          "sha256": "20db3bd770389d7b89f23a57617e0737812b7880f1d26e64e21fd81b4b3b66a0",
+          "link_check": {
+            "date": "2026-12-19",
+            "status": 200
+          }
         }
       ],
       "facts": [
@@ -450,8 +466,8 @@
               "pdf_page": 4,
               "printed_page": "2",
               "section": "早期・優先的に撤去すべき危険木の選定条件",
-              "checked_at": "2026-11-16",
-              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         },
@@ -464,7 +480,7 @@
           ],
           "scope": "平和通りのサクラ",
           "topic": "40%境界",
-          "text": "表5では腐朽率40%以上を機器診断区分Cとしている。",
+          "text": "表5では腐朽空洞率40%以上が機器診断のC。同じ頁の本文は早期撤去相当を腐朽空洞率40%超としている。",
           "status": "checked",
           "must_show_with": [
             "hitachi.text",
@@ -476,9 +492,9 @@
               "source_id": "hitachi-table",
               "pdf_page": 12,
               "printed_page": "10",
-              "section": "表5 機器診断判定参考基準値",
-              "checked_at": "2026-11-16",
-              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+              "section": "イ 判定基準及び結果・表5 機器診断判定参考基準値及び結果",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         },
@@ -504,29 +520,29 @@
               "pdf_page": 4,
               "printed_page": "2",
               "section": "早期・優先的に撤去すべき危険木の選定条件",
-              "checked_at": "2026-11-16",
-              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             },
             {
               "doc_id": "hitachi",
               "source_id": "hitachi-table",
               "pdf_page": 12,
               "printed_page": "10",
-              "section": "表5 機器診断判定参考基準値",
-              "checked_at": "2026-11-16",
-              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+              "section": "イ 判定基準及び結果・表5 機器診断判定参考基準値及び結果",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         },
         {
           "id": "hitachi.figure3-table6",
-          "kind": "数値条件",
-          "stage": "機器診断・優先撤去条件",
+          "kind": "機器診断との関係",
+          "stage": "総合判定",
           "facility": [
             "街路樹"
           ],
-          "text": "図3・表6でも腐朽率40%以上をCとする。機器の区分だけで最終措置を決めない。",
-          "status": "inherited",
+          "text": "図3の機器診断では40%以上がC。表6の総合判定でもCの条件の一つに腐朽空洞率40%以上を挙げる。外観や処置後の並木景観への影響も考慮する。",
+          "status": "checked",
           "scope": "平和通りのサクラ",
           "must_show_with": [
             "hitachi.text",
@@ -536,17 +552,24 @@
           "sources": [
             {
               "doc_id": "hitachi",
-              "pdf_page": "12～14",
-              "printed_page": "10～12",
-              "section": "図3・表6"
+              "source_id": "hitachi-figure3",
+              "pdf_page": 13,
+              "printed_page": "11",
+              "section": "図3 機器診断結果（凡例）",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             },
             {
               "doc_id": "hitachi",
-              "pdf_page": "4～5",
-              "printed_page": "2～3",
-              "section": "本文（関連箇所）"
+              "source_id": "hitachi-table6",
+              "pdf_page": 14,
+              "printed_page": "12",
+              "section": "（3）総合判定・表6 総合判定基準及び結果",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
-          ]
+          ],
+          "topic": "40%境界"
         }
       ],
       "boundaries": [
@@ -559,7 +582,7 @@
       "issuer_kind": "市",
       "prefecture": "群馬県",
       "not_same_as": [],
-      "scope": "街路樹点検手順",
+      "scope": "前橋市の街路樹の安全点検",
       "facilities": [
         "街路樹"
       ],
@@ -568,13 +591,18 @@
         "詳細診断",
         "精密診断"
       ],
-      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "verification": "2026-12-19に収録箇所を照合。",
       "documents": [
         {
           "doc_id": "maebashi",
-          "title": "街路樹ガイドライン",
-          "edition": "R8.1",
-          "url": "https://www.city.maebashi.gunma.jp/material/files/group/68/honnbun.pdf"
+          "title": "前橋市街路樹ガイドライン ～未来樹ガイドライン～",
+          "edition": "令和8年1月",
+          "url": "https://www.city.maebashi.gunma.jp/material/files/group/68/honnbun.pdf",
+          "sha256": "3030b678d2659c3483ba494c99ad0096cc6987d2fb295f46eb75c07ed3fbcc9c",
+          "link_check": {
+            "date": "2026-12-19",
+            "status": 200
+          }
         }
       ],
       "facts": [
@@ -585,20 +613,38 @@
           "facility": [
             "街路樹"
           ],
-          "text": "点検から詳細・精密診断へ進む手順を参照できる。内部の判断が難しい場合の機器利用や専門家への依頼を扱う。",
-          "status": "inherited",
+          "text": "日常点検で問題が見つかった街路樹の詳細点検は専門家に依頼する。詳細診断で腐朽割合や健全材の厚さなどを調べ、データが不足すれば精密診断へ進む。精密機器の使用は外観から内部の空洞などを判断しにくい木に限る。完成樹形での樹高は高木が3m以上、中木が1m以上3m未満、低木が1m未満。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "maebashi",
-              "pdf_page": "40～45",
-              "printed_page": "4-6～4-11",
-              "section": "本文"
+              "pdf_page": "40～44",
+              "printed_page": "4-6～4-10",
+              "section": "4.2.1（1）（2）安全点検の目的・日常点検（表4-3～4-6）",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+            },
+            {
+              "doc_id": "maebashi",
+              "pdf_page": 45,
+              "printed_page": "4-11",
+              "section": "4.2.1（3）詳細点検",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+            },
+            {
+              "doc_id": "maebashi",
+              "pdf_page": 8,
+              "printed_page": "1-2",
+              "section": "1.2 用語の定義（街路樹の区分）",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         }
       ],
       "boundaries": [
-        "個々の判定区分や数値条件は未収録。"
+        "樹高区分は用語の定義。安全点検の節に健全度ランクや腐朽率の数値境界は示されていない。"
       ]
     },
     {
@@ -674,13 +720,18 @@
       "stages": [
         "管理"
       ],
-      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "verification": "2026-12-19に収録箇所を照合。",
       "documents": [
         {
           "doc_id": "kashiwa",
           "title": "公園内高木の管理指針",
           "edition": "2016.9.1",
-          "url": "https://www.city.kashiwa.lg.jp/documents/4587/01.pdf"
+          "url": "https://www.city.kashiwa.lg.jp/documents/4587/01.pdf",
+          "sha256": "8139ffb58c967dd5c0fb4c58f790d006c08639a25dc1ac014266c1806a62530e",
+          "link_check": {
+            "date": "2026-12-19",
+            "status": 200
+          }
         }
       ],
       "facts": [
@@ -691,19 +742,28 @@
           "facility": [
             "公園内高木"
           ],
-          "text": "防犯、生活環境、電線、樹木競合に関する管理上の伐採条件を示す。距離条件には他の条件・例外が伴うため、距離だけで決めない。",
-          "status": "inherited",
+          "text": "公園内高木の伐採条件は防犯・安全、住環境、電線類、樹木の競合で異なる。住環境では隣地境界（未確定なら外周フェンス等）から概ね2m以内。繰り返す苦情への対応で他の木より剪定頻度や管理費が増えたかも確認する。急斜面など倒木時の被害が大きい場合は例外。電線類では架空線と幹が2m以内で、所有者と協議しても防護管を設置できず、他の木より剪定頻度や管理費が増えた場合を扱う。高くて剪定で対処できない木は別途検討する。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "kashiwa",
               "pdf_page": "7～9",
-              "section": "7 伐採基準"
+              "section": "7 伐採条件（1）～（4）",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+            },
+            {
+              "doc_id": "kashiwa",
+              "pdf_page": 8,
+              "section": "（2）住環境・（3）電線類の距離と管理費、ただし書き",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         }
       ],
       "boundaries": [
-        "距離の数値や例外の詳細は未収録。"
+        "距離だけで伐採の要否を決めない。防犯・安全対策や密植による競合は別の条件で、競合による間伐の判断は原則として専門家に依頼する。"
       ]
     },
     {
@@ -1036,7 +1096,7 @@
           "facility": [
             "街路樹"
           ],
-          "text": "高所の幹径30cmちょうどでは「30cm以下」と「30cm以上」の条件が重なる。同頁には幹径30cm以上で現地状況により幹貫入が3方向以上とれない場合、腐朽空洞率を算出せず、t/R率の算出と波形データを提出するとの記載もある。適用を管理者に確認する。",
+          "text": "高所の幹径30cmちょうどでは「30cm以下」と「30cm以上」の条件が重なる。幹径30cm以上で現地の状況から3方向以上の幹貫入ができない場合、腐朽空洞率は求めず、t/R率の算出結果と波形データを提出する。境界の扱いは管理者に確認する。",
           "status": "conflict",
           "sources": [
             {
@@ -1346,7 +1406,7 @@
           "facility": [
             "街路樹"
           ],
-          "text": "表5下の注記では、該当する被害項目のうち最も危険度が高いランクをその樹木の危険度ランクとする。例えば「揺れ（大）」があれば、他の項目に関わらず危険度Ⅳと評価する。ただし表6の注記では、幼木等で揺れが大きい場合はⅠとし、支柱対応を必要な処置（その他）に記載する。表6の樹勢・樹形欄はⅠが2以下、Ⅱが3あり、Ⅲが4あり、Ⅳが5あり。",
+          "text": "表5の注記では、該当項目の最高ランクを採る。「揺れ（大）」は他の項目を問わずⅣの例。ただし表6の注記では、大きく揺れる幼木等はⅠで、支柱対応を「必要な処置」の「その他」に記す。表6の樹勢・樹形欄はⅠが2以下、Ⅱが3あり、Ⅲが4あり、Ⅳが5あり。",
           "status": "checked",
           "index": false,
           "sources": [
@@ -1737,20 +1797,26 @@
       "not_same_as": [
         "神奈川県"
       ],
-      "scope": "桜の名所づくり説明資料",
+      "scope": "海軍道路の桜並木に関する委員会資料",
       "facilities": [
         "桜の名所づくり"
       ],
       "stages": [
         "樹木診断"
       ],
-      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "verification": "2026-12-19に収録箇所を照合。",
       "documents": [
         {
           "doc_id": "yokohama",
-          "title": "桜の名所づくりに関する委員会資料",
-          "edition": "2024.9.20",
-          "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/jokyo/kukakuseiri/kamiseya/landparcel/totiriyoukenntou.files/0101_20240920.pdf"
+          "title": "委員会資料4 旧上瀬谷通信施設における基盤整備等の状況について",
+          "edition": "令和6年9月20日",
+          "url": "https://www.city.yokohama.lg.jp/kurashi/machizukuri-kankyo/toshiseibi/jokyo/kukakuseiri/kamiseya/landparcel/totiriyoukenntou.files/0101_20240920.pdf",
+          "sha256": "62863dd68e200b094fd12de8c6cf1d011d90d3f1eb4f386c8abe43648e436f65",
+          "link_check": {
+            "date": "2026-12-19",
+            "status": 200
+          },
+          "page_offset": "PDF頁＝紙面頁+1（収録箇所）"
         }
       ],
       "facts": [
@@ -1761,19 +1827,30 @@
           "facility": [
             "桜の名所づくり"
           ],
-          "text": "A/B1/B2/Cの判定方法の説明がある。この説明資料を市内全業務に適用するマニュアルとして扱わない。",
-          "status": "inherited",
+          "text": "海軍道路の桜の判定例はA/B1/B2/C。Aは異常なし、B1は幹や根の腐朽が進む見込み、B2は腐朽が進行、Cは腐朽が著しく倒木のおそれがあり回復が見込めない状態。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "yokohama",
+              "pdf_page": 15,
+              "printed_page": "14",
+              "section": "3 新たな桜の名所づくりについて・海軍道路の桜並木の経緯",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+            },
+            {
+              "doc_id": "yokohama",
+              "pdf_page": 16,
               "printed_page": "15",
-              "section": "資料「樹木診断による判定方法」"
+              "section": "3 樹木診断による判定方法",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         }
       ],
       "boundaries": [
-        "市内全業務への適用や対象施設の範囲は未確認。"
+        "この判定例には周囲長比・断面積比の数値基準がない。両者を換算したり、別資料の値を補ったりしない。市内全業務への適用は未確認。"
       ]
     },
     {
@@ -1792,13 +1869,18 @@
         "部位別判定",
         "総合判定"
       ],
-      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "verification": "2026-12-19に収録箇所を照合。",
       "documents": [
         {
           "doc_id": "kanazawa",
-          "title": "令和8年度 共通仕様書",
-          "edition": "R8年度",
-          "url": "https://www4.city.kanazawa.lg.jp/material/files/group/72/R8kyoutuusiyousyo.pdf"
+          "title": "金沢市緑地等維持管理業務委託共通仕様書",
+          "edition": "令和8年度",
+          "url": "https://www4.city.kanazawa.lg.jp/material/files/group/72/R8kyoutuusiyousyo.pdf",
+          "sha256": "c3828e33cecf7063c8d50356dffcf102f7f772aaeb302f99b0cae39f43552fcb",
+          "link_check": {
+            "date": "2026-12-19",
+            "status": 200
+          }
         }
       ],
       "facts": [
@@ -1811,13 +1893,38 @@
             "街路樹",
             "公共施設緑地"
           ],
-          "text": "市発注の緑地管理業務でA/B/C/Dを用い、Dは報告対象となる。部位別の判定表と総合判定の図を合わせて読む。周囲長比と断面積比を混同しない。",
-          "status": "inherited",
+          "text": "設計書で指定した木をA/B/C/Dで点検し、Dなら直ちに監督員へ異常箇所報告書を提出する。開口空洞の欄は空洞内の芯部の腐食が周囲長比で1/3未満ならC、1/3以上ならD。断面積比ではない。図の芯部の腐朽例では断面A・Bの周囲長比を合計する。総合判定は各項目のうち最も悪い判定を採る。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "kanazawa",
-              "printed_page": "公園編p8・街路樹編p13",
-              "pdf_page": "18～19"
+              "pdf_page": 8,
+              "printed_page": "8",
+              "section": "公園編（公共施設緑地）【8】樹木点検工（2）",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+            },
+            {
+              "doc_id": "kanazawa",
+              "pdf_page": 13,
+              "printed_page": "13",
+              "section": "街路樹編【6】樹木点検工（2）",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+            },
+            {
+              "doc_id": "kanazawa",
+              "pdf_page": 18,
+              "section": "別添 樹木点検判定基準（金沢市）・点検箇所別健全度判定",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+            },
+            {
+              "doc_id": "kanazawa",
+              "pdf_page": 19,
+              "section": "健全度判定の考え方（図・総合判定）",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         }
@@ -1840,19 +1947,20 @@
         "定期巡回",
         "通常巡回・簡易診断"
       ],
-      "verification": "定期巡回要領は過去調査を継承（2026-11-13/15）。2026-12-19にガイドラインの表紙と様式を照合。",
+      "verification": "2026-12-19に収録箇所を照合。",
       "documents": [
         {
           "doc_id": "hamamatsu",
-          "title": "街路樹定期巡回要領",
-          "edition": "定期巡回要領（制定年月は本カードでは記載しない）",
+          "title": "浜松市街路樹定期巡回要領",
+          "edition": "令和8年1月",
           "url": "https://www.city.hamamatsu.shizuoka.jp/documents/172815/teikijyunkaiyouryou.pdf",
           "page_offset": "PDF頁＝紙面頁+4（収録箇所）",
           "short_title": "要領",
           "link_check": {
             "date": "2026-12-19",
             "status": 200
-          }
+          },
+          "sha256": "403f5f4c057c7674fee1e8ca508006f15292fe24e31c6de653c7856b2ecf2968"
         },
         {
           "doc_id": "hamamatsu-guide",
@@ -1875,14 +1983,40 @@
           "facility": [
             "街路樹"
           ],
-          "text": "定期巡回では1～5を用いる。3～5は写真付き詳細資料、5は速やかな委託者報告を伴う。別の点検診断ガイドラインの工程と混ぜない。",
-          "status": "inherited",
+          "text": "市管理の街路樹の定期巡回では、巡回項目①～⑦から倒伏の可能性を1～5で評価する。1は概ね良好・異常なし、2は要経過観察、3は要詳細調査、4は要伐採、5は伐採（倒伏危険度高）。3～5は巡回用番号・全景・主な不具合（最大2枚）の写真付き詳細資料を作成し、5を確認したら速やかに委託者へ報告する。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "hamamatsu",
-              "printed_page": "6～9",
-              "pdf_page": "10～13",
-              "section": "本文"
+              "pdf_page": 5,
+              "printed_page": "1",
+              "section": "基本的事項・適用範囲",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+            },
+            {
+              "doc_id": "hamamatsu",
+              "pdf_page": 10,
+              "printed_page": "6",
+              "section": "巡回記録（3）診断内容",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+            },
+            {
+              "doc_id": "hamamatsu",
+              "pdf_page": 11,
+              "printed_page": "7",
+              "section": "2-4 詳細資料作成",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+            },
+            {
+              "doc_id": "hamamatsu",
+              "pdf_page": "12～13",
+              "printed_page": "8～9",
+              "section": "別紙-1・別紙-2 記録用紙記入例",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         },
@@ -1952,7 +2086,7 @@
         {
           "doc_id": "nagoya-kokudo-case",
           "title": "中部地方整備局・名古屋国道事務所 国道19号（伏見通り）街路樹の維持管理について",
-          "edition": "2022年度技術報告（様式の出典は2005年10月）",
+          "edition": "2022年度技術報告、様式の出典は2005年10月",
           "url": "https://www.cbr.mlit.go.jp/kikaku/2022kannai/pdf/te10.pdf",
           "sha256": "1f08d4ec61cfb09cd382ec2eda7a60d4bd129ba41d960392bd64354775e2af9c",
           "link_check": {
@@ -1990,22 +2124,22 @@
           "facility": [
             "街路樹"
           ],
-          "text": "国道19号で2005年10月版を用いた過去の事例。技術報告は名古屋市緑政土木局『街路樹診断マニュアル』（2005年10月）を出典として一次の簡易診断シートと二次の危険度簡易診断シートを掲載。一次で要再診断なら二次へ進み、必要に応じて樹木医が詳細診断Aを行った。",
-          "status": "inherited",
+          "text": "名古屋国道事務所が国道19号で名古屋市の2005年10月版の様式を使った過去の事例。一次の簡易診断で要再診断なら二次の危険度簡易診断へ進み、必要に応じ樹木医が詳細診断Aを実施した。現行の市基準かは未確認。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "nagoya-kokudo-case",
               "pdf_page": 3,
               "section": "表-1・表-2・図-4",
               "checked_at": "2026-12-19",
-              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+              "verification": "2022年度技術報告の記載を直接照合。引用された市の旧版マニュアル自体や現行の市基準との一致は未確認。"
             },
             {
               "doc_id": "nagoya-kokudo-case",
               "pdf_page": 6,
-              "section": "参考文献1）",
+              "section": "参考文献1）名古屋市緑政土木局『街路樹診断マニュアル』",
               "checked_at": "2026-12-19",
-              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+              "verification": "2022年度技術報告の記載を直接照合。引用された市の旧版マニュアル自体や現行の市基準との一致は未確認。"
             }
           ],
           "must_show_with": [
@@ -2019,15 +2153,15 @@
           "facility": [
             "街路樹"
           ],
-          "text": "樹木医が用いた健全／安全／要注意／危険の4区分が現行の市基準かは未確認。安全は5年以上放置可能との見込み、要注意は3年程度後に比較、危険は早期伐採が必要な場合や、再生の見込みがなく将来の倒木の危険から伐採が適当な場合。",
-          "status": "inherited",
+          "text": "名古屋国道のシンジュの事例で、樹木医の区分は健全／安全／要注意／危険。安全は5年以上そのままにできる見込み、要注意は約3年後にカルテと比較。危険は早期伐採が必要な場合や、緊急性は低くても再生が見込めず将来の倒木を考慮して伐採が適当な場合。現行の市基準かは未確認。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "nagoya-kokudo-case",
               "pdf_page": 3,
               "section": "図-4 シンジュの危険木診断結果・区分の説明",
               "checked_at": "2026-12-19",
-              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+              "verification": "2022年度技術報告の記載を直接照合。引用された市の旧版マニュアル自体や現行の市基準との一致は未確認。"
             }
           ],
           "must_show_with": [
@@ -2036,7 +2170,7 @@
         }
       ],
       "boundaries": [
-        "2005年10月版の様式・区分が現行の市の基準かは未確認。詳細診断の別マニュアルや危険度詳細診断カルテは未収録。"
+        "名古屋国道の過去の適用例で使われた2005年10月版の市様式や区分が、現在も名古屋市の基準かは未確認。詳細診断の別マニュアルや危険度詳細診断カルテは未収録。"
       ]
     },
     {
@@ -2054,12 +2188,12 @@
       "stages": [
         "点検"
       ],
-      "verification": "2026-12-19に保存済みの個別発注添付資料で該当頁を照合。",
+      "verification": "2026-12-19に取得時の保存原本PDFで別紙2を直接照合。発注元のURLは同日HTTP 404。",
       "documents": [
         {
           "doc_id": "kyoto-city",
           "title": "令和8年度 個別発注添付資料",
-          "edition": "R8年度",
+          "edition": "令和8年度",
           "url": "https://www2.nyusatsu.city.kyoto.lg.jp/keiyaku/ebid/kouji/2026/000623_07_10231139.pdf",
           "link_check": {
             "date": "2026-12-19",
@@ -2076,21 +2210,21 @@
           "facility": [
             "公園樹"
           ],
-          "text": "収録時点の個別発注添付資料で、現在は公式掲載が確認できない。公園樹木点検票と状況写真の票を収録。市全体への一律適用は未確認。",
-          "status": "inherited",
+          "text": "個別発注の添付資料で、現在の公式掲載は確認できない。保存原本の公園樹木点検票は本票と状況写真の2頁。危険度1～3は目視による目安で、記入は任意。対応の要否は市の監督職員と協議する。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "kyoto-city",
-              "section": "別紙2",
               "pdf_page": "29～30",
+              "section": "別紙-2 公園樹木点検票（本票・状況写真）",
               "checked_at": "2026-12-19",
-              "verification": "照合対象は収録時点の保存版。発注元のURLは同日404。"
+              "verification": "2026-12-19に取得時の保存原本PDFで別紙2を直接照合。発注元のURLは同日HTTP 404。"
             }
           ]
         }
       ],
       "boundaries": [
-        "この個別発注以外での運用は未確認。"
+        "個別発注の添付資料。京都市全体への一律適用は未確認。"
       ]
     },
     {
@@ -2112,7 +2246,7 @@
         "樹木医診断",
         "フォローアップ"
       ],
-      "verification": "2026-11-16 原典本文と適用範囲・表4-22/5-12/6-1の画像を照合。個別契約適用と全表は未検証。",
+      "verification": "2026-12-19に適用範囲と表4-22・5-12・6-1、本文6.5、収録した様式を照合。",
       "documents": [
         {
           "doc_id": "osaka-city-front",
@@ -2166,8 +2300,8 @@
               "pdf_page": 4,
               "printed_page": "1",
               "section": "1.3 適用の範囲",
-              "checked_at": "2026-11-16",
-              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         },
@@ -2191,8 +2325,8 @@
               "pdf_page": 4,
               "printed_page": "1",
               "section": "1.3 適用の範囲",
-              "checked_at": "2026-11-16",
-              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         },
@@ -2215,8 +2349,8 @@
               "pdf_page": 35,
               "printed_page": "32",
               "section": "表4-22",
-              "checked_at": "2026-11-16",
-              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         },
@@ -2242,8 +2376,8 @@
               "pdf_page": 1,
               "printed_page": "33",
               "section": "5 樹木医診断",
-              "checked_at": "2026-11-16",
-              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         },
@@ -2257,7 +2391,7 @@
           ],
           "scope": "大阪市所管（大阪港湾局以外）",
           "topic": "判定区分",
-          "text": "樹木医診断の総合判定はA/B/C/D1/D2。",
+          "text": "樹木医診断の総合判定はA/B/C/D1/D2の5区分で、表5-12の注記ではB～D2が基本、Aの基準は参考。",
           "status": "checked",
           "must_show_with": [
             "osaka.target"
@@ -2269,8 +2403,8 @@
               "pdf_page": 14,
               "printed_page": "46",
               "section": "表5-12",
-              "checked_at": "2026-11-16",
-              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         },
@@ -2296,8 +2430,8 @@
               "pdf_page": 16,
               "printed_page": "48",
               "section": "表6-1・6.5",
-              "checked_at": "2026-11-16",
-              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         },
@@ -2323,8 +2457,8 @@
               "pdf_page": 16,
               "printed_page": "48",
               "section": "表6-1・6.5",
-              "checked_at": "2026-11-16",
-              "verification": "原典本文照合。過去の該当表画像照合記録を継承。全文・現行契約の検証ではない。"
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         },
@@ -2386,13 +2520,18 @@
       "stages": [
         "点検"
       ],
-      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "verification": "2026-12-19に収録箇所を照合。",
       "documents": [
         {
           "doc_id": "kobe",
           "title": "街路樹の点検項目と判断の指標",
           "edition": "2025年度点検・2026掲載",
-          "url": "https://www.city.kobe.lg.jp/documents/78025/gairozyukikenndo.pdf"
+          "url": "https://www.city.kobe.lg.jp/documents/78025/gairozyukikenndo.pdf",
+          "sha256": "0103b26a4168a098134952892853aecb3c80bfd2f99990dcd962cfe748c387c2",
+          "link_check": {
+            "date": "2026-12-19",
+            "status": 200
+          }
         }
       ],
       "facts": [
@@ -2403,19 +2542,21 @@
           "facility": [
             "街路樹"
           ],
-          "text": "街路樹の緊急度Ⅰ～Ⅳと処置を示す。複数項目の総合方法はこのカードでは収録せず、最大値を採る等の規則を補わない。",
-          "status": "inherited",
+          "text": "緊急度Ⅰは通常管理、Ⅱは経過観察（必要に応じ伐採・剪定等）、Ⅲは伐採、Ⅳは早期に伐採。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "kobe",
               "pdf_page": 1,
-              "section": "全1頁"
+              "section": "緊急度・必要な処置（全1頁）",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         }
       ],
       "boundaries": [
-        "複数項目を総合する規則は未収録。"
+        "この表には複数項目を総合する方法の記載がない。最大値を採るなどの規則を補わない。"
       ]
     },
     {
@@ -2431,14 +2572,19 @@
       "stages": [
         "点検"
       ],
-      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "verification": "2026-12-19に収録箇所を照合。",
       "documents": [
         {
           "doc_id": "hiroshima",
           "title": "道路・公園緑化ガイドライン",
           "edition": "R6.7.12改訂",
           "url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/018/362/244145.pdf",
-          "page_offset": "PDF頁＝紙面頁+3（収録箇所）"
+          "page_offset": "PDF頁＝紙面頁+3（収録箇所）",
+          "sha256": "62f6a6878d1f919d0f1d484ac3e27b2836c28cbc45f24b012dc79687d1ad5631",
+          "link_check": {
+            "date": "2026-12-19",
+            "status": 200
+          }
         }
       ],
       "facts": [
@@ -2449,14 +2595,24 @@
           "facility": [
             "公園樹"
           ],
-          "text": "公園樹の点検表では部位ごとの有無やA/B/Cを用いる。措置には伐採・せん定等が含まれ、Cを一律に伐採と読み替えない。",
-          "status": "inherited",
+          "text": "公園樹の点検表の作成例では、（1）（2）は有無、（8）（9）はA/B、ほかはA/B/Cで記録する。（1）か（2）に該当、または（3）～（7）・（10）～（12）にCが一つでもあれば、伐採・せん定等の措置が必要。Cだけで伐採とは決まらず、判断が難しいときは樹木医の専門診断を検討する。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "hiroshima",
-              "pdf_page": "40～41",
-              "printed_page": "37～38",
-              "section": "公園緑化編"
+              "pdf_page": 40,
+              "printed_page": "37",
+              "section": "公園緑化編 3（1）安全点検・①点検項目",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+            },
+            {
+              "doc_id": "hiroshima",
+              "pdf_page": 41,
+              "printed_page": "38",
+              "section": "公園緑化編 3（1）③ 樹木点検表作成例・点検結果欄",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         }
@@ -2480,14 +2636,19 @@
         "定期点検",
         "詳細調査"
       ],
-      "verification": "過去調査継承（2026-11-13/15）。適用契約・全表の再検証は未完了。",
+      "verification": "2026-12-19に収録箇所を照合。",
       "documents": [
         {
           "doc_id": "takamatsu",
           "title": "高松市街路樹管理計画",
           "edition": "R7.12",
           "url": "https://www.city.takamatsu.kagawa.jp/kurashi/shinotorikumi/keikaku/sonota/gairozyukanrikeikaku.files/gairozyumanagementplan.pdf",
-          "page_offset": "PDF頁＝紙面頁+4（収録箇所）"
+          "page_offset": "PDF頁＝紙面頁+4（収録箇所）",
+          "sha256": "e6561337ed58939a90555412998e260290f3e8c7754057b57c9bde406fda2746",
+          "link_check": {
+            "date": "2026-12-19",
+            "status": 200
+          }
         }
       ],
       "facts": [
@@ -2498,13 +2659,24 @@
           "facility": [
             "街路樹"
           ],
-          "text": "通常巡回・定期点検・詳細調査の段階を示す。定期点検は全路線で5年ごと、危険性が高い樹木は1～3年としている。個木の数値閾値はこのカードには収録しない。",
-          "status": "inherited",
+          "text": "通常巡回・定期点検・詳細調査の3段階。定期点検は全路線で5年ごと、危険性の高い樹木は1～3年ごと。調査例では定期点検で異常の有無を判断しにくい場合に詳細調査へ進む。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "takamatsu",
-              "printed_page": "37～38",
-              "pdf_page": "41～42"
+              "pdf_page": 41,
+              "printed_page": "37",
+              "section": "取組2（1）表4-2-1・図4-2-1 維持管理フロー図",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
+            },
+            {
+              "doc_id": "takamatsu",
+              "pdf_page": 42,
+              "printed_page": "38",
+              "section": "各段階での調査内容の一例・図4-2-2",
+              "checked_at": "2026-12-19",
+              "verification": "該当箇所を原典と照合。個別契約への適用は未確認。"
             }
           ]
         }
@@ -2526,14 +2698,21 @@
       "stages": [
         "簡易診断"
       ],
-      "verification": "2026-11-15調査の記載を継承。配布時の全原典再検証なし。",
+      "verification": "2026-12-19に収録箇所を照合。",
       "documents": [
         {
           "doc_id": "kumamoto",
           "title": "街路樹維持管理・改善マニュアル 第3章",
-          "edition": "制定年月は本カードでは記載しない",
+          "edition": "平成24年3月",
           "url": "https://www.pref.kumamoto.jp/uploaded/attachment/14504.pdf",
-          "page_offset": "PDF頁＝紙面頁−32（収録箇所）"
+          "page_offset": "PDF頁＝紙面頁−32（収録箇所）",
+          "sha256": "033286fb17e137ff236d8347b52b115339246c52fdb91140e3049f2accc64df1",
+          "link_check": {
+            "date": "2026-12-19",
+            "status": 200
+          },
+          "edition_note": "発行年月は配布元の目次PDF表紙による",
+          "landing": "https://www.pref.kumamoto.jp/soshiki/103/1294.html"
         }
       ],
       "facts": [
@@ -2544,20 +2723,22 @@
           "facility": [
             "街路樹"
           ],
-          "text": "簡易診断では各項目の最大評価値を総合評価に使い、0はA、1はB、2はC、3～4はDとなる。Eは危険性が高い場合の緊急処置の経路として分けて読む。",
-          "status": "inherited",
+          "text": "簡易診断カルテの参考様式では、項目別の最大評価値が0ならA、1ならB、2ならC、3～4ならD。緊急処置欄でシロアリの生息がある場合や、安全管理に関する特記事項に記入がある場合はE（危険性が高い）。伐採以外の処置後は同じ票で再評価する。",
+          "status": "checked",
           "sources": [
             {
               "doc_id": "kumamoto",
-              "printed_page": "70",
               "pdf_page": 38,
-              "section": "冊子"
+              "printed_page": "70",
+              "section": "簡易診断カルテ 参考様式（1/2）緊急処置・総合評価",
+              "checked_at": "2026-12-19",
+              "verification": "PDF38頁の原票画像を照合。冊子70頁はPDF34頁の「（8）街路樹の安全点検」中の参照指示で確認。"
             }
           ]
         }
       ],
       "boundaries": [
-        "各項目の詳細条件と制定年月は未収録。"
+        "各評価項目の詳細は参考様式で確認する。Eを数値評価の延長として扱わない。"
       ]
     },
     {
@@ -2821,7 +3002,7 @@
           "facility": [
             "街路樹"
           ],
-          "text": "区分Aは概ね年1回が基本。緊急輸送道路、通学路、過去5年間に管理区域で倒木・落枝等の事故があった同路線かつ同樹種など。Bの目安には市街化区域内等、過去5年間の事故と同樹種、概ね幹周130cm以上のケヤキ、概ね幹周170cm以上のサクラ類（ソメイヨシノ）などがある。Cは上記以外。事故関連は同程度以上の樹齢・形状または同様の管理状況を想定し、健全度調査で対策不要とされた木は除く。地域・路線の状況も考慮する。",
+          "text": "区分Aは概ね年1回が基本。緊急輸送道路、通学路、管理区域で過去5年間に倒木・落枝等の事故があった同一路線の同樹種など。Bの目安は市街化区域内等、同じ期間・区域での事故と同樹種、概ね幹周130cm以上のケヤキ、概ね幹周170cm以上のサクラ類（ソメイヨシノ）など。Cはそれ以外。事故関連は樹齢・形状が同程度以上か管理状況が同様の木を想定し、健全度調査で対策不要とされた木は除く。地域・路線の状況も考慮する。",
           "status": "checked",
           "sources": [
             {

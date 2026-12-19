@@ -1,43 +1,36 @@
 # 地域別の樹木診断基準
 
-日本の街路樹・公園樹について、点検や診断の区分、適用条件、帳票の所在を原典の該当箇所までたどれる資料集とAI用スキルです。
+**[正式版 v1.0.0](https://github.com/ogawayugo/regional-tree-criteria/releases/tag/v1.0.0)**　利用にPythonなどのインストールは不要です。
 
-**[試用版 v0.2.0](https://github.com/ogawayugo/regional-tree-criteria/releases/tag/v0.2.0)。行政の公式資料ではありません。** 個木の安全性や伐採の要否は判断できません。実際の業務では管理者・対象施設・発注仕様書の指定版を照合してください。
+日本の街路樹・公園樹の点検や診断で、基準やカルテの掲載ページを探すためのAI用スキルと資料集です。管理者・施設・点検や診断の段階・資料の版ごとに、判定区分や適用条件、原典のページや表番号をカードにまとめました。
 
-## 資料を探す
+行政の公式資料ではありません。個々の木の安全性や伐採の要否は判断できません。業務では発注仕様書の指定版と正誤表を確認し、必ず原典に当たってください。
 
-[地域と管理者の索引](references/index.md)で発行主体を選ぶと、カードに資料名、版、公式URL、該当ページや表番号がまとまっています。GitHubでも、手元に保存したMarkdownでも閲覧できます。AIで使う場合は[導入と動作確認](INSTALL.md)をご覧ください。参照時にPythonは不要です。
+## すぐ始める3ステップ
 
-|収録内容|対象|
+1. [配布ページ](https://github.com/ogawayugo/regional-tree-criteria/releases/tag/v1.0.0)の「Assets」から **`regional-tree-criteria-v1.0.0.zip`** をダウンロード。
+2. 普段使うAIに登録。ClaudeのスキルにはZIPのまま、ChatGPTのプロジェクトには展開して必要なファイルを追加します。Claude CodeやCodexなども含め、詳しくは[導入と動作確認](INSTALL.md)をご覧ください。
+3. 日本語で質問。たとえば「東京都建設局の都道で、樹木点検と街路樹診断の対象はどう違う？　出典のページも教えて」と入力してください。
+
+**AIを使わずに読む場合**は、GitHubの[地域と管理者の索引](references/index.md)から発行主体を選んでください。カードの「出典」から原典を開けます。
+
+## 収録範囲と読み分けの例
+
+[22枚のカード](references/index.md)に5都道府県・14市・東京国道事務所・国土交通省の道路局と都市局の資料を収録しました。索引には47都道府県の収録状況もあります。[帳票台帳](references/forms.json)は点検票や診断カルテなど84件。過去の適用例や民間製品の見本も区別して掲載しています。
+
+|調べたいこと|読み分けのポイント|
 |---|---|
-|22カード|5都道府県（埼玉県は沿革のみ）、14市、東京国道事務所、国土交通省の都市局と道路局|
-|47都道府県の収録状況|県内の市の資料を含む。未収録でも基準が存在しないとは限らない。|
-|[帳票台帳](references/forms.json) 84帳票|点検票・診断カルテなど。過去の適用例や民間製品の見本は出典と用途を区別して収録。|
+|都内の街路樹はどの資料で点検する？|都道は[東京都建設局](references/cards/tokyo.md)、直轄国道のうち[東京国道事務所](references/cards/tokyo-kokudo.md)の管理区間は同事務所の資料を確認。対象木や点検者が異なります。|
+|国交省のAは何を表す？|[道路局](references/cards/mlit-road.md)のA/B/Cは定期巡回の優先順位。[都市局の公園指針](references/cards/mlit-park.md)では、点検票の判定欄と診断の総合判定例A～Dを分けて読みます。|
+|腐朽率が40%ちょうどなら？|[日立市の平和通り](references/cards/hitachi.md)では優先撤去の条件が本文で「腐朽率40%超」、機器診断のCが表5で「腐朽空洞率40%以上」。両方を示し、境界の扱いは管理者に確認してください。[大阪市のD2](references/cards/osaka-city.md)や[神奈川県のⅢ-2](references/cards/kanagawa.md)にも記載の違いがあります。|
+|埼玉県のB3の定義は？|[埼玉県](references/cards/saitama.md)はマニュアルの沿革のみ。判定基準の本文は未収録のため、他地域の定義を当てはめず、発注者に指定版や貸与資料を確認してください。|
 
-### 管理者や段階で読み分ける例
+照合記録は2026年12月19日までのものです。[京都市の個別発注資料](references/cards/kyoto-city.md)は保存原本で照合しましたが、同日時点で公式URLはHTTP 404です。市全体での使用は確認できていません。
 
-- 都内の街路樹は、[東京都建設局](references/cards/tokyo.md)の都道と[東京国道事務所](references/cards/tokyo-kokudo.md)の管理区間で点検対象・実施者・区分が異なります。
-- [道路局](references/cards/mlit-road.md)のA/B/Cは定期巡回の優先順位です。[都市局](references/cards/mlit-park.md)の都市公園では点検票と診断の総合判定例を分けて確認してください。
-- [神奈川県](references/cards/kanagawa.md)のⅢ-2の伐採時期、[大阪市](references/cards/osaka-city.md)のフォローアップのD2、[日立市](references/cards/hitachi.md)の腐朽率40%ちょうどは、同じ資料の中に異なる記載があります。カードでは両方の出典をたどれます。
+## 利用条件・出典・誤記の連絡先
 
-## 確認範囲と利用条件
+独自に整理した構成・要約・索引・台帳データはCC BY 4.0で利用できます。原典の権利は各発行元などに帰属し、原典自体は同梱していません。表示例と免責は[出典と利用条件](NOTICE.md)、適用範囲は[LICENSE](LICENSE)をご覧ください。
 
-2026年12月19日までの調査をもとに、原典と照合した箇所と過去の調査から引き継いだ箇所を区別しています。[埼玉県](references/cards/saitama.md)はマニュアルの沿革に限り、判定基準は未収録です。[京都市](references/cards/kyoto-city.md)の個別発注添付資料は同日の確認でHTTP 404となり、現在の公式掲載は確認できません。全資料の最新版や個別契約への適用は未確認です。
+誤りを見つけた場合は[Issues](https://github.com/ogawayugo/regional-tree-criteria/issues)に、カード名、資料名と版、ページや表番号、原典と異なる点をお知らせください。**樹木の所在地・個人情報・非公開の契約資料は投稿しないでください。**
 
-原典の複製は同梱していません。**本リポジトリ独自整理部分の再利用ライセンスは現時点で未設定です。** 詳しくは[出典と利用条件](NOTICE.md)をご覧ください。
-
-## 保守と検査
-
-カードの正本は[基準台帳](references/criteria.json)（schema v2）です。文書の版・URLと各項目の出典位置は `doc_id` で結び、常に示す項目を `always_show`、併記先を `must_show_with` に記録します。カードと索引を更新するときは正本と必要に応じて帳票台帳を編集し、リポジトリ直下で次のコマンドを実行してください。
-
-```sh
-python tools/check.py --build
-python tools/check.py
-python tools/check.py --pack regional-tree-criteria.zip
-```
-
-保守用の [tools/check.py](tools/check.py) に必要なのはPython 3.9以上の標準ライブラリだけです。`--build` で再生成し、引数なしで台帳と生成結果をオフライン検査できます。`--pack` は検査後に配布用ZIPを作成し、SHA-256を表示します。ZIPの中身はスキル、導入手順、利用条件と参照資料です。
-
-台帳のURLへ接続するのは、任意の `python tools/check.py --links` を実行したときだけです。HTTP応答を `link_check` の記録（未記録なら200）と比較し、新たなリンク切れや掲載の再開を検知します。応答だけで資料の内容や現行性は検証できません。
-
-修正の提案は[Issues](https://github.com/ogawayugo/regional-tree-criteria/issues)へ、カードID、版、該当箇所、確認した内容を添えてください。樹木の所在地や個人情報、非公開の契約資料は投稿しないでください。[過去の更新履歴](CHANGELOG.md)も参照できます。
+台帳の更新・検査手順は [tools/README.md](tools/README.md) を参照してください。
